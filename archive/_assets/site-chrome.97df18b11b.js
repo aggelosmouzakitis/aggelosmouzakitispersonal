@@ -117,7 +117,7 @@ function cPath(id, lang) {
   return p[lang] || p.en;
 }
 const EXTERNAL = {
-  undisguised: 'https://www.undisguised.io/',
+  undisguised: 'https://undisguisednotes.substack.com/',
   linkedin: 'https://linkedin.com/in/growth-product-manager/',
   youtube: 'https://youtube.com/channel/UCfeHgYhNWwIRgWyRW9J0YCA',
   instagram: 'https://www.instagram.com/_aggelosmouzakitis_/',

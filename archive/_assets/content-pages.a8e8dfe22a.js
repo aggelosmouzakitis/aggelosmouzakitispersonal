@@ -2972,11 +2972,11 @@ function ExecTherapyPage() {
   return React.createElement(SvcPage, null, React.createElement(SvcEyebrow, null, 'Private 1:1 · Therapy for executives'), React.createElement(SvcH1, null, 'Therapy for executives who have done everything right and still feel like something is off'), React.createElement(SvcLead, null, "You're good at your job, and you know it. Somewhere along the way the cost of doing it well changed, and no amount of delegation, time off or strategy seems to touch it."), React.createElement(SvcHeroCta), React.createElement(SvcSection, {
     title: 'The problem'
   }, React.createElement(SvcP, null, "The work still gets done and the results are there, but something underneath has shifted. For some people it's the ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-loneliness-and-emotional-pressure'
+    href: 'https://undisguisednotes.substack.com/p/the-loneliness-and-emotional-pressure'
   }, 'isolation that comes with seniority'), ". For others, an identity that's become inseparable from output, so slowing down feels dangerous. Or the constant sense of being one mistake from losing everything you've built, even though the evidence says otherwise."), React.createElement(SvcP, null, "Another offsite or framework won't touch these. They need a different kind of attention.")), React.createElement(SvcSection, {
     title: 'What executive therapy is'
   }, React.createElement(SvcP, null, "Psychotherapy for people in senior roles. It isn't coaching with a therapy label or a softer version of clinical work. It takes the professional context seriously instead of treating it as background noise, and goes past performance optimisation into the patterns that actually drive behaviour."), React.createElement(SvcP, null, "It looks at ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/who-are-you-if-you-are-not-crushing'
+    href: 'https://undisguisednotes.substack.com/p/who-are-you-if-you-are-not-crushing'
   }, 'why identity becomes inseparable from output'), ", why success doesn't settle the question it was supposed to answer, and why certain dynamics at work keep repeating. The difference from a general therapist is mostly context. If your therapist needs half the session to understand your week, that's time spent orienting rather than working.")), React.createElement(SvcSection, {
     title: 'How I work'
   }, React.createElement(SvcP, null, "I'm a business growth advisor and licensed psychotherapist with 18+ years in B2B SaaS. I've led growth strategy at startups and inside ", React.createElement(A, {
@@ -2984,13 +2984,13 @@ function ExecTherapyPage() {
   }, 'IBM'), "'s enterprise portfolio, and ", React.createElement(A, {
     href: 'https://headofgrowth.io'
   }, 'advised 500+ companies'), " on the kind of work my clients carry into sessions. ", React.createElement(Strong, null, "So I already understand the environment you're operating in"), ", and we skip the context-setting."), React.createElement(SvcP, null, "The work runs on two tracks. Sometimes the problem is genuinely business, a decision or a team or a strategy call, and we work it as advisory. Sometimes it's the pattern underneath: why identity fused with output, why slowing down feels dangerous. Often it's both, and part of the job is telling which one you're dealing with."), React.createElement(SvcP, null, "A lot of it is strategic detachment: playing the professional roles and handling pressure without turning every interaction into a referendum on your worth. You keep the ambition. What changes is that it stops running on the fear of being found out."), React.createElement(SvcP, null, "I write about the psychology of ambition and performance at ", React.createElement(A, {
-    href: 'https://undisguised.io'
+    href: 'https://undisguisednotes.substack.com/'
   }, 'Undisguised'), " (5,000+ subscribers). The writing explores the patterns; the private work is where we address them.")), React.createElement(SvcSection, {
     title: 'Who this is for'
   }, React.createElement(SvcP, null, "Founders, VPs, directors and senior ICs in tech who are doing well by any external measure and still feel like something isn't working. Some common threads:"), React.createElement(SvcP, null, React.createElement(Strong, null, "Chronic self-doubt alongside strong performance."), " ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-parent-archetypes-creating-high'
+    href: 'https://undisguisednotes.substack.com/p/the-parent-archetypes-creating-high'
   }, 'Achievement patterns tied to early approval-seeking'), " that were never examined. Decision paralysis that isn't really about the decision. Burnout that rest doesn't fix. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-high-cost-of-endless-pondering'
+    href: 'https://undisguisednotes.substack.com/p/the-high-cost-of-endless-pondering'
   }, 'Overthinking that has become a default setting'), " rather than a tool."), React.createElement(SvcP, null, "If you solve problems through effort and analysis, and this one isn't responding to either, it might be worth a conversation.")), React.createElement(SvcSection, {
     title: 'How it works'
   }, React.createElement(SvcP, null, "All sessions are ", React.createElement(Strong, null, "remote, one-on-one and confidential"), ". Most clients are across Europe and the US, weekly or biweekly. It starts with ", React.createElement(Strong, null, "a short, free fit call"), ", about 15 minutes, to figure out what's going on and whether working together makes sense. If it doesn't, I'll say so."), React.createElement('div', {
@@ -3006,17 +3006,17 @@ function ExecTherapyPage() {
     }, {
       q: 'How is this different from executive coaching?',
       a: [["Coaching tends to focus on skills and strategy. Therapy works with what's underneath: why you're stuck, why patterns keep repeating, why approaches that used to work have stopped. ", React.createElement(A, {
-        href: 'https://www.undisguised.io/p/the-coaching-industrys-credibility'
+        href: 'https://undisguisednotes.substack.com/p/the-coaching-industrys-credibility'
       }, 'A lot of what gets called coaching'), " actually needs therapeutic depth to address properly."]]
     }, {
       q: "I'm not sure if I need therapy or coaching. How do I decide?",
       a: [["If the challenge is situational and skill-based, coaching is usually enough. If the same patterns keep appearing across roles, relationships and decisions, and ", React.createElement(A, {
-        href: 'https://www.undisguised.io/p/what-doubt-is-actually-protecting'
+        href: 'https://undisguisednotes.substack.com/p/what-doubt-is-actually-protecting'
       }, 'you suspect the real obstacle is internal'), ", that's more likely therapy territory. Starting with therapy often makes later coaching more useful."]]
     }, {
       q: 'Can analytical people benefit from therapy?',
       a: [[React.createElement(A, {
-        href: 'https://www.undisguised.io/p/self-analysis-as-a-meta-way-to-maintain'
+        href: 'https://undisguisednotes.substack.com/p/self-analysis-as-a-meta-way-to-maintain'
       }, 'Self-analysis can become a way to maintain control'), " rather than a path to change. Good therapy works with that pattern rather than being fooled by it."]]
     }, {
       q: 'Is this available remotely?',
@@ -3059,13 +3059,13 @@ function FoundersTherapyPage() {
   return React.createElement(SvcPage, null, React.createElement(SvcEyebrow, null, 'Private 1:1 · Therapy for founders'), React.createElement(SvcH1, null, 'Therapy for founders who have no one to be honest with about what this actually costs'), React.createElement(SvcLead, null, "A private, confidential therapeutic relationship for founders carrying the weight of the role, from someone who has sat on both sides of the table."), React.createElement(SvcHeroCta), React.createElement(SvcSection, {
     title: 'The founder problem'
   }, React.createElement(SvcP, null, "There's a ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-loneliness-and-emotional-pressure'
+    href: 'https://undisguisednotes.substack.com/p/the-loneliness-and-emotional-pressure'
   }, 'particular kind of isolation founders live with'), ", different from ordinary loneliness. You're surrounded by people who depend on you, and ", React.createElement(Strong, null, "precisely because they depend on you, none of them can be the person you're fully honest with"), " about what it costs to hold everything together."), React.createElement(SvcP, null, "So you perform. Certainty in board meetings, calm in all-hands, optimism for your co-founder. Over time the gap between what you project and what you feel becomes its own exhaustion, sometimes the biggest one."), React.createElement(SvcP, null, "Coaching and mental-fitness apps aren't built for this. It's a structural burden that comes with the role, and it usually needs proper therapeutic work.")), React.createElement(SvcSection, {
     title: 'What I see in founders'
   }, React.createElement(SvcP, null, "Having worked with founders as a ", React.createElement(A, {
     href: 'https://headofgrowth.io'
   }, 'growth advisor'), " and as a therapist, the patterns are consistent. ", React.createElement(Strong, null, "Identity fuses with the company."), " When it's up you're up; when it's down you disappear into it. There's often no stable sense of self independent of the last metric you checked."), React.createElement(SvcP, null, "Decision fatigue turns chronic and stops being about the decisions themselves; it's the weight of being the one who has to make them. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-high-cost-of-endless-pondering'
+    href: 'https://undisguisednotes.substack.com/p/the-high-cost-of-endless-pondering'
   }, 'Overthinking becomes a default mode'), " that feels productive but mostly produces exhaustion. Relationships suffer, not because you don't care, but because ", React.createElement(Strong, null, "there's nothing left after the company takes its share"), ".")), React.createElement(SvcSection, {
     title: 'Why I understand this'
   }, React.createElement(SvcP, null, "I'm a business growth advisor and licensed psychotherapist with 18+ years in B2B SaaS, including advising 500+ companies on growth. I've been on the other side of the table, setting targets, defending strategy and absorbing pressure from every direction."), React.createElement(SvcP, null, "When a client comes in carrying a down round or a co-founder conflict, ", React.createElement(Strong, null, "I don't need them to explain the context"), ". I know what that room feels like, so we skip the background and go straight to the work."), React.createElement(SvcP, null, "The work runs on two tracks. Sometimes what you bring is the business itself, a decision or a co-founder conflict or the strategy, and we work it directly. Sometimes it's the weight underneath: the identity fusion, the isolation, the pattern that keeps repeating. Usually it's both, tangled together, and part of the work is telling them apart.")), React.createElement(SvcSection, {
@@ -3085,7 +3085,7 @@ function FoundersTherapyPage() {
   }, React.createElement(P, {
     last: true
   }, "Isolation that gets worse as the company grows. Identity indistinguishable from the company's performance. Chronic decision fatigue. Relationship strain. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/youre-creating-the-exact-problem'
+    href: 'https://undisguisednotes.substack.com/p/youre-creating-the-exact-problem'
   }, 'Self-defeating patterns'), " that keep producing the outcomes they're trying to avoid. Burnout that rest doesn't fix, because the source is emotional weight rather than hours worked.")), React.createElement(FaqItem, {
     q: 'Can I do this while running a company?'
   }, React.createElement(P, {
@@ -3131,21 +3131,21 @@ function ImposterPage() {
   return React.createElement(SvcPage, null, React.createElement(SvcEyebrow, null, 'Private 1:1 · Imposter syndrome therapy'), React.createElement(SvcH1, null, 'You can see the evidence that you’re good at this. You just can’t feel it.'), React.createElement(SvcLead, null, "Imposter syndrome therapy for senior professionals who have every proof of competence and still feel like a fraud."), React.createElement(SvcHeroCta), React.createElement(SvcSection, {
     title: 'The pattern'
   }, React.createElement(SvcP, null, "The promotions confirm it. The salary confirms it. You're not unaware of the evidence, but ", React.createElement(Strong, null, "there's a gap between knowing you're competent and feeling it"), ", and that gap fills with constant proof-seeking: another win, another round of validation that settles things for a day or two before the doubt comes back."), React.createElement(SvcP, null, React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-parent-archetypes-creating-high'
+    href: 'https://undisguisednotes.substack.com/p/the-parent-archetypes-creating-high'
   }, 'For a lot of high performers, this was wired early.'), " Achievement became the way to earn approval or safety, and a conditional sense of worth got established long before the career started. Because the next result always comes and always proves insufficient, the doubt doesn't resolve; it just gets more expensive to manage.")), React.createElement(SvcSection, {
     title: 'Why it gets worse with seniority'
   }, React.createElement(SvcP, null, "Imposter syndrome rarely improves as you advance. ", React.createElement(Strong, null, "The stakes get higher, visibility increases, and the margin for error feels thinner."), " At junior levels you can hide behind a team or a manager. At VP level and above, your decisions are visible and your failures have your name on them."), React.createElement(SvcP, null, React.createElement(A, {
-    href: 'https://www.undisguised.io/p/who-are-you-if-you-are-not-crushing'
+    href: 'https://undisguisednotes.substack.com/p/who-are-you-if-you-are-not-crushing'
   }, 'When identity is enmeshed with constant success'), ", even normal setbacks feel existential. A missed quarter stops being a missed quarter and starts feeling like evidence the fraud has finally been caught. The rational part of you knows this is distorted, but the emotional system doesn't care about evidence.")), React.createElement(SvcSection, {
     title: 'What doesn’t work'
   }, React.createElement(SvcP, null, "Affirmations, achievement logs and \"just remember how far you've come\" all treat imposter syndrome as a thinking problem. ", React.createElement(Strong, null, "It's a feeling problem, with roots that usually predate the career by decades."), " ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/self-analysis-as-a-meta-way-to-maintain'
+    href: 'https://undisguisednotes.substack.com/p/self-analysis-as-a-meta-way-to-maintain'
   }, 'For analytical people, self-analysis often becomes another way to maintain control'), " rather than a path to change."), React.createElement(SvcP, null, "The doubt is real; the story it tells you about what it means is not. Therapy works with that distinction at a level self-help and coaching rarely reach.")), React.createElement(SvcSection, {
     title: 'How I work with this'
   }, React.createElement(SvcP, null, "I'm a business growth advisor and licensed psychotherapist with 18+ years in B2B SaaS, including ", React.createElement(A, {
     href: 'https://headofgrowth.io'
   }, 'advising 500+ companies on growth'), ". I know the environment that amplifies imposter syndrome in tech: the pace, the ambiguity, the constant comparison."), React.createElement(SvcP, null, React.createElement(Strong, null, "We work with the root pattern, not the symptoms."), " That means going past the current role to understand where the conditional worth was established, why it persists, and what it would take to build a sense of self that doesn't depend on the next result."), React.createElement(SvcP, null, "Insight alone rarely shifts this, because most high performers have already understood it intellectually. So we work at two levels: the professional situation in front of you, and the older pattern that keeps the doubt alive whatever the evidence says. Sometimes the answer is a concrete business move, sometimes the deeper work, often both."), React.createElement(SvcP, null, "I write about this at ", React.createElement(A, {
-    href: 'https://undisguised.io'
+    href: 'https://undisguisednotes.substack.com/'
   }, 'Undisguised'), "; the private work is where the patterns actually move.")), React.createElement(SvcSection, {
     title: 'How it starts'
   }, React.createElement(SvcP, null, "It starts with ", React.createElement(Strong, null, "a short, free fit call"), ", about 15 minutes, to figure out what's driving the pattern and whether I'm the right person to work on it with you."), React.createElement('div', {
@@ -3163,13 +3163,13 @@ function ImposterPage() {
   }, React.createElement(P, {
     last: true
   }, "Often because achievement started as a strategy to earn approval or safety rather than an expression of genuine interest. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/high-performance-as-a-way-to-get'
+    href: 'https://undisguisednotes.substack.com/p/high-performance-as-a-way-to-get'
   }, 'High performance becomes a way to get accepted'), " rather than a reflection of who you are.")), React.createElement(FaqItem, {
     q: 'Can coaching with a therapist actually resolve this?'
   }, React.createElement(P, {
     last: true
   }, "Yes, though not through reframing or positive self-talk. Effective therapy works with the relational pattern that set up the conditional worth in the first place. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/what-doubt-is-actually-protecting'
+    href: 'https://undisguisednotes.substack.com/p/what-doubt-is-actually-protecting'
   }, 'Doubt tends to protect you from something'), " even when you can see the evidence clearly, and that function needs to be understood before it can change.")), React.createElement(FaqItem, {
     q: "I know I'm good at my job. Why do I still feel like a fraud?"
   }, React.createElement(P, {
@@ -3179,7 +3179,7 @@ function ImposterPage() {
   }, React.createElement(P, {
     last: true
   }, "Regular coaching usually manages symptoms: reframing, confidence exercises, tracking achievements. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-coaching-industrys-credibility'
+    href: 'https://undisguisednotes.substack.com/p/the-coaching-industrys-credibility'
   }, 'A lot of what gets labeled coaching'), " in this space actually needs therapeutic depth. Therapy goes to the source of the pattern rather than helping you cope with it.")))), React.createElement(Testimonials, {
     mob,
     items: [{
@@ -3217,13 +3217,13 @@ function BurnoutPage() {
   return React.createElement(SvcPage, null, React.createElement(SvcEyebrow, null, 'Private 1:1 · Executive burnout therapy'), React.createElement(SvcH1, null, 'You took the vacation. You came back feeling the same way. The problem probably isn’t the workload.'), React.createElement(SvcLead, null, "Executive burnout therapy for leaders who rested, came back the same, and suspect the hours were never the real problem."), React.createElement(SvcHeroCta), React.createElement(SvcSection, {
     title: 'Executive burnout'
   }, React.createElement(SvcP, null, "The usual advice is to rest more, delegate more, set better boundaries. You've probably tried most of it, maybe even taken real time off. Within a couple of weeks of returning, ", React.createElement(Strong, null, "the same weight came back"), ", as if it had been waiting for you."), React.createElement(SvcP, null, "Executive burnout often has little to do with hours. Its real cost is emotional: carrying chronic responsibility without enough support, maintaining a version of yourself that takes constant effort, and an identity so tied to output that stopping feels like disappearing."), React.createElement(SvcP, null, "Rest doesn't fix that. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/is-it-post-holiday-anxiety-or-just'
+    href: 'https://undisguisednotes.substack.com/p/is-it-post-holiday-anxiety-or-just'
   }, 'Sometimes what feels like post-holiday anxiety is a moment of clarity'), " about how unsustainable the arrangement has become.")), React.createElement(SvcSection, {
     title: "What's actually happening"
   }, React.createElement(SvcP, null, "Executive burnout usually sits on top of older patterns: an inability to stop because ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/who-are-you-if-you-are-not-crushing'
+    href: 'https://undisguisednotes.substack.com/p/who-are-you-if-you-are-not-crushing'
   }, 'identity is enmeshed with constant output'), ", a relationship with work where ", React.createElement(Strong, null, "your value as a person depends on the next deliverable"), ", and chronic overfunction that started well before this role."), React.createElement(SvcP, null, "The cynicism, the emotional flatness, the loss of interest in things you used to care about are signals that the internal cost of the current setup has passed what you can sustain, not character flaws."), React.createElement(SvcP, null, React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-elaborate-performance-of-trying'
+    href: 'https://undisguisednotes.substack.com/p/the-elaborate-performance-of-trying'
   }, 'A lot of people build elaborate systems of "trying to change"'), " that look productive but function as avoidance. If that sounds familiar, the block is rarely willpower; the pattern is serving a function nobody has named yet.")), React.createElement(SvcSection, {
     title: 'How I work with this'
   }, React.createElement(SvcP, null, React.createElement(Strong, null, "This work goes to the level of the pattern, not the symptoms."), " We look at what drives the overwork: what it would mean to stop, what you're avoiding by staying in motion, why doing less feels threatening rather than freeing."), React.createElement(SvcP, null, "I'm a business growth advisor and licensed psychotherapist with 18+ years in B2B SaaS, including ", React.createElement(A, {
@@ -3253,13 +3253,13 @@ function BurnoutPage() {
   }, React.createElement(P, {
     last: true
   }, "Yes, and that's usually what happens. The point isn't to quit but to understand ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/youre-creating-the-exact-problem'
+    href: 'https://undisguisednotes.substack.com/p/youre-creating-the-exact-problem'
   }, "what's creating the problem"), " and change your relationship to the work so the cost comes down.")), React.createElement(FaqItem, {
     q: "I've tried coaching, meditation and boundary-setting. Why didn't they work?"
   }, React.createElement(P, {
     last: true
   }, "Because they operate at the surface. If the burnout is driven by a deeper pattern, like identity fusion with output or ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/why-hard-work-alone-doesnt-advance'
+    href: 'https://undisguisednotes.substack.com/p/why-hard-work-alone-doesnt-advance'
   }, 'the belief that hard work should be enough on its own'), ", managing symptoms doesn't change the source.")))), React.createElement(Testimonials, {
     mob,
     items: [{
@@ -3297,15 +3297,15 @@ function CareerTransitionPage() {
   return React.createElement(SvcPage, null, React.createElement(SvcH1, null, 'The next role isn’t the hard part. Figuring out who you are without this one is.'), React.createElement(SvcLead, null, "Career transition therapy for senior professionals, where the strategy is the easy part and identity is the real work."), React.createElement(SvcSection, {
     title: 'The real transition'
   }, React.createElement(SvcP, null, "You've spent years building a career that defines how people see you and, more to the point, how you see yourself. Now something is shifting. Maybe you're thinking about leaving, maybe you were pushed out, maybe you already made the move and ", React.createElement(Strong, null, "expected relief but got disorientation instead"), "."), React.createElement(SvcP, null, "The strategic questions (industry, role, compensation) are usually the easier part. The harder one is the one most people around you can't help with: ", React.createElement(Strong, null, "who are you when the title, the team and the daily structure that organised your sense of self are gone?")), React.createElement(SvcP, null, React.createElement(A, {
-    href: 'https://www.undisguised.io/p/youre-just-trading-one-type-of-friction'
+    href: 'https://undisguisednotes.substack.com/p/youre-just-trading-one-type-of-friction'
   }, 'A lot of people assume the grass is greener across the corporate/startup divide.'), " They trade one set of difficulties for another and wonder why the relief didn't last. Usually the problem was the relationship to work itself, and that comes with you.")), React.createElement(SvcSection, {
     title: 'What makes this hard'
   }, React.createElement(SvcP, null, "At senior levels your career is ", React.createElement(Strong, null, "the structure that holds a lot of your identity together"), ". Your social world, your daily rhythm, your sense of competence are all built around the role. When that structure changes, everything it was quietly holding in place starts to shift."), React.createElement(SvcP, null, "If you were laid off, the grief often surprises you, because it's about the version of yourself that lived inside the role, not only the job. If you're choosing to leave, the paralysis rarely comes from the options. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/what-doubt-is-actually-protecting'
+    href: 'https://undisguisednotes.substack.com/p/what-doubt-is-actually-protecting'
   }, 'The doubt is protecting you from something'), ", usually the fear of what you'll find on the other side."), React.createElement(SvcP, null, "And feeling lost rather than free after the move is the predictable result of removing a structure without understanding what it was compensating for, not a failure.")), React.createElement(SvcSection, {
     title: 'Why a therapist, not a career coach'
   }, React.createElement(SvcP, null, "Career coaching helps you figure out what to do next. ", React.createElement(Strong, null, "Therapeutically-informed coaching helps you understand why you're stuck"), ", what the transition is really about, and what needs to shift internally for any external change to hold. Without that, people recreate the same patterns in new settings and ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/youre-creating-the-exact-problem'
+    href: 'https://undisguisednotes.substack.com/p/youre-creating-the-exact-problem'
   }, 'build the same problem in a different context'), "."), React.createElement(SvcP, null, "I'm a business growth advisor and licensed psychotherapist who made this kind of transition myself, from 18+ years in B2B SaaS and ", React.createElement(A, {
     href: 'https://headofgrowth.io'
   }, 'growth advisory'), " to clinical practice. I know what it's like to leave an identity that works, and the difference between doing it reactively and doing it with some clarity about what's driving the change."), React.createElement(SvcP, null, "The work runs on two tracks: the practical side of the move (options, risk, the actual plan) and what makes it hard underneath, the identity and worth questions the strategy can't touch. Sometimes you mostly need the plan, sometimes the deeper work, often both. The aim is a working life that feels genuinely fulfilling, not just impressive.")), React.createElement(SvcSection, {
@@ -3327,13 +3327,13 @@ function CareerTransitionPage() {
   }, React.createElement(P, {
     last: true
   }, "Usually, yes. The indecision almost never comes from lack of information. It comes from what the decision represents: loss of identity, fear of regret, the distance between what you want and what you think you should want. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-high-cost-of-endless-pondering'
+    href: 'https://undisguisednotes.substack.com/p/the-high-cost-of-endless-pondering'
   }, 'Endless deliberation has its own cost'), ", and therapy works with the internal conflict that makes the decision feel impossible.")), React.createElement(FaqItem, {
     q: 'How is this different from career coaching?'
   }, React.createElement(P, {
     last: true
   }, "Regular career coaching works on what to do next. Therapeutically-informed coaching works on why you're stuck and what needs to shift internally for any external change to hold. ", React.createElement(A, {
-    href: 'https://www.undisguised.io/p/the-coaching-industrys-credibility'
+    href: 'https://undisguisednotes.substack.com/p/the-coaching-industrys-credibility'
   }, 'A lot of what gets called career coaching'), " actually needs therapeutic depth to address properly.")), React.createElement(FaqItem, {
     q: 'I was laid off and I feel lost. Is that normal?'
   }, React.createElement(P, {

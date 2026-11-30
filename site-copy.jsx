@@ -1228,7 +1228,7 @@ window.SITE_COPY = {
         ]},
         {"h2": "Undisguised", "id": "undisguised", "blocks": [
           {"t": "p", "text": "Undisguised is my email newsletter. It includes essays and shorter ideas about work, relationships, identity and psychotherapy, including pieces that do not need to become permanent website articles."},
-          {"t": "ctas", "items": [{"label": "Read Undisguised", "href": "https://www.undisguised.io/"}]}
+          {"t": "ctas", "items": [{"label": "Read Undisguised", "href": "https://undisguisednotes.substack.com/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
           {"t": "p", "text": "If you have already spent a long time thinking about something and want to talk about it directly, get in touch."},
@@ -1298,7 +1298,7 @@ window.SITE_COPY = {
       "note": "Undisguised is a point of view, not a clinical model, a treatment method or a service. The four familiar patterns (Ambition, Independence, Responsibility, Being liked) describe where things show up; the four movements of the map (See Clearly, Choose Deliberately, Act Courageously, Live Connected) are something to return to, not a fixed sequence of steps.",
       "hero": {"eyebrow": "UNDISGUISED · A MANIFESTO", "h1": "Undisguised.", "sub": "Living deliberately, rather than by fear, approval, performance or inherited expectations.", "blocks": [
         {"t": "p", "text": "Undisguised is an approach to life about understanding what drives us, questioning the roles we’ve learned to play, and making more deliberate choices about how we live."},
-        {"t": "ctas", "items": [{"label": "Explore the Undisguised Map", "href": "/undisguised/#map"}, {"label": "Read the Undisguised newsletter", "href": "https://www.undisguised.io/"}]}
+        {"t": "ctas", "items": [{"label": "Explore the Undisguised Map", "href": "/undisguised/#map"}, {"label": "Read the Undisguised newsletter", "href": "https://undisguisednotes.substack.com/"}]}
       ]},
       "sections": [
         {"h2": "The four movements", "id": "the-four-movements", "blocks": [
@@ -1335,7 +1335,7 @@ window.SITE_COPY = {
         ]},
         {"h2": "The Undisguised Map", "id": "the-undisguised-map", "blocks": [
           {"t": "p", "text": "The Undisguised Map is something to return to when we notice ourselves slipping into familiar ways of living without much thought."},
-          {"t": "ctas", "items": [{"label": "Return to the Map", "href": "/undisguised/#map"}, {"label": "Read Undisguised", "href": "https://www.undisguised.io/"}]}
+          {"t": "ctas", "items": [{"label": "Return to the Map", "href": "/undisguised/#map"}, {"label": "Read Undisguised", "href": "https://undisguisednotes.substack.com/"}]}
         ]}
       ]
     },

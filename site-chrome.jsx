@@ -20,7 +20,7 @@ const NAV_DATA = window.SITE_NAV || { nav: { items: [], cta: null }, footer: { g
 
 const CONTACT_URL = '/contact/';
 const EXTERNAL = {
-  undisguised: 'https://www.undisguised.io/',
+  undisguised: 'https://undisguisednotes.substack.com/',
   linkedin: 'https://www.linkedin.com/in/growth-product-manager/',
   instagram: 'https://www.instagram.com/_aggelosmouzakitis_/',
   tiktok: 'https://www.tiktok.com/@aggelosmouz',

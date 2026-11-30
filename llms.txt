@@ -105,7 +105,7 @@ and situations.
   Independence, Responsibility, Being liked) and four movements (See Clearly,
   Choose Deliberately, Act Courageously, Live Connected); the movements are
   something to return to, not a fixed sequence of steps. The Undisguised
-  newsletter is at https://www.undisguised.io/.
+  newsletter is at https://undisguisednotes.substack.com/.
 - The previous business and career advisory site has been retired; its
   service, tool and Greek-language (/el/) URLs redirect to their closest
   current page or return 410 Gone.

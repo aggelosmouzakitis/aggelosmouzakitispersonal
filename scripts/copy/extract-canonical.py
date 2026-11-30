@@ -129,8 +129,8 @@ CTA_HREF = {
     'Take the career reflection': '/free-tools/quit-your-job/',
     'The loneliness and emotional pressure that founders experience': '/blog/the-loneliness-and-emotional-pressure-that-founders-experience/',
     'Read the reviews on GrowthMentor': 'https://www.growthmentor.com/mentors/aggelos-m#reviews-section',
-    'Read Undisguised': 'https://www.undisguised.io/',
-    'Read the Undisguised newsletter': 'https://www.undisguised.io/',
+    'Read Undisguised': 'https://undisguisednotes.substack.com/',
+    'Read the Undisguised newsletter': 'https://undisguisednotes.substack.com/',
     # The manifesto (/undisguised/). A link to it from another page is set as
     # the site's quiet signature link (site-pages.jsx, UdLink); on the page
     # itself, a link to its own map becomes a plain in-page anchor.

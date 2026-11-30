@@ -74,7 +74,7 @@ const PERSON_FULL = {
     'https://headsupguys.org/therapist/aggelos-mouzakitis/',
     'https://mentorcruise.com/mentor/aggelosmouzakitis/',
     'https://www.linkedin.com/in/growth-product-manager/',
-    'https://undisguised.io',
+    'https://undisguisednotes.substack.com/',
     'https://www.youtube.com/channel/UCfeHgYhNWwIRgWyRW9J0YCA',
     'https://www.instagram.com/_aggelosmouzakitis_/',
     'https://www.tiktok.com/@aggelosmouz',

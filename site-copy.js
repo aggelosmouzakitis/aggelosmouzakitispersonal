@@ -3832,7 +3832,7 @@ window.SITE_COPY = {
           "t": "ctas",
           "items": [{
             "label": "Read Undisguised",
-            "href": "https://www.undisguised.io/"
+            "href": "https://undisguisednotes.substack.com/"
           }]
         }]
       }, {
@@ -4034,7 +4034,7 @@ window.SITE_COPY = {
             "href": "/undisguised/#map"
           }, {
             "label": "Read the Undisguised newsletter",
-            "href": "https://www.undisguised.io/"
+            "href": "https://undisguisednotes.substack.com/"
           }]
         }]
       },
@@ -4221,7 +4221,7 @@ window.SITE_COPY = {
             "href": "/undisguised/#map"
           }, {
             "label": "Read Undisguised",
-            "href": "https://www.undisguised.io/"
+            "href": "https://undisguisednotes.substack.com/"
           }]
         }]
       }]
