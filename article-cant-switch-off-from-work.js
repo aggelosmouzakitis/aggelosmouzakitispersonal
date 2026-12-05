@@ -279,9 +279,9 @@ window.SITE_ARTICLE_PAGES["cant-switch-off-from-work"] = {
     "id": "a-conversation-about-what-keeps-work-on-your-mind",
     "eyebrow": "WORK WITH ME",
     "h2": "A conversation about what keeps work on your mind",
-    "text": "If work keeps occupying your evenings, we can look at what happens when you try to stop and what you expect checking to prevent. You can bring the practical demands of the job into that conversation. Describe what is happening and where you are located, and we can discuss whether psychotherapy, coaching or another form of support fits.",
+    "text": "If work keeps occupying your evenings, we can use a free 30-minute chat to look at what happens when you try to stop and what you expect checking to prevent. You can bring the practical demands of the job into that conversation, and I’ll offer my perspective on what might help.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

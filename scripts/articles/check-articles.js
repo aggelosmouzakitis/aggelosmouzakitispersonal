@@ -282,7 +282,9 @@ async function checkArticle(browser, a) {
       toc: qa('nav.art-toc li a').map((x) => [x.getAttribute('href'), t(x)]),
       h2s: qa('article.art h2').map((x) => [x.id, t(x)]),
       cta: { eyebrow: t(q('.art-cta .close__label')), h2: q('.art-cta h2') && [q('.art-cta h2').id, t(q('.art-cta h2'))], links: qa('.art-cta a').map((x) => [x.getAttribute('href'), t(x).replace(/\s*→$/, '')]) },
-      close: q('main section.close:not(.art-cta)') && { label: t(q('main section.close:not(.art-cta) .close__label')), text: t(q('main section.close:not(.art-cta) .close__text')),
+      close: q('main section.close:not(.art-cta)') && { label: t(q('main section.close:not(.art-cta) .close__label')),
+        text: qa('main section.close:not(.art-cta) .close__text').map(t).join(' '),
+        note: q('main section.close:not(.art-cta) .close__note') && t(q('main section.close:not(.art-cta) .close__note')),
         links: qa('main section.close:not(.art-cta) a').map((x) => [x.getAttribute('href'), t(x).replace(/\s*→$/, '')]) },
       booking: qa('main a[href="/contact/"]').length,
       dupIds: ids.filter((x, i) => ids.indexOf(x) !== i),
@@ -333,8 +335,8 @@ async function checkArticle(browser, a) {
     eq('CTA', s.cta, { eyebrow: art.cta.eyebrow, h2: [art.cta.id, art.cta.h2], links: ctaLinks });
     eq('closes', s.close, null);
   } else {
-    eq('close (the Writing page’s)', s.close, { label: art.close.label, text: art.close.text,
-      links: art.close.actions.map((it) => [it.href, it.label]) });
+    eq('close (the Writing page’s)', s.close, { label: art.close.label, text: [art.close.heading, art.close.text].filter(Boolean).join(' '),
+      note: art.close.note || null, links: art.close.actions.map((it) => [it.href, it.label]) });
     eq('CTA', s.cta.links, []);
   }
   // The booking links the brief itself has (its CTA's, usually one), or the

@@ -245,9 +245,9 @@ WORK WITH ME
 
 ## Talk through what is happening around work
 
-I work with people whose anxiety around work is affecting how they spend their days or how they are at home. An initial conversation can help us consider what needs attention and whether working together makes sense. If another kind of support fits better, I will say so.
+I work with people whose anxiety around work is affecting how they spend their days or how they are at home. In a free 30-minute chat, we can talk through what is happening and what needs attention, and I'll offer my perspective. If another kind of support fits better, I will say so.
 
-[Book a conversation](https://aggelosmouzakitis.com/contact/)
+[Book a free chat](https://aggelosmouzakitis.com/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -324,8 +324,8 @@ Use the site's established long-form CTA design after References, with a clear v
 
 - Eyebrow: `WORK WITH ME`
 - Exact heading: `Talk through what is happening around work`
-- Exact copy: `I work with people whose anxiety around work is affecting how they spend their days or how they are at home. An initial conversation can help us consider what needs attention and whether working together makes sense. If another kind of support fits better, I will say so.`
-- Exact button label: `Book a conversation`
+- Exact copy: `I work with people whose anxiety around work is affecting how they spend their days or how they are at home. In a free 30-minute chat, we can talk through what is happening and what needs attention, and I'll offer my perspective. If another kind of support fits better, I will say so.`
+- Exact button label: `Book a free chat`
 - Destination: `https://aggelosmouzakitis.com/contact/`
 
 Implement the Part 2 CTA link as the single primary button in this block. Do not render a duplicate prose link or insert article-specific booking buttons earlier on the page. The existing global navigation remains governed by the site template.
@@ -366,7 +366,7 @@ Claude Code handles implementation and styling, not editorial rewriting. The per
 - [ ] Four workplace scripts remain a readable list; the medical safety note remains intact with both links.
 - [ ] Six FAQ questions and answers are expanded in the HTML; no unrequested accordion or FAQ schema is added.
 - [ ] The 15 numbered references retain their identifying details and clickable titles; references precede the CTA.
-- [ ] The separate final CTA matches its exact copy and has one `Book a conversation` button leading to `/contact/`.
+- [ ] The separate final CTA matches its exact copy and has one `Book a free chat` button leading to `/contact/`.
 - [ ] Mobile has no page-level horizontal overflow; table labels, author text, TOC targets, references and CTA remain readable and usable.
 - [ ] BlogPosting data contains the real author, dates, canonical and image URL; it matches visible content and validates without placeholder values.
 - [ ] Rendered article wording, lists, table, emphasis, links, FAQ and CTA match the Markdown; no handoff notes or unresolved placeholders appear publicly.

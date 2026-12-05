@@ -257,7 +257,7 @@
         'You can keep reading about the area that came up, or talk about the situation directly.',
         'You do not need to decide in advance whether the problem is “work”, “personal” or psychological. Start with what is actually happening.',
       ],
-      primary: { label: 'Book a free clarity call', href: '/contact/' },
+      primary: { label: 'Book a free chat', href: '/contact/' },
       secondary: 'Read the relevant page',
     },
     low: {
@@ -475,7 +475,7 @@
       secondary_related_page_title: pages[1] ? pages[1].title : '',
       secondary_related_page_url: pages[1] ? ORIGIN + pages[1].href : '',
       consultation_intro: low ? '' : 'If you would rather talk about what is going on directly:',
-      consultation_label: low ? '' : 'Book a free clarity call:',
+      consultation_label: low ? '' : 'Book a free chat:',
       consultation_url: low ? '' : ORIGIN + COPY.close.primary.href,
       source_page: SOURCE,
     };
@@ -732,7 +732,8 @@
         e('div', { className: 'wlc-flow' }, COPY.close.body.map((t, n) => e('p', { key: n, className: 'wlc-p' }, t))),
         e('div', { className: 'wlc-actions' },
           e('a', { className: 'btn', href: COPY.close.primary.href, onClick: consult }, COPY.close.primary.label, ' ', e(Arrow)),
-          e(TLink, { href: pages[0].href, label: COPY.close.secondary, onClick: related(pages[0].href) }))),
+          e(TLink, { href: pages[0].href, label: COPY.close.secondary, onClick: related(pages[0].href) })),
+        window.CTA_NOTE ? e('p', { className: 'wlc-note' }, e(window.NoteText, { text: window.CTA_NOTE })) : null),
       again);
   }
 
@@ -802,6 +803,7 @@
 .wlc-close{margin-top:clamp(56px,6vw,80px);padding:clamp(28px,4vw,44px);background:var(--forest);color:var(--bone)}
 .wlc-close .wlc-h2{color:var(--bone)}
 .wlc-close .wlc-p{color:var(--on-forest)}
+.wlc-close .wlc-note{margin:14px 0 0;font-size:14px;line-height:1.5;color:var(--on-forest-2)}
 .wlc-again{margin:32px 0 0}
 .wlc-again__btn{min-height:44px;padding:0;background:none;border:0;font:inherit;font-size:15px;font-weight:600;color:var(--meta);border-bottom:1px solid currentColor;cursor:pointer}
 .wlc-again__btn:hover{color:var(--heading)}

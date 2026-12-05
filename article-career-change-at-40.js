@@ -310,9 +310,9 @@ window.SITE_ARTICLE_PAGES["career-change-at-40"] = {
     "id": "talk-through-what-the-change-would-mean",
     "eyebrow": "WORK WITH ME",
     "h2": "Talk through what the change would mean",
-    "text": "I work with people whose career decisions have become difficult to separate from responsibility, status and self-worth. If that is part of your situation, we can discuss what you are weighing up and whether therapy or coaching would be useful.",
+    "text": "I work with people whose career decisions have become difficult to separate from responsibility, status and self-worth. If that is part of your situation, we can talk through what you are weighing up in a free 30-minute chat, and I’ll offer my perspective.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

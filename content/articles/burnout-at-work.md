@@ -238,9 +238,9 @@ WORK WITH ME
 
 ## Talk through what has left you exhausted
 
-I work with people whose working lives have become difficult to sustain. An initial conversation can help us consider what needs attention and whether psychotherapy would be useful. If the situation calls for medical care, changes at work or another kind of support, that should be part of the discussion.
+I work with people whose working lives have become difficult to sustain. In a free 30-minute chat, we can talk through what has left you exhausted and what needs attention, and I'll offer my perspective. If the situation calls for medical care, changes at work or another kind of support, that should be part of the discussion.
 
-[Book a conversation](https://aggelosmouzakitis.com/contact/)
+[Book a free chat](https://aggelosmouzakitis.com/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -314,11 +314,11 @@ Use the site's established long-form CTA design after References, with a clear v
 
 Eyebrow: `WORK WITH ME`  
 Heading: `Talk through what has left you exhausted`  
-Copy: `I work with people whose working lives have become difficult to sustain. An initial conversation can help us consider what needs attention and whether psychotherapy would be useful. If the situation calls for medical care, changes at work or another kind of support, that should be part of the discussion.`  
-Button label: `Book a conversation`  
+Copy: `I work with people whose working lives have become difficult to sustain. In a free 30-minute chat, we can talk through what has left you exhausted and what needs attention, and I'll offer my perspective. If the situation calls for medical care, changes at work or another kind of support, that should be part of the discussion.`  
+Button label: `Book a free chat`  
 Destination: `https://aggelosmouzakitis.com/contact/`
 
-The destination is an enquiry page. Do not add promises of instant booking, a particular response time or a free consultation.
+The destination is an enquiry page. The first conversation is a free 30-minute chat. Do not add promises of instant booking or a particular response time.
 
 ### Structured data
 

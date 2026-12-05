@@ -160,9 +160,9 @@ WORK WITH ME
 
 ## Talk through the decision about your job
 
-I work with people whose career decisions are tied up with anxiety, self-worth or repeated difficulty choosing. If you would like help examining what is keeping this decision open, tell me briefly what is happening. We can discuss whether psychotherapy, professional coaching or another kind of support fits your situation.
+I work with people whose career decisions are tied up with anxiety, self-worth or repeated difficulty choosing. If you would like help examining what is keeping this decision open, tell me briefly what is happening and we can talk it through in a free 30-minute chat.
 
-[Book a conversation](/contact/)
+[Book a free chat](/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -232,13 +232,13 @@ Eyebrow: `WORK WITH ME`
 
 Heading: `Talk through the decision about your job`
 
-Copy: `I work with people whose career decisions are tied up with anxiety, self-worth or repeated difficulty choosing. If you would like help examining what is keeping this decision open, tell me briefly what is happening. We can discuss whether psychotherapy, professional coaching or another kind of support fits your situation.`
+Copy: `I work with people whose career decisions are tied up with anxiety, self-worth or repeated difficulty choosing. If you would like help examining what is keeping this decision open, tell me briefly what is happening and we can talk it through in a free 30-minute chat.`
 
-Button label: `Book a conversation`
+Button label: `Book a free chat`
 
 Destination: `https://aggelosmouzakitis.com/contact/`
 
-This destination is the existing enquiry page. Do not imply instant scheduling, a free consultation or a guaranteed treatment outcome. Use one primary button.
+This destination is the existing enquiry page. The first conversation is a free 30-minute chat. Do not imply instant scheduling or a guaranteed treatment outcome. Use one primary button.
 
 ### Structured data
 
@@ -274,7 +274,7 @@ Claude Code handles implementation and styling, not editorial rewriting. Do not 
 - [ ] The test table preserves three columns and six rows, semantic headers, accessible caption and all cell wording.
 - [ ] Four FAQ questions and complete answers are present in initial HTML; any imposed accordion has accessible keyboard behaviour.
 - [ ] Nine numbered references preserve source details and links; the two Acas links remain in entry 5.
-- [ ] Final CTA uses the exact heading, paragraph and single `Book a conversation` button to `/contact/`, after References.
+- [ ] Final CTA uses the exact heading, paragraph and single `Book a free chat` button to `/contact/`, after References.
 - [ ] Mobile layout keeps the author strip, TOC, table, references and CTA readable without page-level horizontal overflow.
 - [ ] `BlogPosting` matches the visible article, genuine dates and verified entities; no invented image, duplicate article schema or `FAQPage`.
 - [ ] Paragraph boundaries, heading levels, selective bolding, lists, links, table, FAQ, references and CTA match Part 2 exactly.

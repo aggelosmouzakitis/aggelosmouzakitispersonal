@@ -28,7 +28,8 @@ window.SITE_COPY = {
       "metaDescription": "Online psychotherapy primarily for men in tech, startups and demanding careers, with Aggelos Mouzakitis, BACP-registered psychotherapist.",
       "hero": {"eyebrow": "BACP-REGISTERED PSYCHOTHERAPIST · BACKGROUND IN TECH, PRODUCT & GROWTH", "h1": "Therapy for men in tech, startups and demanding careers.", "blocks": [
         {"t": "p", "text": "The people who come here are often used to solving problems for a living. That works well until the problem is a relationship, a career you no longer want, or a mind that keeps working long after the day is over."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}, {"label": "Individual psychotherapy", "href": "/individual-psychotherapy/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Credential strip", "id": "credential-strip", "blocks": [
@@ -37,10 +38,6 @@ window.SITE_COPY = {
         {"h2": "What brings people here", "id": "what-brings-people-here", "blocks": [
           {"t": "p", "text": "People usually arrive with something specific already happening such as a relationship that is deteriorating, a job they no longer want, anxiety that starts before the week does, or the sense that they are still performing at work but have much less patience everywhere else."},
           {"t": "ctas", "items": [{"label": "Relationship problems", "href": "/relationship-problems-men/"}, {"label": "Burnout & can’t switch off", "href": "/executive-burnout-therapy/"}, {"label": "Career change & decisions", "href": "/career-transition-therapy/"}, {"label": "Anxiety & overthinking", "href": "/anxiety-overthinking/"}]}
-        ]},
-        {"h2": "Undisguised · A manifesto", "id": "undisguised-a-manifesto", "blocks": [
-          {"t": "p", "text": "Living deliberately, rather than by fear, approval, performance or inherited expectations."},
-          {"t": "ctas", "items": [{"label": "Explore the Undisguised Map", "href": "/undisguised/#map"}]}
         ]},
         {"h2": "Work is part of the context", "id": "work-is-part-of-the-context", "blocks": [
           {"t": "p", "text": "The practice is focused mainly on men whose professional lives carry a lot of weight. The work is psychotherapy, with enough familiarity with tech, startups and business that the professional environment does not need to be explained from scratch."},
@@ -52,7 +49,7 @@ window.SITE_COPY = {
           {"t": "p", "text": "I am fairly active in sessions. The work is conversational, but it is not passive. We stay close to what happened, what you made of it and what followed. Patterns and contradictions are pointed out when they seem important."},
           {"t": "p", "text": "Not every difficulty needs a hidden psychological explanation. A job can be badly designed, a relationship can be ending and money can be a real constraint. The work goes deeper when there is a reason to go deeper."},
           {"t": "ctas", "items": [{"label": "How individual psychotherapy works", "href": "/individual-psychotherapy/"}]},
-          {"t": "ctas", "items": [{"label": "The thinking behind my work: Undisguised", "href": "/undisguised/"}]}
+          {"t": "ctas", "items": [{"label": "The thinking behind my work", "href": "/undisguised/"}]}
         ]},
         {"h2": "Ways to work with me", "id": "ways-to-work-with-me", "blocks": [
           {"t": "sub", "h3": "Individual Psychotherapy", "blocks": [{"t": "p", "text": "For personal difficulties, recurring patterns and periods of distress that are affecting your relationships, work or life more broadly."}, {"t": "ctas", "items": [{"label": "Individual psychotherapy", "href": "/individual-psychotherapy/"}]}]},
@@ -62,18 +59,19 @@ window.SITE_COPY = {
         {"h2": "If you want to read first", "id": "if-you-want-to-read-first", "blocks": [
           {"t": "p", "text": "**Considering Therapy** explains what sessions are like, how often I work and what the first few months normally look like."},
           {"t": "p", "text": "**Writing** is where I go further into work, relationships, ambition, anxiety and career decisions."},
-          {"t": "p", "text": "**Free Tools** currently includes two short reflections on burnout and wanting to leave a job."},
+          {"t": "p", "text": "**Free Tools** currently includes three short reflections on work, burnout and wanting to leave a job."},
           {"t": "ctas", "items": [{"label": "Considering therapy", "href": "/considering-therapy/"}, {"label": "Writing", "href": "/blog/"}, {"label": "Free tools", "href": "/free-tools/"}]},
-          {"t": "sub", "h3": "Undisguised · The map", "blocks": [{"t": "p", "text": "A way of understanding what drives us and making more deliberate choices about how we live."}, {"t": "lines", "lines": ["I · See Clearly", "II · Choose Deliberately", "III · Act Courageously", "IV · Live Connected"]}, {"t": "ctas", "items": [{"label": "Explore the manifesto", "href": "/undisguised/"}]}]}
+          {"t": "sub", "h3": "The thinking behind my work", "blocks": [{"t": "p", "text": "A way of understanding what drives us and making more deliberate choices about how we live."}, {"t": "lines", "lines": ["I · See Clearly", "II · Choose Deliberately", "III · Act Courageously", "IV · Live Connected"]}, {"t": "ctas", "items": [{"label": "Read it in full", "href": "/undisguised/"}]}]}
         ]},
         {"h2": "About me", "id": "about-me", "blocks": [
           {"t": "p", "text": "My clinical background includes an MSc in Integrative Counselling & Psychotherapy from the University of Derby, graduate studies in Psychology, EMDR, somatic training, clinical placement at the Psychiatric Clinic of Metaxa Cancer Hospital, and BACP registration. Before psychotherapy, I spent more than 18 years in product, growth and technology."},
-          {"t": "ctas", "items": [{"label": "Read more about me", "href": "/about/"}, {"label": "My philosophy: Undisguised", "href": "/undisguised/"}]}
+          {"t": "ctas", "items": [{"label": "Read more about me", "href": "/about/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you think this might fit, tell me briefly what brings you here."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]},
-          {"t": "ctas", "items": [{"label": "Prefer to read first? Explore Undisguised", "href": "/undisguised/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -120,8 +118,10 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Work with me", "href": "/work-with-me/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If the way I work sounds useful, get in touch."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -135,7 +135,8 @@ window.SITE_COPY = {
       "metaDescription": "Individual psychotherapy, couples therapy and professional coaching with Aggelos Mouzakitis. Online work for relationships, burnout, anxiety, career decisions and professional problems.",
       "hero": {"eyebrow": "WORK WITH ME", "h1": "Three ways to work together.", "blocks": [
         {"t": "p", "text": "Individual psychotherapy is the main part of the practice, alongside couples therapy and a separate professional coaching service."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Individual Psychotherapy", "id": "individual-psychotherapy", "blocks": [
@@ -156,12 +157,15 @@ window.SITE_COPY = {
         {"h2": "Which service fits?", "id": "which-service-fits", "blocks": [
           {"t": "p", "text": "The useful distinction is scope."},
           {"t": "p", "text": "If the issue reaches into anxiety, relationships, self-worth, grief or a recurring personal pattern, individual psychotherapy usually gives us enough room. If both partners want to work directly on the relationship, couples therapy fits better. If the issue can stay primarily professional, coaching may be enough."},
-          {"t": "p", "text": "If you are not sure, describe the situation when you contact me and I will tell you which service seems most appropriate."}
+          {"t": "p", "text": "If you are not sure, describe the situation when you contact me and I will tell you which service seems most appropriate."},
+          {"t": "p", "text": "Standard sessions are €100 or £90 each."},
+          {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
         ]},
         {"h2": "How to start", "id": "how-to-start", "blocks": [
-          {"t": "p", "text": "Send a short note about what brings you here and where you are currently located. If the situation falls within what I offer, we arrange an initial conversation."},
-          {"t": "p", "text": "The first conversation is a free 30-minute clarity call. Standard sessions after that are €100 or £90 each."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}, {"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -175,7 +179,8 @@ window.SITE_COPY = {
       "metaDescription": "Online individual psychotherapy for relationships, burnout, anxiety, difficult decisions and recurring patterns, with a BACP-registered psychotherapist.",
       "hero": {"eyebrow": "INDIVIDUAL PSYCHOTHERAPY", "h1": "Individual psychotherapy for the parts of life that aren’t resolving on their own.", "blocks": [
         {"t": "p", "text": "Most people arrive with something concrete such as a relationship that is getting worse, work they cannot stop thinking about, a decision that has stayed open for months, or the sense that ordinary life is taking much more effort than it used to. You do not need a psychological explanation before starting."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "What brings people in", "id": "what-brings-people-in", "blocks": [
@@ -206,7 +211,7 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "About me", "href": "/about/"}]}
         ]},
         {"h2": "Practicalities", "id": "practicalities", "blocks": [
-          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Introductory call", "b": "Free 30-minute clarity call"}]},
+          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Free chat", "b": "30 minutes, no obligation to continue"}]},
           {"t": "p", "text": "I normally work **weekly for at least the first few months**. We can review frequency later."},
           {"t": "p", "text": "You can stop therapy whenever you choose. I ask people to start with a realistic level of commitment because psychotherapy is difficult to develop through occasional sessions booked only when something has blown up."},
           {"t": "p", "text": "I work with clients in the UK, Ireland, Greece and elsewhere in Europe. Before ongoing work begins, I confirm that I can work with you based on your location and circumstances."},
@@ -220,8 +225,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "Do you work with clients in Ireland and Greece?", "blocks": [{"t": "p", "text": "Yes, online. The UK is the main focus of the practice, and I also work with clients in Ireland, Greece and elsewhere in Europe. I confirm that I can work with you based on where you are located before ongoing therapy begins."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you want to talk about whether individual psychotherapy fits, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -236,7 +243,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "COUPLES THERAPY", "h1": "Online couples therapy for recurring conflict, distance and relationship strain.", "blocks": [
         {"t": "p", "text": "Couples come with recurring arguments, emotional distance, damaged trust or the effect of work and other pressures on the relationship."},
         {"t": "p", "text": "Both partners attend so the interaction itself can be worked with directly."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Why couples come", "id": "why-couples-come", "blocks": [
@@ -267,7 +275,7 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "About me", "href": "/about/"}]}
         ]},
         {"h2": "Practicalities", "id": "practicalities", "blocks": [
-          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes, or up to 90 minutes"}, {"a": "Frequency", "b": "Weekly, or every two weeks for the longer session"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per standard session"}, {"a": "Introductory call", "b": "Free 30-minute clarity call"}]},
+          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes, or up to 90 minutes"}, {"a": "Frequency", "b": "Weekly, or every two weeks for the longer session"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per standard session"}, {"a": "Free chat", "b": "30 minutes, no obligation to continue"}]},
           {"t": "p", "text": "We agree the format before ongoing work begins. I work with clients in the UK, Ireland, Greece and elsewhere in Europe. I also confirm that couples therapy is appropriate for the situation and that I can professionally work with you based on where you are located."},
           {"t": "p", "text": "The fee for the longer couples session is agreed separately before booking."},
           {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
@@ -279,8 +287,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "Is couples therapy the same as couples counselling?", "blocks": [{"t": "p", "text": "Mostly, yes. In the UK and Ireland, couples counselling, relationship counselling and couples therapy are often used for the same kind of work. What matters more is that both of you can attend and talk honestly about the relationship."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If both of you want to talk about the relationship, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -294,7 +304,8 @@ window.SITE_COPY = {
       "metaDescription": "Career and leadership coaching for experienced people in tech, startups and business with a real decision to make: leaving, going independent or stepping up.",
       "hero": {"eyebrow": "PROFESSIONAL COACHING", "h1": "Professional coaching for a decision you actually have to make.", "blocks": [
         {"t": "p", "text": "This is a separate service from psychotherapy. It is for experienced people in tech, startups and business who have a professional decision with real trade-offs and want a serious place to work it through."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "When coaching fits", "id": "when-coaching-fits", "blocks": [
@@ -323,7 +334,7 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Individual psychotherapy", "href": "/individual-psychotherapy/"}, {"label": "Career change & decisions", "href": "/career-transition-therapy/"}, {"label": "Therapy vs coaching", "href": "/therapy-vs-coaching/"}]}
         ]},
         {"h2": "Practicalities", "id": "practicalities", "blocks": [
-          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Length agreed before starting"}, {"a": "Frequency", "b": "Depends on the decision"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Introductory call", "b": "Free 30-minute clarity call"}]},
+          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Length agreed before starting"}, {"a": "Frequency", "b": "Depends on the decision"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Free chat", "b": "30 minutes, no obligation to continue"}]},
           {"t": "p", "text": "Format and frequency depend on the decision and are agreed before we begin. I work with clients in the UK, Ireland, Greece and elsewhere in Europe."},
           {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
         ]},
@@ -333,8 +344,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "Do you only work with people in tech?", "blocks": [{"t": "p", "text": "The service is designed for experienced people in tech, startups and business. If your situation is elsewhere, describe it when you get in touch and I will tell you whether it fits."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "Tell me the professional decision you are trying to make."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -349,7 +362,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "THERAPY VS COACHING", "h1": "Therapy or coaching?", "blocks": [
         {"t": "p", "text": "Both can begin with the same sentence: “I need to make a decision about work.” The useful question is what kind of problem the decision has become."},
         {"t": "p", "text": "Professional coaching is for a bounded professional issue that can remain primarily professional. Psychotherapy gives us more room when the apparent work problem is tied up with anxiety, self-worth, relationships, grief, shame or a pattern that keeps repeating despite good advice."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "When coaching is enough", "id": "when-coaching-is-enough", "blocks": [
@@ -385,8 +399,10 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Considering Therapy", "href": "/considering-therapy/"}, {"label": "Individual psychotherapy", "href": "/individual-psychotherapy/"}, {"label": "Professional coaching", "href": "/professional-coaching/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you are not sure which category fits, describe the situation rather than choosing the service first."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -401,7 +417,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "MEN IN TECH & DEMANDING CAREERS", "h1": "Therapy for men in tech, business and demanding careers.", "blocks": [
         {"t": "p", "text": "You can be doing well professionally and still be sleeping badly, carrying work into dinner or spending days replaying one performance conversation."},
         {"t": "p", "text": "Tech, product and business are familiar contexts from more than 18 years working in them."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "The professional culture matters", "id": "the-professional-culture-matters", "blocks": [
@@ -439,7 +456,7 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "About me", "href": "/about/"}]}
         ]},
         {"h2": "Practicalities", "id": "practicalities", "blocks": [
-          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Introductory call", "b": "Free 30-minute clarity call"}]},
+          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Free chat", "b": "30 minutes, no obligation to continue"}]},
           {"t": "p", "text": "I confirm whether I can work with you based on your location and circumstances before ongoing therapy begins."},
           {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
         ]},
@@ -451,8 +468,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "Will my employer know?", "blocks": [{"t": "p", "text": "I do not provide reports to your employer. Sessions are confidential within the professional and legal limits that apply, which I explain before ongoing work begins."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If this sounds like the kind of context you want your therapist to understand, get in touch."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -467,7 +486,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "FOUNDERS & BUSINESS OWNERS", "h1": "Therapy for entrepreneurs, founders and business owners.", "blocks": [
         {"t": "p", "text": "Founding or owning a business makes it difficult to separate work from the rest of life. Money, staff, relationships and your own sense of identity can become tied to the same decisions."},
         {"t": "p", "text": "Therapy can help when that overlap starts creating problems in the company, at home or in the way you are functioning yourself."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Ownership changes the stakes", "id": "ownership-changes-the-stakes", "blocks": [
@@ -504,7 +524,7 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Professional coaching", "href": "/professional-coaching/"}, {"label": "Individual psychotherapy", "href": "/individual-psychotherapy/"}, {"label": "Therapy vs coaching", "href": "/therapy-vs-coaching/"}]}
         ]},
         {"h2": "Practicalities", "id": "practicalities", "blocks": [
-          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Introductory call", "b": "Free 30-minute clarity call"}]},
+          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Free chat", "b": "30 minutes, no obligation to continue"}]},
           {"t": "p", "text": "I confirm whether I can work with you based on your location and circumstances before ongoing therapy begins."},
           {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
         ]},
@@ -515,8 +535,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "What about my partner?", "blocks": [{"t": "p", "text": "Partners live with the company too. If both of you want the relationship itself to be the focus, Couples Therapy is a separate service."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If the company is taking up more of your life than you want it to, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -531,7 +553,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "EXECUTIVES & LEADERS", "h1": "Psychotherapy for executives and senior leaders.", "blocks": [
         {"t": "p", "text": "Senior roles bring responsibility, limited places to speak candidly and decisions that can affect other people’s work and livelihoods."},
         {"t": "p", "text": "Much of the day may involve editing what you say, carrying information other people do not have and deciding what can reasonably be shared with whom. That can leave very few neutral places to think out loud."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "The job changes with seniority", "id": "the-job-changes-with-seniority", "blocks": [
@@ -569,7 +592,7 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "About me", "href": "/about/"}]}
         ]},
         {"h2": "Practicalities", "id": "practicalities", "blocks": [
-          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Introductory call", "b": "Free 30-minute clarity call"}]},
+          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Free chat", "b": "30 minutes, no obligation to continue"}]},
           {"t": "p", "text": "I confirm whether I can work with you based on your location and circumstances before ongoing therapy begins."},
           {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
         ]},
@@ -581,8 +604,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "Do you work with leaders outside tech?", "blocks": [{"t": "p", "text": "Yes. Technology is the environment I know most deeply, but the pressures of senior roles are similar across many sectors."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "Book a consultation if you want a private place to think about what is going on."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -597,7 +622,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "GREEK-SPEAKING PSYCHOTHERAPY", "h1": "Online psychotherapy in Greek or English.", "blocks": [
         {"t": "p", "text": "This page is mainly for Greek-speaking people who want therapy with someone who shares the language and cultural context without needing it explained from scratch."},
         {"t": "p", "text": "It is especially relevant to Greeks living abroad, including people working in tech, startups and other international careers who may find that combination difficult to find where they live."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Shared language and culture", "id": "shared-language-and-culture", "blocks": [
@@ -617,7 +643,7 @@ window.SITE_COPY = {
           {"t": "p", "text": "Being Greek is context, not the subject you are required to talk about."}
         ]},
         {"h2": "Practicalities", "id": "practicalities", "blocks": [
-          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "Greek or English"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Introductory call", "b": "Free 30-minute clarity call"}]},
+          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "Greek or English"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Free chat", "b": "30 minutes, no obligation to continue"}]},
           {"t": "p", "text": "I work with clients across the UK and Europe, including Greece. Before ongoing psychotherapy begins, I confirm that I can professionally work with you based on where you are currently located and the rules that apply there."},
           {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
         ]},
@@ -628,8 +654,11 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "Do you work only with men?", "blocks": [{"t": "p", "text": "No. The wider practice is positioned mainly towards men in tech, startups, business and demanding careers. Greek-speaking psychotherapy is broader."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you would prefer to work in Greek, mention it when you contact me."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "p", "text": "If you would prefer to talk in Greek, mention it when you get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -644,7 +673,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "RELATIONSHIP PROBLEMS", "h1": "Individual psychotherapy for men dealing with relationship problems.", "blocks": [
         {"t": "p", "text": "The issue is often obvious. You keep having the same argument. Your partner says you have become distant. Separation has been mentioned. Or both of you have stopped talking properly because you already know how the conversation will go."},
         {"t": "p", "text": "You can work on your part even if your partner never comes to therapy."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Why people come", "id": "why-people-come", "blocks": [
@@ -676,8 +706,10 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Individual psychotherapy", "href": "/individual-psychotherapy/"}, {"label": "Couples therapy", "href": "/couples-therapy/"}, {"label": "Therapy for men", "href": "/therapy-for-men/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If the relationship is the reason you are looking for therapy, say that directly."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -691,7 +723,8 @@ window.SITE_COPY = {
       "metaDescription": "Online psychotherapy for men dealing with separation, divorce, relationship endings, anger, grief, difficult decisions and keeping the rest of life functioning.",
       "hero": {"eyebrow": "SEPARATION & DIVORCE", "h1": "Psychotherapy during separation, divorce or the end of a long relationship.", "blocks": [
         {"t": "p", "text": "This period creates practical decisions at exactly the time concentration and judgement are already under pressure. There are conversations with a partner, children, family, work and sometimes lawyers. Your own position may change several times in the same week."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "The ending may still be unclear", "id": "the-ending-may-still-be-unclear", "blocks": [
@@ -728,8 +761,10 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Therapy for men", "href": "/therapy-for-men/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you are going through a separation or divorce and want somewhere to think clearly, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -743,7 +778,8 @@ window.SITE_COPY = {
       "metaDescription": "Psychotherapy for when work, ambition, burnout or professional pressure is creating distance, conflict or resentment in a relationship.",
       "hero": {"eyebrow": "WORK & RELATIONSHIPS", "h1": "When work is starting to damage the relationship.", "blocks": [
         {"t": "p", "text": "Work can be genuinely demanding and still create a relationship problem when the same pressure repeatedly determines evenings, weekends and plans."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "How the shift happens", "id": "how-the-shift-happens", "blocks": [
@@ -785,8 +821,10 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Psychotherapy for men in tech", "href": "/therapy-for-men-in-tech/"}, {"label": "Therapy for entrepreneurs, founders and business owners", "href": "/therapy-for-founders/"}, {"label": "Couples therapy", "href": "/couples-therapy/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If work has become a regular source of conflict at home, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -801,7 +839,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "BURNOUT & CAN’T SWITCH OFF", "h1": "Therapy for burnout when you can’t switch off.", "sub": "You can be burned out and still be performing well at work.", "blocks": [
         {"t": "p", "text": "A lot of people remain productive for a long time. The calendar is full, the work is getting done and nobody at the office thinks there is a crisis."},
         {"t": "p", "text": "Outside work, sleep gets worse, patience gets shorter and time off stops doing what it used to do."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Still performing", "id": "still-performing", "blocks": [
@@ -847,8 +886,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "What if the main issue is physical exhaustion or sleep?", "blocks": [{"t": "p", "text": "Significant physical symptoms or sleep problems may need medical assessment as well. Psychotherapy does not replace that."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you have been functioning through exhaustion for a while, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -863,7 +904,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "CAREER CHANGE & DECISIONS", "h1": "Therapy for career change and difficult career decisions.", "blocks": [
         {"t": "p", "text": "You may have wanted to leave for a year, but the salary is good, your family is used to it and another chunk of equity vests in six months."},
         {"t": "p", "text": "Career decisions become more complicated when income, identity, family expectations and self-worth are tied to the same choice."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Leaving a good job", "id": "leaving-a-good-job", "blocks": [
@@ -899,8 +941,10 @@ window.SITE_COPY = {
           {"t": "p", "text": "My Jobs to be Done background makes that kind of investigation familiar. Psychotherapy gives us room to follow the decision further when fear, self-worth, family expectations or recurring patterns become part of it."}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you have been circling the same career decision for months, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -914,7 +958,8 @@ window.SITE_COPY = {
       "metaDescription": "Online psychotherapy for anxiety, overthinking, constant scenario-running and difficult decisions, particularly for men in tech and demanding careers.",
       "hero": {"eyebrow": "ANXIETY & OVERTHINKING", "h1": "Therapy for anxiety and overthinking.", "sub": "Overthinking can continue long after there is useful information left to gather.", "blocks": [
         {"t": "p", "text": "You research the decision until you feel calmer, then another objection appears and the analysis starts again. The problem is no longer a lack of information."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "What overthinking looks like", "id": "what-overthinking-looks-like", "blocks": [
@@ -948,8 +993,10 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Therapy for men", "href": "/therapy-for-men/"}, {"label": "Individual psychotherapy", "href": "/individual-psychotherapy/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If the same analysis keeps restarting, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -964,7 +1011,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "ACHIEVEMENT, FAILURE & SELF-WORTH", "h1": "Psychotherapy for achievement, perfectionism and self-worth.", "blocks": [
         {"t": "p", "text": "A promotion, strong review or business win can feel good and still become the new normal very quickly."},
         {"t": "p", "text": "For some people, achievement gradually becomes one of the main ways they regulate how they feel about themselves."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Results and self-worth", "id": "results-and-self-worth", "blocks": [
@@ -1002,8 +1050,10 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Psychotherapy for men in tech", "href": "/therapy-for-men-in-tech/"}, {"label": "Psychotherapy for executives", "href": "/therapy-for-executives/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If achievement has started carrying more psychological weight than you want it to, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -1017,7 +1067,8 @@ window.SITE_COPY = {
       "metaDescription": "A plain explanation of what psychotherapy with Aggelos Mouzakitis is like, what happens in sessions, how often therapy meets and whether it may fit.",
       "hero": {"eyebrow": "CONSIDERING THERAPY", "h1": "Considering therapy?", "blocks": [
         {"t": "p", "text": "You do not need to decide whether you “qualify” for therapy before contacting a therapist. The more useful question is whether it could help with something specific that is already affecting your life."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "How serious does it need to be?", "id": "how-serious-does-it-need-to-be", "blocks": [
@@ -1046,14 +1097,15 @@ window.SITE_COPY = {
           {"t": "p", "text": "You can stop whenever you choose. I do ask people to be realistic about commitment. Psychotherapy is different from booking an occasional conversation only when something urgent happens."}
         ]},
         {"h2": "The first conversation", "id": "the-first-conversation", "blocks": [
-          {"t": "p", "text": "Send a short note about what brings you here and where you are located."},
-          {"t": "p", "text": "If the situation fits what I offer, we arrange an initial conversation. The relevant fee and any location-specific practicalities are made clear before ongoing work begins."},
-          {"t": "p", "text": "The first conversation is a free 30-minute clarity call, and ongoing sessions are €100 or £90 each."},
+          {"t": "p", "text": "The first conversation is a free, confidential 30-minute chat. You can bring a specific problem or simply what has been on your mind, and I’ll offer my perspective and help where I can. There is no expectation that it leads to therapy."},
+          {"t": "p", "text": "If you do decide to start therapy, ongoing sessions are €100 or £90 each. The fee and any location-specific practicalities are made clear before ongoing work begins."},
           {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you want to find out whether this fits, book a consultation."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -1101,10 +1153,10 @@ window.SITE_COPY = {
         ]},
         {"h2": "Fees", "id": "fees", "blocks": [
           {"t": "sub", "h3": "How much does it cost?", "blocks": [{"t": "p", "text": "Standard sessions are €100 or £90. Individual psychotherapy and standard couples sessions usually last 50–60 minutes. The longer couples session has a separately agreed fee. Professional coaching is €100 or £90 per session, with its format agreed before starting."}, {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}]},
-          {"t": "sub", "h3": "Is the first conversation free?", "blocks": [{"t": "p", "text": "Yes. The first conversation is a free 30-minute clarity call."}]}
+          {"t": "sub", "h3": "Is the first conversation free?", "blocks": [{"t": "p", "text": "Yes. It is a free, confidential 30-minute chat. You can talk through whatever is on your mind and I’ll offer my perspective and help where I can. There is no obligation to continue."}]}
         ]},
         {"h2": "Starting", "id": "starting", "blocks": [
-          {"t": "sub", "h3": "What happens when I contact you?", "blocks": [{"t": "p", "text": "Send a short description of what brings you here and where you are currently located. I read it myself. If the situation falls within what I offer, we arrange an initial conversation."}]},
+          {"t": "sub", "h3": "What happens when I contact you?", "blocks": [{"t": "p", "text": "Send a short note through the contact form. I read it myself and reply by email to arrange a time for a free 30-minute chat."}]},
           {"t": "sub", "h3": "Do I need a diagnosis?", "blocks": [{"t": "p", "text": "No."}]},
           {"t": "sub", "h3": "What if I cannot explain the issue clearly?", "blocks": [{"t": "p", "text": "A simple description is enough. “I cannot switch off,” “my relationship is going badly,” or “I keep thinking about leaving” all work as starting points."}]},
           {"t": "sub", "h3": "What if you think I need something different?", "blocks": [{"t": "p", "text": "I will say so. Another therapist, doctor, specialist service or different form of support may be more appropriate."}]}
@@ -1130,8 +1182,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "Is this a crisis service?", "blocks": [{"t": "p", "text": "No. I don’t provide emergency psychiatric or crisis-response services. If you or somebody else is in immediate danger, use the appropriate emergency or crisis service where you are located."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you have a question that is specific to your situation, ask it directly."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -1164,8 +1218,10 @@ window.SITE_COPY = {
           {"t": "p", "text": "Psychotherapy feedback is anonymous because the work involves material people reasonably want to keep private. Public mentoring reviews came from a different kind of work and are labelled separately."}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If the way I work sounds right for you, you can read more about therapy or get in touch."},
-          {"t": "ctas", "items": [{"label": "Considering therapy", "href": "/considering-therapy/"}, {"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -1195,7 +1251,7 @@ window.SITE_COPY = {
         ]},
         {"h2": "Results", "id": "results", "blocks": [
           {"t": "p", "text": "There is no ideal score. The result gives you a more precise description of the issue and points you towards relevant reading or a service that may fit."},
-          {"t": "ctas", "items": [{"label": "Considering therapy", "href": "/considering-therapy/"}, {"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "ctas", "items": [{"label": "Considering therapy", "href": "/considering-therapy/"}, {"label": "Book a free chat", "href": "/contact/"}]}
         ]}
       ]
     },
@@ -1226,13 +1282,15 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "Founders & Leadership", "blocks": [{"t": "p", "text": "Writing on ownership, co-founders, isolation and what happens when the company enters the rest of life."}, {"t": "ctas", "items": [{"label": "Therapy for Founders", "href": "/therapy-for-founders/"}]}]},
           {"t": "sub", "h3": "Relationships & Work", "blocks": [{"t": "p", "text": "Writing on ambition, distance, conflict and what happens when one partner feels they are living around the other’s job."}, {"t": "ctas", "items": [{"label": "Work & Relationships", "href": "/work-affecting-relationship/"}]}]}
         ]},
-        {"h2": "Undisguised", "id": "undisguised", "blocks": [
-          {"t": "p", "text": "Undisguised is my email newsletter. It includes essays and shorter ideas about work, relationships, identity and psychotherapy, including pieces that do not need to become permanent website articles."},
-          {"t": "ctas", "items": [{"label": "Read Undisguised", "href": "https://undisguisednotes.substack.com/"}]}
+        {"h2": "Newsletter", "id": "newsletter", "blocks": [
+          {"t": "p", "text": "I also write an email newsletter. It includes essays and shorter ideas about work, relationships, identity and psychotherapy, including pieces that do not need to become permanent website articles."},
+          {"t": "ctas", "items": [{"label": "Read the newsletter", "href": "https://undisguisednotes.substack.com/"}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you have already spent a long time thinking about something and want to talk about it directly, get in touch."},
-          {"t": "ctas", "items": [{"label": "Considering therapy", "href": "/considering-therapy/"}, {"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -1242,11 +1300,12 @@ window.SITE_COPY = {
       "name": "Contact",
       "url": "/contact/",
       "type": "contact",
-      "seoTitle": "Free 30-Minute Clarity Call | Aggelos Mouzakitis",
-      "metaDescription": "A free 30-minute clarity call to talk through something you’re stuck with, get an honest outside perspective and consider next steps. No obligation to continue.",
-      "hero": {"eyebrow": "CONTACT", "h1": "Start with what’s been on your mind.", "sub": "Free · 30 minutes · Online · Confidential", "blocks": [
-        {"t": "p", "text": "30 minutes on something you’re stuck with. I’ll give you my honest take and suggest next steps where I can. You can leave it at one call."},
-        {"t": "meta", "text": "If you’d like, we can record the call and I’ll send you a short written summary."}
+      "seoTitle": "Book a Free 30-Minute Chat | Aggelos Mouzakitis",
+      "metaDescription": "Talk through whatever is weighing on you in a free, confidential 30-minute conversation with Aggelos Mouzakitis. No sales pitch and no obligation to continue.",
+      "hero": {"eyebrow": "CONTACT", "h1": "Let’s talk.", "sub": "Free · 30 minutes · Online · Confidential", "blocks": [
+        {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+        {"t": "p", "text": "You can bring a specific problem, a situation you’re dealing with or a concern you haven’t fully put into words. You don’t need to be in crisis or looking for a therapist. There’s no sales pitch and no expectation to continue, and what we discuss is confidential within professional and legal limits."},
+        {"t": "meta", "text": "If you’d like, we can record the conversation and I’ll send you a short written summary."}
       ]},
       "sections": [
         {"h2": "Feedback from GrowthMentor mentoring calls", "id": "feedback-from-growthmentor-mentoring-calls", "blocks": [
@@ -1256,7 +1315,7 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Read the reviews on GrowthMentor", "href": "https://www.growthmentor.com/mentors/aggelos-m#reviews-section"}]}
         ]}
       ],
-      "form": {"fields": [{"t": "field", "key": "name", "label": "Name"}, {"t": "field", "key": "email", "label": "Email"}, {"t": "field", "key": "location", "label": "Country you’ll be in for the call"}, {"t": "field", "key": "service", "label": "Service", "hint": "(optional)", "options": [{"label": "Not sure", "value": "Not sure"}, {"label": "Individual psychotherapy", "value": "Individual Psychotherapy"}, {"label": "Couples therapy", "value": "Couples Therapy"}, {"label": "Professional coaching", "value": "Professional Coaching"}]}, {"t": "field", "key": "message", "label": "What would you like to talk about?", "placeholder": "A sentence or two is enough. You don’t need to have it all worked out."}], "submit": {"t": "submit", "label": "Request a free clarity call"}, "text": {"sending": "Sending…", "success": "Thanks for getting in touch.", "successMessage": "I’ll read your message personally and email you to arrange a time for our free 30-minute clarity call.", "error": "Your message couldn’t be sent. Please try again.", "emailLink": "You can also email me directly."}, "blocks": [{"t": "p", "text": "I’ll read your message personally and email you to arrange a time."}, {"t": "p", "text": "Please keep sensitive personal or medical details out of this first message."}, {"t": "ctas", "items": [{"label": "Confidentiality", "href": "/confidentiality/"}]}]}
+      "form": {"fields": [{"t": "field", "key": "name", "label": "Name"}, {"t": "field", "key": "email", "label": "Email"}, {"t": "field", "key": "location", "label": "Country you’ll be in", "hint": "(optional)"}, {"t": "field", "key": "message", "label": "What would you like to talk about?", "hint": "(optional)", "placeholder": "A sentence or two is enough. You don’t need to have it all worked out."}], "submit": {"t": "submit", "label": "Book a free chat"}, "text": {"sending": "Sending…", "success": "Thanks for getting in touch.", "successMessage": "I’ll read your message personally and email you to arrange a time for our free 30-minute chat.", "error": "Your message couldn’t be sent. Please try again.", "emailLink": "You can also email me directly."}, "blocks": [{"t": "p", "text": "I’ll read your message personally and email you to arrange a time."}, {"t": "p", "text": "Please keep sensitive personal or medical details out of this first message."}, {"t": "ctas", "items": [{"label": "Confidentiality", "href": "/confidentiality/"}]}]}
     },
     "confidentiality": {
       "id": "confidentiality",
@@ -1289,16 +1348,16 @@ window.SITE_COPY = {
     "undisguised": {
       "id": "undisguised",
       "num": 26,
-      "name": "Undisguised",
+      "name": "The Thinking Behind My Work",
       "url": "/undisguised/",
-      "type": "manifesto",
-      "seoTitle": "Undisguised: A Manifesto for Living Deliberately | Aggelos Mouzakitis",
-      "metaDescription": "A manifesto by Aggelos Mouzakitis on understanding what drives us, questioning the roles we’ve learned to play and making more deliberate choices about how we live.",
-      "navLabel": "Undisguised",
-      "note": "Undisguised is a point of view, not a clinical model, a treatment method or a service. The four familiar patterns (Ambition, Independence, Responsibility, Being liked) describe where things show up; the four movements of the map (See Clearly, Choose Deliberately, Act Courageously, Live Connected) are something to return to, not a fixed sequence of steps.",
-      "hero": {"eyebrow": "UNDISGUISED · A MANIFESTO", "h1": "Undisguised.", "sub": "Living deliberately, rather than by fear, approval, performance or inherited expectations.", "blocks": [
-        {"t": "p", "text": "Undisguised is an approach to life about understanding what drives us, questioning the roles we’ve learned to play, and making more deliberate choices about how we live."},
-        {"t": "ctas", "items": [{"label": "Explore the Undisguised Map", "href": "/undisguised/#map"}, {"label": "Read the Undisguised newsletter", "href": "https://undisguisednotes.substack.com/"}]}
+      "type": "perspective",
+      "seoTitle": "The Thinking Behind My Work | Aggelos Mouzakitis",
+      "metaDescription": "The thinking behind Aggelos Mouzakitis’s work: understanding what drives us, questioning the roles we’ve learned to play and making more deliberate choices.",
+      "navLabel": "The Thinking Behind My Work",
+      "note": "The thinking behind my work is a point of view, not a clinical model, a treatment method or a service, and not a separate brand. The page keeps its original URL (/undisguised/) and anchors. The four familiar patterns (Ambition, Independence, Responsibility, Being liked) describe where things show up; the four movements of the map (See Clearly, Choose Deliberately, Act Courageously, Live Connected) are something to return to, not a fixed sequence of steps.",
+      "hero": {"eyebrow": "A POINT OF VIEW", "h1": "The thinking behind my work.", "sub": "Living deliberately, rather than by fear, approval, performance or inherited expectations.", "blocks": [
+        {"t": "p", "text": "It’s about understanding what drives us, questioning the roles we’ve learned to play, and making more deliberate choices about how we live. It isn’t a clinical model, a treatment method or a service."},
+        {"t": "ctas", "items": [{"label": "Explore the map", "href": "/undisguised/#map"}, {"label": "Read the newsletter", "href": "https://undisguisednotes.substack.com/"}]}
       ]},
       "sections": [
         {"h2": "The four movements", "id": "the-four-movements", "blocks": [
@@ -1314,7 +1373,7 @@ window.SITE_COPY = {
           {"t": "pairs", "items": [{"a": "Ambition", "b": "You’ve achieved more than you expected. **Somehow, slowing down still feels like falling behind.**"}, {"a": "Independence", "b": "You’re comfortable handling almost anything alone. **Asking someone for help is another matter.**"}, {"a": "Responsibility", "b": "You keep accepting obligations you don’t have time for. **You’re beginning to resent the people who depend on you.**"}, {"a": "Being liked", "b": "You avoid saying something that might upset your partner. **Six months later, you’re having the same argument.**"}]},
           {"t": "p", "text": "These patterns have different explanations for different people. They’re worth examining when they become difficult to change, even when they’re costing us something important."}
         ]},
-        {"h2": "The Undisguised Map", "id": "the-undisguised-map", "eyebrow": "Something to return to", "blocks": [
+        {"h2": "The map", "id": "the-map", "eyebrow": "Something to return to", "blocks": [
           {"t": "p", "text": "See Clearly → Choose Deliberately → Act Courageously → Live Connected"},
           {"t": "sub", "h3": "Understand what’s driving you.", "blocks": [{"t": "p", "text": "Pay attention to what you repeatedly do, particularly when your reactions seem out of proportion to the situation."}, {"t": "p", "text": "A decision about work may also involve your sense of worth. Avoiding a conversation may have something to do with how you’ve learned to handle disagreement."}, {"t": "p", "text": "**Understanding the pattern gives you more to work with.**"}, {"t": "question", "text": "What am I trying to protect, prove, or avoid?"}], "eyebrow": "I — See Clearly"},
           {"t": "sub", "h3": "Decide what deserves a place in your life.", "blocks": [{"t": "p", "text": "We can spend years pursuing things that made sense at one point without questioning whether they still do."}, {"t": "list", "items": ["The career you’ve invested in.", "The expectations you’ve accepted.", "The responsibilities you’ve taken on."]}, {"t": "p", "text": "**Some are worth keeping. Others deserve another look.**"}, {"t": "question", "text": "What matters enough to me that I’m willing to accept the cost?"}], "eyebrow": "II — Choose Deliberately"},
@@ -1333,9 +1392,9 @@ window.SITE_COPY = {
           {"t": "p", "text": "We’ll still make decisions out of fear sometimes, avoid difficult conversations, and discover that things we thought mattered no longer do."},
           {"t": "p", "text": "We can get better at recognizing these patterns and deciding how we want to respond."}
         ]},
-        {"h2": "The Undisguised Map", "id": "the-undisguised-map", "blocks": [
-          {"t": "p", "text": "The Undisguised Map is something to return to when we notice ourselves slipping into familiar ways of living without much thought."},
-          {"t": "ctas", "items": [{"label": "Return to the Map", "href": "/undisguised/#map"}, {"label": "Read Undisguised", "href": "https://undisguisednotes.substack.com/"}]}
+        {"h2": "The map", "id": "the-map", "blocks": [
+          {"t": "p", "text": "The map is something to return to when we notice ourselves slipping into familiar ways of living without much thought."},
+          {"t": "ctas", "items": [{"label": "Return to the map", "href": "/undisguised/#map"}, {"label": "Read the newsletter", "href": "https://undisguisednotes.substack.com/"}]}
         ]}
       ]
     },
@@ -1350,7 +1409,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "THERAPY FOR MEN", "h1": "Online therapy for men.", "blocks": [
         {"t": "p", "text": "You may handle difficult conversations at work and still spend weeks putting one off with your partner. Each evening, there is another reason it can wait."},
         {"t": "p", "text": "I am a BACP-registered psychotherapist with a previous career in product and growth. Sessions are online, in English or Greek."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Agreeing when you wanted to say no", "id": "agreeing-when-you-wanted-to-say-no", "blocks": [
@@ -1373,7 +1433,7 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "How individual psychotherapy works", "href": "/individual-psychotherapy/"}]}
         ]},
         {"h2": "Practicalities", "id": "practicalities", "blocks": [
-          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Introductory call", "b": "Free 30-minute clarity call"}]},
+          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Free chat", "b": "30 minutes, no obligation to continue"}]},
           {"t": "p", "text": "I confirm whether I can work with you based on your location and circumstances before ongoing therapy begins."},
           {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
         ]},
@@ -1384,8 +1444,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "Do you work exclusively with men?", "blocks": [{"t": "p", "text": "I mainly work with men. I also work with other adults when we are a suitable fit."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "Tell me briefly what has been happening and where you are currently located."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -1400,7 +1462,8 @@ window.SITE_COPY = {
       "hero": {"eyebrow": "SOFTWARE ENGINEERS", "h1": "Online therapy for software engineers.", "blocks": [
         {"t": "p", "text": "The incident is resolved, but you keep the channel open. When your partner asks about the weekend, you realise you have missed most of the conversation."},
         {"t": "p", "text": "I am a BACP-registered psychotherapist with a previous career in product and growth. I offer online therapy in English or Greek."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Checking after your shift ends", "id": "checking-after-your-shift-ends", "blocks": [
@@ -1422,7 +1485,7 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "About me", "href": "/about/"}]}
         ]},
         {"h2": "Practicalities", "id": "practicalities", "blocks": [
-          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Introductory call", "b": "Free 30-minute clarity call"}]},
+          {"t": "pairs", "items": [{"a": "Format", "b": "Online by video"}, {"a": "Sessions", "b": "Usually 50–60 minutes"}, {"a": "Frequency", "b": "Normally weekly at first"}, {"a": "Languages", "b": "English or Greek"}, {"a": "Fee", "b": "€100 or £90 per session"}, {"a": "Free chat", "b": "30 minutes, no obligation to continue"}]},
           {"t": "p", "text": "I confirm whether I can work with you based on your location and circumstances before ongoing therapy begins."},
           {"t": "ctas", "items": [{"label": "Fees and practicalities", "href": "/fees-and-practicalities/"}]}
         ]},
@@ -1433,8 +1496,10 @@ window.SITE_COPY = {
           {"t": "sub", "h3": "What if I mainly want help with a career decision?", "blocks": [{"t": "p", "text": "Professional coaching is a separate service for a question that can stay focused on professional options and action. If the decision is entangled with anxiety, self-worth or a recurring personal pattern, psychotherapy may give us more useful scope."}]}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If work keeps occupying more of your life than you want it to, tell me what has been happening."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     },
@@ -1445,10 +1510,11 @@ window.SITE_COPY = {
       "url": "/fees-and-practicalities/",
       "type": "resource",
       "seoTitle": "Therapy Fees & Practicalities | Aggelos Mouzakitis",
-      "metaDescription": "Online therapy costs €100 or £90 for a standard session. Session length, frequency, languages, the free introductory call and longer couples sessions.",
+      "metaDescription": "Online therapy costs €100 or £90 for a standard session. Session length, frequency, languages, the free 30-minute chat and longer couples sessions.",
       "hero": {"eyebrow": "FEES & PRACTICALITIES", "h1": "Fees and practicalities.", "blocks": [
-        {"t": "p", "text": "Individual psychotherapy sessions cost €100 or £90 and usually last 50–60 minutes. The first conversation is a free 30-minute clarity call."},
-        {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+        {"t": "p", "text": "Individual psychotherapy sessions cost €100 or £90 and usually last 50–60 minutes. The first conversation is a free 30-minute chat and doesn’t commit you to anything."},
+        {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+        {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Fees", "id": "fees", "blocks": [
@@ -1469,8 +1535,8 @@ window.SITE_COPY = {
           {"t": "ctas", "items": [{"label": "Greek-speaking psychotherapy", "href": "/greek-speaking-psychotherapist/"}]}
         ]},
         {"h2": "The first conversation", "id": "the-first-conversation", "blocks": [
-          {"t": "p", "text": "Send a short note about what brings you here and where you are located. I read it myself. If the situation fits what I offer, we arrange an introductory call."},
-          {"t": "p", "text": "The call gives us both a chance to consider whether working together makes sense before ongoing sessions are agreed."},
+          {"t": "p", "text": "The first conversation is free and separate from the fees above. Send a short note through the contact form and I’ll reply to arrange a 30-minute chat. You can talk through whatever is on your mind, and there is no obligation to continue."},
+          {"t": "p", "text": "If you later decide to start therapy or coaching, we agree the fee and the practical arrangements before ongoing sessions begin."},
           {"t": "ctas", "items": [{"label": "Considering therapy", "href": "/considering-therapy/"}]}
         ]},
         {"h2": "Confidentiality", "id": "confidentiality", "blocks": [
@@ -1481,8 +1547,10 @@ window.SITE_COPY = {
           {"t": "p", "text": "I do not provide emergency psychiatric or crisis-response services. If you or somebody else is in immediate danger, contact the appropriate emergency service where you are located."}
         ]},
         {"h2": "Contact", "id": "contact", "blocks": [
-          {"t": "p", "text": "If you have a practical question that is specific to your situation, include it in your message."},
-          {"t": "ctas", "items": [{"label": "Book a free clarity call", "href": "/contact/"}]}
+          {"t": "p", "text": "Let’s talk."},
+          {"t": "p", "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."},
+          {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
+          {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
         ]}
       ]
     }

@@ -285,9 +285,9 @@ window.SITE_ARTICLE_PAGES["burnout-vs-stress-depression"] = {
     "id": "discuss-what-has-changed-and-what-support-may-help",
     "eyebrow": "WORK WITH ME",
     "h2": "Discuss what has changed and what support may help",
-    "text": "If work pressure, overthinking or difficulty stopping is affecting your life, we can discuss what has been happening and whether psychotherapy with me would be appropriate. Where medical assessment or a different kind of support is needed, that belongs in the conversation too.",
+    "text": "If work pressure, overthinking or difficulty stopping is affecting your life, we can talk through what has been happening in a free 30-minute chat, and I’ll offer my perspective. Where medical assessment or a different kind of support is needed, that belongs in the conversation too.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

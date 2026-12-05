@@ -1,9 +1,9 @@
-// site-undisguised.jsx — the Undisguised map and its motion, without React.
+// site-undisguised.jsx — the map on /undisguised/ and its motion, without React.
 //
 // /undisguised/ is a static page (scripts/gen-site-pages.js): React draws it
 // once, at build time (UndisguisedPage in site-pages.jsx), and the browser
 // gets that snapshot with no React and no page bundle. This gives the
-// snapshot the behaviour of the approved design ("Undisguised Manifesto v2"):
+// snapshot the behaviour of the approved design for /undisguised/:
 //   - the map follows the reading: as the four movements pass the middle of
 //     the screen, the way so far (the sage arc) is drawn round the ring, the
 //     point travels to the movement being read, its node and name light up

@@ -181,9 +181,9 @@ WORK WITH ME
 
 ## Talk through the career decision you keep returning to
 
-If you are considering a change and finding the decision difficult to resolve, you can enquire about working with Aggelos. An initial conversation can explore whether professional coaching or psychotherapy fits your situation, including the practical constraints and any recurring patterns involved. The choice remains yours.
+If you are considering a change and finding the decision difficult to resolve, you can talk it through with Aggelos in a free 30-minute chat, including the practical constraints and any recurring patterns involved. The choice remains yours.
 
-[Book a conversation](/contact/)
+[Book a free chat](/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -256,13 +256,13 @@ Exact heading: `Talk through the career decision you keep returning to`.
 
 Exact copy:
 
-> If you are considering a change and finding the decision difficult to resolve, you can enquire about working with Aggelos. An initial conversation can explore whether professional coaching or psychotherapy fits your situation, including the practical constraints and any recurring patterns involved. The choice remains yours.
+> If you are considering a change and finding the decision difficult to resolve, you can talk it through with Aggelos in a free 30-minute chat, including the practical constraints and any recurring patterns involved. The choice remains yours.
 
-Exact button label: `Book a conversation`.
+Exact button label: `Book a free chat`.
 
 Destination: `/contact/`.
 
-This is the established enquiry route. Do not add a promise of a free appointment, guaranteed clarity, a financially successful transition or a recommendation to leave. Do not add a hero CTA or interrupt the editorial sections with sales prompts.
+This is the established enquiry route. The first conversation is a free 30-minute chat. Do not add a promise of guaranteed clarity, a financially successful transition or a recommendation to leave. Do not add a hero CTA or interrupt the editorial sections with sales prompts.
 
 ### Structured data
 
@@ -290,7 +290,7 @@ The article Markdown is the editorial source of truth. Claude Code must preserve
 - [ ] Study limitations and community-evidence distinctions remain adjacent to the relevant claims.
 - [ ] Four FAQ questions and complete answers are available in HTML, with accessible behaviour if an accordion is used.
 - [ ] Ten numbered references remain after FAQ, with original bibliographic content and links.
-- [ ] Final CTA uses the exact heading/copy and sole `Book a conversation` button to `/contact/` after References.
+- [ ] Final CTA uses the exact heading/copy and sole `Book a free chat` button to `/contact/` after References.
 - [ ] Mobile headings, TOC labels, reference links and table wrap without page overflow; established reading width, paragraph spacing, contrast and tap targets are retained.
 - [ ] `BlogPosting` matches visible metadata and real author/publisher identities; no `FAQPage`, invented diagnosis or financial-adviser claim.
 - [ ] Article wording, paragraph boundaries, hierarchy, sparse bolding, links, lists, table, FAQ, references and CTA match Part 2; no implementation notes are published.

@@ -304,9 +304,9 @@ window.SITE_ARTICLE_PAGES["high-functioning-burnout"] = {
     "id": "talk-through-the-pattern-behind-your-exhaustion",
     "eyebrow": "WORK WITH ME",
     "h2": "Talk through the pattern behind your exhaustion",
-    "text": "If you are still delivering but finding work increasingly difficult to sustain, you can enquire about working with Aggelos. An initial conversation can explore what is happening, what kind of support you need and whether psychotherapy is appropriate. Practical changes at work may be part of that discussion.",
+    "text": "If you are still delivering but finding work increasingly difficult to sustain, you can talk it through with Aggelos in a free 30-minute chat: what is happening and what kind of support might help. Practical changes at work may be part of that discussion.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

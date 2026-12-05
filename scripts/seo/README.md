@@ -112,18 +112,20 @@ goes in `LIVE`.
 
 A static page can still carry a small plain script of its own
 (`PAGE_SCRIPTS` in `scripts/gen-site-pages.js`, loaded async like
-`site-header.js`). /undisguised/, the manifesto, loads `site-undisguised.js`
+`site-header.js`). /undisguised/ (the thinking behind my work) loads `site-undisguised.js`
 (from `site-undisguised.jsx`): the map follows the reader's scroll and the
 blocks below the fold rise into place. Its snapshot is complete without it.
 
-## Undisguised
-The manifesto at /undisguised/ is page 26 of the canonical copy, and its
-thread through the site comes from the same document and code: the
-homepage's ribbon, the "How I work" and "About me" links, the feature that
-closes "If you want to read first", the closing invitation, the footer
-signature (`**Signature:**` under Footer copy) and the Resources menu item.
-Any link to it from a section's links is set as the quiet `UdLink`, under the
-section's actions, never as a button. The contextual links into its four
+## The thinking behind my work (/undisguised/)
+"The thinking behind my work" at /undisguised/ is page 26 of the canonical
+copy. It is a point of view, not a separate brand: it keeps its URL and
+anchors, and the site links to it informationally — the "How I work" link,
+the feature that closes the homepage's "If you want to read first", the
+Resources menu and the footer's Practice column. (The homepage ribbon and the
+footer signature were retired; `**Signature:**` under Footer copy would bring
+the signature back.) Any link to it from a section's links is set as the
+quiet `UdLink`, under the section's actions, never as a button: Book a free
+chat stays the one primary action. The contextual links into its four
 movements (`/undisguised/#see-clearly` …) are `CONTEXT_LINKS` in
 `site-pages.jsx`, at most one per page; `seo:check` proves each phrase and
 that every `#anchor` link on the site lands on an existing id. The

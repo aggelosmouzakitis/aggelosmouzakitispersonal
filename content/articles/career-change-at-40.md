@@ -170,9 +170,9 @@ WORK WITH ME
 
 ## Talk through what the change would mean
 
-I work with people whose career decisions have become difficult to separate from responsibility, status and self-worth. If that is part of your situation, we can discuss what you are weighing up and whether therapy or coaching would be useful.
+I work with people whose career decisions have become difficult to separate from responsibility, status and self-worth. If that is part of your situation, we can talk through what you are weighing up in a free 30-minute chat, and I'll offer my perspective.
 
-[Book a conversation](/contact/)
+[Book a free chat](/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -245,11 +245,11 @@ Use the site's established long-form CTA design with a clear visual boundary aft
 
 - Eyebrow: `WORK WITH ME`.
 - Heading: `Talk through what the change would mean`.
-- Copy: `I work with people whose career decisions have become difficult to separate from responsibility, status and self-worth. If that is part of your situation, we can discuss what you are weighing up and whether therapy or coaching would be useful.`
-- Button label: `Book a conversation`.
+- Copy: `I work with people whose career decisions have become difficult to separate from responsibility, status and self-worth. If that is part of your situation, we can talk through what you are weighing up in a free 30-minute chat, and I'll offer my perspective.`
+- Button label: `Book a free chat`.
 - Destination: `/contact/`.
 
-The destination is the established enquiry page. Do not describe the conversation as free or imply an automatically booked appointment. Do not repeat this CTA earlier in the article.
+The destination is the established enquiry page. The first conversation is a free 30-minute chat. Do not imply an automatically booked appointment. Do not repeat this CTA earlier in the article.
 
 ### Structured data
 
@@ -282,7 +282,7 @@ The article Markdown is the editorial source of truth. Claude Code must preserve
 - [ ] The financial table contains eight rows with correct amounts and calculations; assumptions and reserve exclusion remain visible beside the example.
 - [ ] The four FAQ questions and complete answers are present in the initial HTML; any imposed accordion is accessible by keyboard and exposes its state correctly.
 - [ ] Seven numbered reference entries retain clickable titles, author/institution details and verified dates.
-- [ ] The single final CTA matches the exact supplied heading, copy and `Book a conversation` button, linking to `/contact/` after References.
+- [ ] The single final CTA matches the exact supplied heading, copy and `Book a free chat` button, linking to `/contact/` after References.
 - [ ] Mobile layouts preserve the reading column, portrait treatment and heading rhythm; the TOC and table wrap without clipped text or whole-page horizontal overflow.
 - [ ] `BlogPosting` uses the correct author, canonical URL, real dates, `en-GB` and editorial word count; no unsupported image, reviewer or FAQ rich-result claims are added.
 - [ ] Compare the rendered article against Part 2 for paragraph boundaries, heading hierarchy, bolding, link anchors, table, FAQ, references and CTA. No editorial rewriting or invented clinical experience has been introduced.

@@ -178,9 +178,9 @@ WORK WITH ME
 
 ## Discuss what makes stopping difficult
 
-I work with professionals whose concerns about mistakes, criticism or performance keep shaping how they work. We can discuss the situation, what you have already tried and whether therapy would be useful for the pattern you want to change.
+I work with professionals whose concerns about mistakes, criticism or performance keep shaping how they work. In a free 30-minute chat, we can talk through the situation and what you have already tried, and I'll offer my perspective on the pattern you want to change.
 
-[Book a conversation](/contact/)
+[Book a free chat](/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -253,11 +253,11 @@ Use the site's established long-form CTA design, separated clearly from Referenc
 
 - Eyebrow: `WORK WITH ME`.
 - Heading: `Discuss what makes stopping difficult`.
-- Copy: `I work with professionals whose concerns about mistakes, criticism or performance keep shaping how they work. We can discuss the situation, what you have already tried and whether therapy would be useful for the pattern you want to change.`
-- Button label: `Book a conversation`.
+- Copy: `I work with professionals whose concerns about mistakes, criticism or performance keep shaping how they work. In a free 30-minute chat, we can talk through the situation and what you have already tried, and I'll offer my perspective on the pattern you want to change.`
+- Button label: `Book a free chat`.
 - Destination: `/contact/`.
 
-Do not add an earlier CTA, describe the conversation as free or imply an automatically booked appointment.
+Do not add an earlier CTA or imply an automatically booked appointment. The first conversation is a free 30-minute chat.
 
 ### Structured data
 
@@ -293,7 +293,7 @@ The article Markdown is the editorial source of truth. Claude Code must preserve
 - [ ] The practical advice retains essential checks, contextual quality criteria and the distinction between a rollback and harmless reversibility.
 - [ ] Four FAQ answers appear completely in the initial HTML; any imposed accordion has accessible controls and keyboard focus.
 - [ ] Ten references retain numbered editorial styling, clickable titles and the verified author, year and publication details.
-- [ ] The exact single final CTA follows References; `Book a conversation` links to `/contact/`.
+- [ ] The exact single final CTA follows References; `Book a free chat` links to `/contact/`.
 - [ ] Mobile reading, portrait, TOC and table remain legible without clipped content or whole-page horizontal overflow.
 - [ ] `BlogPosting` uses the correct canonical, author, real dates, `en-GB` and public word count, with no invented reviewer, diagnosis or FAQ rich-result promise.
 - [ ] Compare the rendered page with Part 2 for wording, paragraph boundaries, headings, bolding, links, lists, table, FAQ, references and CTA. Publish no implementation notes or QA content.

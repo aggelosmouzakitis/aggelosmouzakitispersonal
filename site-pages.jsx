@@ -63,10 +63,10 @@
     ['therapy-for-men', 'Agreeing can end an uncomfortable conversation quickly', '/people-pleasing-in-men/'],
     ['relationship-problems-men', 'Avoiding conflict can reduce tension in the moment and build resentment over time', '/people-pleasing-in-men/'],
     ['executive-burnout-therapy', 'You keep saying yes because dropping something feels irresponsible', '/people-pleasing-in-men/'],
-    // Undisguised: a phrase that already says what one movement of the map is
-    // about links to that movement on /undisguised/, at most one per page.
-    // Phrases about the person, never about the therapy's method: the
-    // manifesto is a point of view, not the way sessions are run.
+    // The thinking behind my work: a phrase that already says what one
+    // movement of the map is about links to that movement on /undisguised/, at
+    // most one per page. Phrases about the person, never about the therapy's
+    // method: it is a point of view, not the way sessions are run.
     ['individual-psychotherapy', 'reacted more strongly than you expected', '/undisguised/#see-clearly'],
     ['therapy-for-men-in-tech', 'the reaction is much bigger than the practical consequence', '/undisguised/#see-clearly'],
     ['executive-burnout-therapy', 'an internal rule that says you should be able to carry all of it', '/undisguised/#see-clearly'],
@@ -158,22 +158,19 @@
   function Btn({ item }) {
     return e('a', { className: 'btn', href: item.href }, item.label, ' ', e(Arrow));
   }
-  // Book a free clarity call is the primary action wherever it appears; everything
+  // Book a free chat is the primary action wherever it appears; everything
   // else is a secondary link. Links whose page is not published are left out.
   const isPrimary = (it) => it.href === CONTACT_URL;
 
-  // Undisguised, the manifesto (/undisguised/), runs through the site as a
-  // thread rather than a promotion: a link to it from another page is never a
-  // button and never sits beside the page's actions. It is set one step
-  // quieter, under them: the Undisguised mark, the copy's lead-in muted
-  // ("The thinking behind my work:") and the name as the link's underlined
-  // word.
+  // The thinking behind my work (/undisguised/) is informational, never a
+  // promotion: a link to it from another page is never a button and never
+  // sits beside the page's actions. It is set one step quieter, under them, as
+  // a plain underlined text link. A lead-in ending in ":" or "?" is muted.
   const UD_URL = '/undisguised/';
   const isUd = (it) => !!it.href && it.href.indexOf(UD_URL) === 0;
   function UdLink({ item }) {
     const m = item.label.match(/^(.*?[:?])\s+(.+)$/);
     return e('a', { className: 'ud-link', href: item.href },
-      e(window.UdMark),
       m ? e('span', { className: 'ud-link__pre' }, m[1]) : null, m ? ' ' : null,
       e('span', { className: 'ud-link__name' }, m ? m[2] : item.label), ' ',
       e('span', { className: 'ud-link__arrow', 'aria-hidden': 'true' }, '→'));
@@ -200,7 +197,8 @@
   // Three variants: feature (a panel with its own heading and the filled
   // button; exploratory pages), inline (a lead line and an outlined button;
   // problem pages) and compact (one line and a text link; service and audience
-  // pages, where Book a free clarity call stays the primary action). Every link is
+  // pages, where Book a free chat stays the primary action). None is filled:
+  // the filled button is kept for Book a free chat. Every link is
   // a plain <a href> to /work-life-check/?source=<page>-<variant>: the check
   // reads the source for its analytics (source_page), then drops it from the
   // address bar; the page's canonical is the bare URL. The wording is the
@@ -215,7 +213,8 @@
     button: 'Take the check',
   };
   const WLC_BUTTON = 'Take the Work & Life Check';
-  // The homepage carries the check in its hero only (WLC_HERO), no panel.
+  // Not on the homepage: Book a free chat is its single action. The check is
+  // reached from Free Tools and the pages below.
   const WLC_PLACEMENTS = {
     'therapy-for-men-in-tech': { after: 'when-work-continues-after-hours', variant: 'inline', source: 'men-in-tech-inline',
       lead: 'Not sure which part of this is actually the problem?',
@@ -241,11 +240,9 @@
       eyebrow: 'Still not sure what you would bring?', headline: 'Start with the situation, not a diagnosis.',
       body: 'The Work & Life Check gives you a structured look at five areas that often bring people here.', button: WLC_BUTTON },
     'work-with-me': { after: 'which-service-fits', variant: 'compact', source: 'work-with-me-compact',
-      body: 'Not sure what kind of help fits yet?', button: 'Take the Work & Life Check first' },
+      body: 'Not sure what kind of help fits yet?', button: WLC_BUTTON },
     blog: { after: 'featured', variant: 'feature', source: 'blog-feature' },
   };
-  // The homepage hero has exactly two actions: Book a free clarity call, then this.
-  const WLC_HERO = { label: WLC_BUTTON, href: wlcHref('home-hero') };
   // The first and featured entry on /free-tools/.
   const WLC_TOOL = {
     label: 'Start here',
@@ -266,7 +263,7 @@
             e('p', { className: 'eyebrow' }, c.eyebrow),
             e('h2', { className: 'wlcta__h', id: 'wlcta-h' }, c.headline),
             e('p', { className: 'p' }, c.body),
-            e('div', { className: 'actions' }, e('a', { className: 'btn', href }, c.button, ' ', e(Arrow))))));
+            e('div', { className: 'actions' }, e('a', { className: 'btn btn--ghost', href }, c.button, ' ', e(Arrow))))));
     }
     if (variant === 'inline') {
       return e('aside', { className: 'read wlcta wlcta--inline', 'aria-label': 'The Work & Life Check' },
@@ -478,16 +475,22 @@
         items.map((it) => e('a', { key: it.href, href: it.href }, it.label, e('span', { 'aria-hidden': 'true' }, '→')))));
   }
 
-  // The page's final "Contact" section as the dark close. A link to
-  // Undisguised stays under the primary action, as its quieter alternative.
+  // The page's final "Contact" section as the dark close. A short first line
+  // ("Let's talk.") is set large, the rest under it; the italic line under the
+  // button (30 minutes · Confidential · No obligation to continue) is its
+  // note. A link to /undisguised/ stays under the primary action, quieter.
   function Close({ s, ctx }) {
-    const ps = s.blocks.filter((b) => b.t === 'p');
+    const ps = s.blocks.filter((b) => b.t === 'p').map((p) => plain(p.text));
     const items = [].concat.apply([], s.blocks.filter((b) => b.t === 'ctas').map((b) => b.items)).filter((it) => it.href);
-    const text = ps.map((p) => plain(p.text)).join(' ');
+    const heading = ps.length > 1 && ps[0].length <= 40 ? ps[0] : null;
+    const text = (heading ? ps.slice(1) : ps).join(' ');
+    const note = s.blocks.filter((b) => b.t === 'meta').map((b) => b.text).join(' ') || null;
     const ud = items.filter(isUd);
     return e(window.CloseBand, {
       label: s.h2,
+      heading,
       text,
+      note,
       actions: items.filter((it) => !isUd(it)).map((it) => e(isPrimary(it) ? Btn : TLink, { key: it.href, item: it })),
       aside: ud.length ? ud.map((it) => e(UdLink, { key: it.label, item: it })) : null,
     });
@@ -498,8 +501,10 @@
   function HeroText({ p, ctx, h1Class, extra, primaryOnly }) {
     const h = p.hero;
     const ps = h.blocks.filter((b) => b.t === 'p');
+    // The italic line under the actions (30 minutes · Confidential · …).
+    const notes = h.blocks.filter((b) => b.t === 'meta');
     let ctas = [].concat.apply([], h.blocks.filter((b) => b.t === 'ctas').map((b) => b.items));
-    // primaryOnly keeps just the page's primary action (Book a free clarity call);
+    // primaryOnly keeps just the page's primary action (Book a free chat);
     // `extra` joins as the second action, after it.
     if (primaryOnly) ctas = ctas.filter(isPrimary);
     if (extra) ctas = ctas.slice(0, 1).concat([extra], ctas.slice(1));
@@ -508,7 +513,8 @@
       e('h1', { className: 'h1' + (h1Class ? ' ' + h1Class : '') + (plain(h.h1).length > 60 ? ' h1--long' : ''), id: 'page-title' }, h.h1),
       h.sub ? e('p', { className: 'sub' }, h.sub) : null,
       ps.map((b, i) => e('p', { key: i, className: 'lead' }, rich(b.text, ctx))),
-      ctas.length ? e(Actions, { items: ctas }) : null);
+      ctas.length ? e(Actions, { items: ctas }) : null,
+      ctas.length ? notes.map((b, i) => e('p', { key: 'n' + i, className: 'meta cta-note' }, e(window.NoteText, { text: b.text }))) : null);
   }
   function Frame({ photo }) {
     return e('figure', { className: 'frame' },
@@ -660,9 +666,9 @@
     return e(React.Fragment, null, e(Hero, { p, ctx }), e(Sections, { p, ctx }));
   }
 
-  // ── The Undisguised map emblem ─────────────────────────────────────────────
-  // The manifesto's figure (its hero, and small on the homepage's Undisguised
-  // ribbon): the map's ring and tick marks, its four points at the diagonals,
+  // ── The map emblem ─────────────────────────────────────────────────────────
+  // The figure in the hero of /undisguised/ (the thinking behind my work):
+  // the map's ring and tick marks, its four points at the diagonals,
   // the way so far drawn from I through II to III, and the ring that marks
   // where you are. `title` makes it an image with that name; without it,
   // decoration.
@@ -709,16 +715,16 @@
   }
 
   // "If you want to read first", continued: below the three resources, under
-  // one heavier rule across the section, Undisguised as the section's own
-  // horizontal close — its label, one sentence and the link on the left, the
-  // four movements on the right.
+  // one heavier rule across the section, the thinking behind my work as the
+  // section's own horizontal close — its label, one sentence and the link on
+  // the left, the four movements on the right.
   function UdFeature({ sub }) {
     const stmt = sub.blocks.find((b) => b.t === 'p');
     const lines = sub.blocks.find((b) => b.t === 'lines');
     const link = [].concat.apply([], sub.blocks.filter((b) => b.t === 'ctas').map((b) => b.items))[0];
     return e('div', { className: 'ud-feature' },
       e('div', { className: 'ud-feature__text' },
-        e('h3', { className: 'ud-feature__label' }, e(window.UdMark), ' ', sub.h3),
+        e('h3', { className: 'ud-feature__label' }, sub.h3),
         stmt ? e('p', { className: 'ud-feature__stmt' }, plain(stmt.text)) : null,
         link ? e('div', { className: 'links' }, e(TLink, { item: link })) : null),
       lines ? e(UdPreview, { lines: lines.lines, base: link ? link.href : UD_URL }) : null);
@@ -741,9 +747,10 @@
         e('span', { className: 'home-hero__axis' }),
         Array.from({ length: 10 }, (_, i) => e('span', { key: i, className: 'home-hero__field', style: { top: (22 + i * 7) + '%' } }))),
       e('div', { className: 'wrap home-hero__in' },
-        // Two actions: Book a free clarity call, then the Work & Life Check. Individual
-        // psychotherapy is reached from the Services menu and Ways to work with me.
-        e('div', { className: 'home-hero__text' }, e(HeroText, { p, ctx, h1Class: 'h1--home', extra: WLC_HERO, primaryOnly: true })),
+        // One action: Book a free chat. Individual psychotherapy is reached from
+        // the Services menu and Ways to work with me; the Work & Life Check
+        // from Free Tools.
+        e('div', { className: 'home-hero__text' }, e(HeroText, { p, ctx, h1Class: 'h1--home', primaryOnly: true })),
         e('figure', { className: 'home-fig' },
           e('span', { className: 'home-fig__disc', 'aria-hidden': 'true' }),
           e('span', { className: 'home-fig__cut', 'aria-hidden': 'true' }),
@@ -765,24 +772,6 @@
           e('div', { className: 'flow home-brings' }, e(Blocks, { blocks: brings.blocks, ctx })))));
     }
 
-    // Undisguised, as a shallow forest ribbon between what brings people here
-    // and the context of the work: the manifesto's emblem, its heading as the
-    // label, its one-line statement and a text link to the map. It leads into
-    // the dark photo split below, so it sits on the deeper forest, under the
-    // site's green rule, with a hairline where the split begins.
-    const ud = S['undisguised-a-manifesto'];
-    if (ud) {
-      const stmt = ud.blocks.find((b) => b.t === 'p');
-      const link = [].concat.apply([], ud.blocks.filter((b) => b.t === 'ctas').map((b) => b.items))[0];
-      out.push(e('section', { key: 'ud', className: 'band ud-ribbon on-dark', id: ud.id, 'aria-labelledby': 'ud-ribbon-h' },
-        e('div', { className: 'wrap ud-ribbon__in' },
-          e('span', { className: 'ud-ribbon__mark' }, e(MapEmblem, { tight: true })),
-          e('div', { className: 'ud-ribbon__text' },
-            e('h2', { className: 'ud-ribbon__label', id: 'ud-ribbon-h' }, ud.h2),
-            stmt ? e('p', { className: 'ud-ribbon__stmt' }, plain(stmt.text)) : null),
-          link ? e('a', { className: 'ud-ribbon__link', href: link.href }, e('span', null, link.label), e(Arrow)) : null)));
-    }
-
     const context = S['work-is-part-of-the-context'];
     if (context) out.push(e(PhotoSplit, { key: 'context', s: context, ctx, photo: HOME_PHOTOS.context, dark: true }));
 
@@ -792,7 +781,7 @@
       const s1 = sentences(ps[0].text);
       const s2 = sentences(ps[1].text);
       // The section's link, then (Actions sets it apart, under the link) the
-      // quiet one to the thinking behind the work, Undisguised.
+      // quiet one to the thinking behind my work (/undisguised/).
       const links = [].concat.apply([], how.blocks.filter((b) => b.t === 'ctas').map((b) => b.items));
       const link = links.length ? { items: links } : null;
       // One reading column: H2, the opening sentence as the lead, then the
@@ -1024,8 +1013,10 @@
   const COUNTER_FROM = 2600;
   // Offered only if sending fails; the address the previous site published.
   const CONTACT_EMAIL = 'aggelos.mouzakitis@gmail.com';
-  // The service the form starts on. Until the visitor changes it, analytics
-  // reads 'none', as it did when the choice started empty.
+  // The service the form starts on, when the document asks for one (it does
+  // not at present: nobody has to choose a service to book a free chat). Until
+  // the visitor changes it, analytics reads 'none', as it did when the choice
+  // started empty.
   const SERVICE_DEFAULT = 'Not sure';
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   function track(name, params) {
@@ -1044,8 +1035,11 @@
     const F = {};
     form.fields.forEach((f) => { F[f.key] = f; });
     const T = form.text;
-    const options = F.service.options;
-    const serviceDefault = (options.find((o) => o.value === SERVICE_DEFAULT) || options[0]).value;
+    // Only name and email are required. A field the document marks
+    // "(optional)" may be left empty; one it leaves out is not asked.
+    const optional = (k) => !F[k] || !!F[k].hint;
+    const options = F.service && F.service.options ? F.service.options : null;
+    const serviceDefault = options ? (options.find((o) => o.value === SERVICE_DEFAULT) || options[0]).value : '';
     const notes = form.blocks.filter((b) => b.t === 'p');
     const noteLinks = [].concat(...form.blocks.filter((b) => b.t === 'ctas').map((b) => b.items)).filter((it) => it.href);
 
@@ -1089,11 +1083,11 @@
         if (!em) return 'Please add your email.';
         return validEmail(em) ? null : 'Please enter a valid email address.';
       }
-      if (k === 'location') return sanitize(val.location) ? null : 'Please add the country you’ll be in.';
-      if (k === 'message') return sanitizeLong(val.message) ? null : 'Please add a short note. ‘Not sure yet’ is fine.';
+      if (k === 'location') return optional(k) || sanitize(val.location) ? null : 'Please add the country you’ll be in.';
+      if (k === 'message') return optional(k) || sanitizeLong(val.message) ? null : 'Please add a short note. ‘Not sure yet’ is fine.';
       return null;
     }
-    const ORDER = ['name', 'email', 'location', 'message'];
+    const ORDER = ['name', 'email', 'location', 'message'].filter((k) => F[k]);
     function validate() {
       const er = {};
       ORDER.forEach((k) => { const m = fieldError(k, v); if (m) er[k] = m; });
@@ -1147,17 +1141,18 @@
       const email = sanitize(v.email);
       const loc = sanitize(v.location).slice(0, 200);
       const msg = sanitizeLong(v.message).slice(0, MAXLEN);
-      const svc = v.service; // the default ("Not sure") unless the visitor chose another
+      const svc = v.service; // the default ("Not sure") unless the visitor chose another; '' when not asked
       const interest = chosen ? slugOf(svc) : 'none';
       // The notification exactly as it arrives. Every visible field; the
-      // location under its label on the form.
+      // location under its label on the form. An optional field left empty
+      // reads "Not given".
       const message = [
         'New enquiry from aggelosmouzakitis.com', '',
         'Name:', name, '',
         'Email:', email, '',
-        F.location.label + ':', loc, '',
-      ].concat(svc ? ['Interest / reason for contact:', svc, ''] : [], [
-        'Message:', msg, '',
+      ].concat(F.location ? [F.location.label + ':', loc || 'Not given', ''] : [],
+        svc ? ['Interest / reason for contact:', svc, ''] : [], [
+        'Message:', msg || 'Not given', '',
         'Page:', window.location.href, '',
         'Submitted:', when.toISOString().slice(0, 16).replace('T', ' ') + ' UTC', '',
         'Reply-to:', email,
@@ -1209,12 +1204,15 @@
 
     const field = (key, input, help) => {
       const f = F[key];
+      if (!f) return null;
       const er = errors[key];
+      const req = !optional(key);
       const desc = [er ? key + '-err' : null, help ? key + '-help' : null].filter(Boolean).join(' ') || undefined;
       return e('div', { className: 'ct-field' },
-        e('label', { className: 'ct-label', htmlFor: 'ct-' + key }, f.label),
+        e('label', { className: 'ct-label', htmlFor: 'ct-' + key }, f.label,
+          f.hint ? [' ', e('span', { key: 'hint', className: 'ct-label__hint' }, f.hint)] : null),
         e(input.tag, Object.assign({
-          id: 'ct-' + key, ref: refs[key], required: true, 'aria-required': 'true',
+          id: 'ct-' + key, ref: refs[key], required: req, 'aria-required': req ? 'true' : undefined,
           'aria-invalid': er ? 'true' : 'false', 'aria-describedby': desc,
           placeholder: f.placeholder, value: v[key], onChange: set(key),
         }, input.props)),
@@ -1244,9 +1242,9 @@
           field('email', { tag: 'input', props: { className: 'ct-input', type: 'email', autoComplete: 'email', inputMode: 'email' } })),
         e('div', { className: 'ct-pair' },
           field('location', { tag: 'input', props: { className: 'ct-input', type: 'text', autoComplete: 'country-name' } }),
-          // Optional, and it starts on "Not sure", so nobody has to decide on
-          // a service before getting in touch.
-          e('div', { className: 'ct-field' },
+          // Only if the document asks for it: optional, and it starts on "Not
+          // sure", so nobody has to decide on a service before getting in touch.
+          options ? e('div', { className: 'ct-field' },
             e('label', { className: 'ct-label', htmlFor: 'ct-service' }, F.service.label,
               F.service.hint ? [' ', e('span', { key: 'hint', className: 'ct-label__hint' }, F.service.hint)] : null),
             e('div', { className: 'ct-select' },
@@ -1254,7 +1252,7 @@
                 options.map((o) => e('option', { key: o.value, value: o.value }, o.label))),
               e('span', { className: 'ct-select__caret', 'aria-hidden': 'true' },
                 e('svg', { width: 10, height: 6, viewBox: '0 0 10 6', focusable: 'false' },
-                  e('path', { d: 'M1 1l4 4 4-4', stroke: 'currentColor', strokeWidth: 1.5, fill: 'none' })))))),
+                  e('path', { d: 'M1 1l4 4 4-4', stroke: 'currentColor', strokeWidth: 1.5, fill: 'none' }))))) : null),
         field('message', { tag: 'textarea', props: { className: 'ct-input ct-textarea', rows: 4, maxLength: MAXLEN } }, count),
         // A failed send: directly above the button, with the address to
         // write to as the way round it.
@@ -1451,7 +1449,9 @@
         // An essay: the Writing page's own close, word for word.
         : e(window.CloseBand, {
           label: a.close.label,
+          heading: a.close.heading,
           text: a.close.text,
+          note: a.close.note,
           actions: a.close.actions.map((it) => e(isPrimary(it) ? Btn : TLink, { key: it.href, item: it })),
         }));
   }
@@ -1488,11 +1488,11 @@
     ReactDOM.createRoot(document.getElementById('root')).render(e(ArticleSite, { id }));
   }
 
-  // ── Undisguised (/undisguised/): the manifesto ─────────────────────────────
-  // The approved design ("Undisguised Manifesto v2"), set from the canonical
-  // copy in its order: hero with the map emblem; the four movements as a
-  // strip of anchors; the roles we learn; four familiar patterns (the site's
-  // rows); the Undisguised Map on forest — the figure held in place while the
+  // ── The thinking behind my work (/undisguised/) ────────────────────────────
+  // The approved design, set from the canonical copy in its order: hero with
+  // the map emblem; the four movements as a strip of anchors; the roles we
+  // learn; four familiar patterns (the site's rows); the map on forest — the
+  // figure held in place while the
   // four movements are read beside it; on strength; the sage aphorism with
   // its widening lines; the epilogue; the close, which returns to the map.
   // The page is static: site-undisguised.js (no React) gives the map its
@@ -1586,7 +1586,7 @@
       e('div', { className: 'wrap home-hero__in' },
         e('div', { className: 'home-hero__text' },
           e('p', { className: 'eyebrow ud-in' }, h.eyebrow),
-          e('h1', { className: 'ud-h1 ud-in', id: 'page-title' }, h.h1.replace(/\.$/, ''), /\.$/.test(h.h1) ? e('span', null, '.') : null),
+          e('h1', { className: 'ud-h1 ud-in' + (h.h1.length > 16 ? ' ud-h1--long' : ''), id: 'page-title' }, h.h1.replace(/\.$/, ''), /\.$/.test(h.h1) ? e('span', null, '.') : null),
           h.sub ? e('p', { className: 'sub ud-in' }, h.sub) : null,
           ps(h.blocks).map((b, i) => e('p', { key: i, className: 'lead ud-in' }, rich(b.text, ctx))),
           e('div', { className: 'actions ud-in' }, ctasOf(h.blocks).map((it) => action(it, '↓')))),
@@ -1632,7 +1632,7 @@
           e('div', { className: 'row__body' }, e('p', { className: 'p' }, rich(it.b, ctx)))))),
         ps(patterns.blocks).map((b, i) => e('p', { key: i, className: 'p ud-note', 'data-reveal': '' }, rich(b.text, ctx))))));
 
-    // The Undisguised Map: the figure, held in place on wide screens while the
+    // The map: the figure, held in place on wide screens while the
     // four movements are read beside it.
     const seq = ps(map.blocks)[0];
     out.push(e('section', { key: 'map', className: 'band ud-map on-dark', id: 'map', 'aria-labelledby': 'map-h' },
@@ -1691,7 +1691,7 @@
         e('div', { className: 'flow' }, eps.map((b, i) => e('p', { key: i, className: 'p' + (i === eps.length - 1 ? ' p--strong' : ''), 'data-reveal': '' }, rich(b.text, ctx))))))));
 
     // The close: back to the map, and the newsletter. No booking action here:
-    // the manifesto ends on its own terms (the header keeps the way to book).
+    // the page ends on its own terms (the header keeps the way to book).
     out.push(e('section', { key: 'close', className: 'band close on-dark ud-close', 'aria-labelledby': 'close-h' },
       e('div', { className: 'read close__in' },
         e('svg', { className: 'ud-close__mark', viewBox: '0 0 48 48', 'aria-hidden': 'true', focusable: 'false' },
@@ -1720,9 +1720,9 @@
     const p = COPY[id];
     if (!p) return null;
     const Page = PAGES[id] || GenericPage;
-    // Undisguised styles only where they are drawn: the emblem on the
-    // homepage and the manifesto, the ribbon and the read-first feature on
-    // the homepage, the manifesto's own on its page.
+    // The map's styles only where they are drawn: the emblem on the homepage
+    // and /undisguised/, the read-first feature on the homepage, the page's
+    // own on /undisguised/.
     const css = CSS + (id === 'home' || id === 'undisguised' ? UD_EMBLEM_CSS : '') +
       (id === 'home' ? UD_HOME_CSS : '') + (id === 'undisguised' ? UD_PAGE_CSS : '') +
       (p.sections.some((s) => s.blocks.some((b) => b.t === 'table')) ? TABLE_CSS : '');
@@ -1767,20 +1767,22 @@
 .inl{color:var(--green);font-weight:600;border-bottom:1.5px solid currentColor}
 .inl:hover{color:var(--green-pressed)}
 .meta{margin:0;font-size:15px;line-height:1.5;color:var(--meta)}
+/* The line under the primary action: 30 minutes · Confidential · … */
+.cta-note{margin-top:14px}
+.flow>.links+.meta,.flow>.actions+.meta{margin-top:12px}
 .related{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font-size:15px;color:var(--meta)}
 
-/* Undisguised, the quiet link (UdLink): under a section's links, one step
-   below them — 15px, the lead-in muted, the name the underlined word. */
+/* The quiet link to /undisguised/ (UdLink): under a section's links, one
+   step below them — 15px, the lead-in muted, the name the underlined word. */
 .ud-aside{margin:0;display:flex;flex-wrap:wrap;gap:0 24px}
 .flow>.links+.ud-aside,.flow>.actions+.ud-aside{margin-top:0}
-.ud-link{--ud-ring:var(--green);display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:.42em;min-height:44px;font-size:15px;font-weight:500;line-height:1.4;color:var(--ink-2);transition:color 180ms}
-.ud-link .ud-mark{margin-right:.28em}
+.ud-link{display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:.42em;min-height:44px;font-size:15px;font-weight:500;line-height:1.4;color:var(--ink-2);transition:color 180ms}
 .ud-link__name{font-weight:650;color:var(--green);border-bottom:1.5px solid currentColor;padding-bottom:1px;transition:color 180ms}
 .ud-link__arrow{color:var(--green);transition:transform 180ms,color 180ms}
 .ud-link:hover{color:var(--heading)}
 .ud-link:hover .ud-link__name,.ud-link:hover .ud-link__arrow{color:var(--green-pressed)}
 .ud-link:hover .ud-link__arrow{transform:translateX(3px)}
-.on-dark .ud-link{--ud-ring:var(--sage);--ud-dot:var(--bone);--ud-cut:var(--forest);color:var(--on-forest)}
+.on-dark .ud-link{color:var(--on-forest)}
 .on-dark .ud-link__name,.on-dark .ud-link__arrow{color:var(--bone)}
 .on-dark .ud-link:hover{color:var(--bone)}
 .on-dark .ud-link:hover .ud-link__name,.on-dark .ud-link:hover .ud-link__arrow{color:var(--sage)}
@@ -2181,8 +2183,8 @@ ${TABLE_CSS}
 .art-cta .close__actions+.art-cta__p{margin-top:36px}
 `;
 
-  // The Undisguised map emblem (MapEmblem): the manifesto's hero figure and
-  // the homepage ribbon's mark. Strokes keep their width at any size.
+  // The map emblem (MapEmblem): the hero figure on /undisguised/. Strokes
+  // keep their width at any size.
   const UD_EMBLEM_CSS = `
 .ud-emblem{display:block;width:100%;height:100%;overflow:visible}
 .ud-emblem *{vector-effect:non-scaling-stroke}
@@ -2190,10 +2192,9 @@ ${TABLE_CSS}
 .ud-emblem__ring{fill:none;stroke:var(--bone);stroke-opacity:.4;stroke-width:1}
 .ud-emblem__inner{fill:none;stroke:var(--bone);stroke-opacity:.14;stroke-width:1;stroke-dasharray:2 4}
 /* The arc scales with the figure (its draw-in is measured along the path):
-   about 2.5px wide on the manifesto's hero, 2px on the ribbon. */
+   about 2.5px wide on the hero of /undisguised/. */
 .ud-emblem .ud-emblem__arc{vector-effect:none;fill:none;stroke:var(--sage);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:1}
 .ud-hero .ud-emblem__arc{stroke-width:.55}
-.ud-ribbon .ud-emblem__arc{stroke-width:2}
 .ud-emblem__node{fill:var(--bone)}
 .ud-emblem__node--now{fill:var(--sage)}
 .ud-emblem__node--next{fill:var(--forest);stroke:var(--bone);stroke-opacity:.7;stroke-width:1}
@@ -2201,29 +2202,14 @@ ${TABLE_CSS}
 .ud-emblem__label{font-family:var(--font-body);font-weight:700;font-size:3.6px;letter-spacing:.08em;fill:var(--sage)}
 `;
 
-  // Homepage only: the Undisguised ribbon after "What brings people here" and
-  // the feature that closes "If you want to read first".
+  // Homepage only: the feature that closes "If you want to read first".
   const UD_HOME_CSS = `
-/* Ribbon: shallow, on the deeper forest, the site's green rule above it and
-   a hairline where the dark photo split below begins. Emblem · label and
-   statement · link; the link wraps under the statement on narrow screens. */
-.ud-ribbon{background:var(--forest-deep,#101A16);color:var(--bone);border-top:2px solid var(--green);border-bottom:1px solid var(--rule-forest)}
-.ud-ribbon__in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px clamp(24px,3.5vw,48px);padding-block:clamp(36px,4.4vw,56px)}
-.ud-ribbon__mark{display:block;width:clamp(72px,7vw,96px);aspect-ratio:1}
-.ud-ribbon .ud-emblem__node--next{fill:var(--forest-deep,#101A16)}
-.ud-ribbon__label{margin:0 0 10px;font-family:var(--font-body);font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--sage)}
-.ud-ribbon__stmt{margin:0;max-width:26em;font-family:var(--font-heading);font-size:clamp(22px,calc(18px + 1vw),30px);font-weight:650;line-height:1.2;letter-spacing:-.02em;color:var(--bone);text-wrap:balance}
-.ud-ribbon__link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:600;line-height:1.3;color:var(--bone);white-space:nowrap;transition:gap 180ms,color 180ms}
-.ud-ribbon__link>span:first-child{border-bottom:1.5px solid var(--sage);padding-bottom:2px}
-.ud-ribbon__link:hover{color:var(--sage);gap:12px}
-@media (max-width:899px){.ud-ribbon__in{grid-template-columns:auto minmax(0,1fr)}.ud-ribbon__mark{width:64px;align-self:start}.ud-ribbon__link{grid-column:2;justify-self:start}}
-@media (max-width:599px){.ud-ribbon__in{grid-template-columns:minmax(0,1fr);row-gap:14px}.ud-ribbon__mark{display:none}.ud-ribbon__link{grid-column:auto;white-space:normal}}
-
-/* Read first: Undisguised under one heavier rule, as the section's own close:
+/* Read first: the thinking behind my work under one heavier rule, as the
+   section's own close:
    label, sentence and link; then the four movements as stations on a line
    (the first filled: where the map begins), each a link to its part. */
 .ud-feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end;gap:30px clamp(40px,5vw,72px);margin-top:clamp(48px,5vw,72px);padding-top:28px;border-top:2px solid var(--heading)}
-.ud-feature__label{--ud-ring:var(--green-pressed);--ud-cut:var(--sage-bg);display:flex;align-items:center;gap:10px;margin:0 0 14px;font-family:var(--font-body);font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--green-pressed)}
+.ud-feature__label{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-family:var(--font-body);font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--green-pressed)}
 .ud-feature__stmt{margin:0;max-width:24em;font-family:var(--font-heading);font-size:clamp(21px,calc(19px + .5vw),25px);font-weight:650;line-height:1.25;letter-spacing:-.015em;color:var(--heading);text-wrap:balance}
 .ud-feature .links{margin-top:12px}
 .ud-preview{list-style:none;margin:0 0 6px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -2238,11 +2224,13 @@ ${TABLE_CSS}
 @media (max-width:599px){.ud-preview{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
 `;
 
-  // /undisguised/ only: the manifesto. Values from the approved design.
+  // /undisguised/ only: the thinking behind my work. Values from the
+  // approved design.
   const UD_PAGE_CSS = `
 /* Hero: the homepage's composition (.home-hero, .home-fig) */
 .ud-h1{margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(44px,calc(20px + 6.2vw),108px);line-height:.96;letter-spacing:-.045em;color:var(--heading)}
 .ud-h1 span{color:var(--green)}
+.ud-h1--long{font-size:clamp(40px,calc(16px + 4.4vw),84px);line-height:.98;letter-spacing:-.04em;text-wrap:balance}
 .ud-hero .sub{max-width:22em}
 .ud-hero .lead{max-width:32em}
 .ud-hero .home-fig__img .ud-emblem{position:absolute;inset:0}
@@ -2284,7 +2272,7 @@ ${TABLE_CSS}
 .ud-note{margin-top:32px;max-width:36em}
 @media (max-width:759px){.ud-roles{grid-template-columns:minmax(0,1fr)}}
 
-/* The Undisguised Map */
+/* The map */
 .ud-map{background:var(--forest);color:var(--bone)}
 .ud-map__in{padding-block:var(--sec)}
 .ud-map .eyebrow{color:var(--sage)}

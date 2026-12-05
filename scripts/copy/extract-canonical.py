@@ -20,7 +20,7 @@ including the tools, so it is kept separate and small).
 Besides plain Markdown, the document uses a few labelled lines, each read
 here and never published as written:
   **Eyebrow:** text    the small label above a section's H2 or an H3
-  **Question:** text   a reflective question, set apart (Undisguised)
+  **Question:** text   a reflective question, set apart (/undisguised/)
   **Note:** text       an editorial note about a page (before its Hero);
                        kept with the page data, never rendered
   **Signature:** label · text   the footer's signature link (Footer copy)
@@ -67,7 +67,7 @@ TYPE_BY_URL = {
     '/blog/': 'writing',
     '/contact/': 'contact',
     '/confidentiality/': 'legal',
-    '/undisguised/': 'manifesto',
+    '/undisguised/': 'perspective',
     '/therapy-for-men/': 'audience',
     '/therapy-for-software-engineers/': 'audience',
     '/fees-and-practicalities/': 'resource',
@@ -79,7 +79,7 @@ TYPE_BY_URL = {
 # essays (site-articles.js, scripts/articles/articles.js `listing`); an entry
 # whose essay is not published is left off the page rather than shown dead.
 CTA_HREF = {
-    'Book a free clarity call': '/contact/',
+    'Book a free chat': '/contact/',
     'Individual psychotherapy': '/individual-psychotherapy/',
     'Explore individual psychotherapy': '/individual-psychotherapy/',
     'How individual psychotherapy works': '/individual-psychotherapy/',
@@ -129,17 +129,14 @@ CTA_HREF = {
     'Take the career reflection': '/free-tools/quit-your-job/',
     'The loneliness and emotional pressure that founders experience': '/blog/the-loneliness-and-emotional-pressure-that-founders-experience/',
     'Read the reviews on GrowthMentor': 'https://www.growthmentor.com/mentors/aggelos-m#reviews-section',
-    'Read Undisguised': 'https://undisguisednotes.substack.com/',
-    'Read the Undisguised newsletter': 'https://undisguisednotes.substack.com/',
-    # The manifesto (/undisguised/). A link to it from another page is set as
-    # the site's quiet signature link (site-pages.jsx, UdLink); on the page
-    # itself, a link to its own map becomes a plain in-page anchor.
-    'Explore the Undisguised Map': '/undisguised/#map',
-    'Return to the Map': '/undisguised/#map',
-    'Explore the manifesto': '/undisguised/',
-    'The thinking behind my work: Undisguised': '/undisguised/',
-    'My philosophy: Undisguised': '/undisguised/',
-    'Prefer to read first? Explore Undisguised': '/undisguised/',
+    'Read the newsletter': 'https://undisguisednotes.substack.com/',
+    # The thinking behind my work (/undisguised/). A link to it from another
+    # page is a quiet text link (site-pages.jsx, UdLink), never a button; on
+    # the page itself, a link to its own map becomes a plain in-page anchor.
+    'Explore the map': '/undisguised/#map',
+    'Return to the map': '/undisguised/#map',
+    'The thinking behind my work': '/undisguised/',
+    'Read it in full': '/undisguised/',
     'Read': None,
 }
 
@@ -172,7 +169,7 @@ NAV_HREF = {
     'Achievement & Self-Worth': '/achievement-self-worth/',
     'Considering Therapy': '/considering-therapy/',
     'Therapy vs Coaching': '/therapy-vs-coaching/',
-    'Undisguised': '/undisguised/',
+    'The Thinking Behind My Work': '/undisguised/',
     'Writing': '/blog/',
     'Free Tools': '/free-tools/',
     'Reviews': '/reviews/',
@@ -180,19 +177,23 @@ NAV_HREF = {
 
 # ── The enquiry form on /contact/ (its "Enquiry form" section) ───────────────
 FORM_SECTION = 'enquiry-form'
-FORM_SUBMIT = 'Request a free clarity call'
+FORM_SUBMIT = 'Book a free chat'
 # Each field's wording → the field it is: its id, validation and heading in
 # the notification (site-pages.jsx, ContactForm). Fields are found by this key,
 # never by their position, so reordering or rewording them cannot send one
 # field's value under another's heading. "(optional)" after a label is drawn
-# as its hint.
+# as its hint, and the field is then not required. Only name and email must be
+# in the document (FORM_REQUIRED); the others may be left out of it, and the
+# form then simply does not ask for them ('service' is not asked at present).
 FORM_FIELDS = {
     'Name': 'name',
     'Email': 'email',
+    'Country you’ll be in': 'location',
     'Country you’ll be in for the call': 'location',
     'Service': 'service',
     'What would you like to talk about?': 'message',
 }
+FORM_REQUIRED = ('name', 'email')
 # The service choices: the wording shown → the value the notification, the
 # Leads sheet and GA4 have always received.
 SERVICE_VALUE = {
@@ -565,7 +566,8 @@ def main(path):
             submit = next((b for b in spec['blocks'] if b['t'] == 'submit'), None)
             text = {b['key']: b['text'] for b in spec['blocks'] if b['t'] == 'text'}
             keys = [f['key'] for f in fields]
-            gone = [k for k in FORM_FIELDS.values() if k not in keys]
+            gone = [k for k in FORM_REQUIRED if k not in keys]
+            gone += [f['key'] for f in fields if f['key'] in FORM_REQUIRED and f.get('hint')]
             gone += [k for k in FORM_TEXT.values() if k != 'placeholder' and k not in text]
             if gone or not submit or len(set(keys)) != len(keys):
                 raise SystemExit(f'{url}: the enquiry form is incomplete (missing {gone or "its button"}, or a field twice)')

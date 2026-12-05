@@ -399,7 +399,7 @@ Render the 13 numbered references using the supplied editorial reference treatme
 
 ### Final CTA
 
-Use the site's established long-form CTA design after a clear visual boundary beneath References. The partner-facing CTA in this brief overrides the generic `Book a conversation` button. Use one primary button, with the other two actions as quieter text links.
+Use the site's established long-form CTA design after a clear visual boundary beneath References. The partner-facing CTA in this brief overrides the generic `Book a free chat` button. Use one primary button, with the other two actions as quieter text links.
 
 - Eyebrow: `WORK WITH ME`.
 - Exact heading: `If he is willing to talk to somebody`.
@@ -410,7 +410,7 @@ Use the site's established long-form CTA design after a clear visual boundary be
 - Final sentence: `If the difficulty is now primarily between the two of you, couples therapy may be a better starting point.`
 - Final text link: `Couples therapy →`; destination `/couples-therapy/`.
 
-Keep this an optional next step. Do not imply that the reader must persuade him, that she should contact the therapist covertly, that the initial conversation is free or that online therapy is available regardless of location. Add no other CTA block.
+Keep this an optional next step. Do not imply that the reader must persuade him, that she should contact the therapist covertly or that online therapy is available regardless of location. Add no other CTA block.
 
 ### Structured data
 

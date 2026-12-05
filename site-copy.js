@@ -35,12 +35,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
-          }, {
-            "label": "Individual psychotherapy",
-            "href": "/individual-psychotherapy/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -85,19 +85,6 @@ window.SITE_COPY = {
           }]
         }]
       }, {
-        "h2": "Undisguised · A manifesto",
-        "id": "undisguised-a-manifesto",
-        "blocks": [{
-          "t": "p",
-          "text": "Living deliberately, rather than by fear, approval, performance or inherited expectations."
-        }, {
-          "t": "ctas",
-          "items": [{
-            "label": "Explore the Undisguised Map",
-            "href": "/undisguised/#map"
-          }]
-        }]
-      }, {
         "h2": "Work is part of the context",
         "id": "work-is-part-of-the-context",
         "blocks": [{
@@ -134,7 +121,7 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "The thinking behind my work: Undisguised",
+            "label": "The thinking behind my work",
             "href": "/undisguised/"
           }]
         }]
@@ -192,7 +179,7 @@ window.SITE_COPY = {
           "text": "**Writing** is where I go further into work, relationships, ambition, anxiety and career decisions."
         }, {
           "t": "p",
-          "text": "**Free Tools** currently includes two short reflections on burnout and wanting to leave a job."
+          "text": "**Free Tools** currently includes three short reflections on work, burnout and wanting to leave a job."
         }, {
           "t": "ctas",
           "items": [{
@@ -207,7 +194,7 @@ window.SITE_COPY = {
           }]
         }, {
           "t": "sub",
-          "h3": "Undisguised · The map",
+          "h3": "The thinking behind my work",
           "blocks": [{
             "t": "p",
             "text": "A way of understanding what drives us and making more deliberate choices about how we live."
@@ -217,7 +204,7 @@ window.SITE_COPY = {
           }, {
             "t": "ctas",
             "items": [{
-              "label": "Explore the manifesto",
+              "label": "Read it in full",
               "href": "/undisguised/"
             }]
           }]
@@ -233,9 +220,6 @@ window.SITE_COPY = {
           "items": [{
             "label": "Read more about me",
             "href": "/about/"
-          }, {
-            "label": "My philosophy: Undisguised",
-            "href": "/undisguised/"
           }]
         }]
       }, {
@@ -243,19 +227,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you think this might fit, tell me briefly what brings you here."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
         }, {
-          "t": "ctas",
-          "items": [{
-            "label": "Prefer to read first? Explore Undisguised",
-            "href": "/undisguised/"
-          }]
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -359,13 +343,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If the way I work sounds useful, get in touch."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -386,9 +376,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -451,25 +444,34 @@ window.SITE_COPY = {
         }, {
           "t": "p",
           "text": "If you are not sure, describe the situation when you contact me and I will tell you which service seems most appropriate."
+        }, {
+          "t": "p",
+          "text": "Standard sessions are €100 or £90 each."
+        }, {
+          "t": "ctas",
+          "items": [{
+            "label": "Fees and practicalities",
+            "href": "/fees-and-practicalities/"
+          }]
         }]
       }, {
         "h2": "How to start",
         "id": "how-to-start",
         "blocks": [{
           "t": "p",
-          "text": "Send a short note about what brings you here and where you are currently located. If the situation falls within what I offer, we arrange an initial conversation."
+          "text": "Let’s talk."
         }, {
           "t": "p",
-          "text": "The first conversation is a free 30-minute clarity call. Standard sessions after that are €100 or £90 each."
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
-          }, {
-            "label": "Fees and practicalities",
-            "href": "/fees-and-practicalities/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -490,9 +492,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -600,8 +605,8 @@ window.SITE_COPY = {
             "a": "Fee",
             "b": "€100 or £90 per session"
           }, {
-            "a": "Introductory call",
-            "b": "Free 30-minute clarity call"
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
           }]
         }, {
           "t": "p",
@@ -663,13 +668,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you want to talk about whether individual psychotherapy fits, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -693,9 +704,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -797,8 +811,8 @@ window.SITE_COPY = {
             "a": "Fee",
             "b": "€100 or £90 per standard session"
           }, {
-            "a": "Introductory call",
-            "b": "Free 30-minute clarity call"
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
           }]
         }, {
           "t": "p",
@@ -850,13 +864,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If both of you want to talk about the relationship, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -877,9 +897,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -980,8 +1003,8 @@ window.SITE_COPY = {
             "a": "Fee",
             "b": "€100 or £90 per session"
           }, {
-            "a": "Introductory call",
-            "b": "Free 30-minute clarity call"
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
           }]
         }, {
           "t": "p",
@@ -1023,13 +1046,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "Tell me the professional decision you are trying to make."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -1053,9 +1082,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -1164,13 +1196,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you are not sure which category fits, describe the situation rather than choosing the service first."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -1194,9 +1232,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -1335,8 +1376,8 @@ window.SITE_COPY = {
             "a": "Fee",
             "b": "€100 or £90 per session"
           }, {
-            "a": "Introductory call",
-            "b": "Free 30-minute clarity call"
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
           }]
         }, {
           "t": "p",
@@ -1392,13 +1433,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If this sounds like the kind of context you want your therapist to understand, get in touch."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -1422,9 +1469,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -1554,8 +1604,8 @@ window.SITE_COPY = {
             "a": "Fee",
             "b": "€100 or £90 per session"
           }, {
-            "a": "Introductory call",
-            "b": "Free 30-minute clarity call"
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
           }]
         }, {
           "t": "p",
@@ -1604,13 +1654,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If the company is taking up more of your life than you want it to, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -1634,9 +1690,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -1763,8 +1822,8 @@ window.SITE_COPY = {
             "a": "Fee",
             "b": "€100 or £90 per session"
           }, {
-            "a": "Introductory call",
-            "b": "Free 30-minute clarity call"
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
           }]
         }, {
           "t": "p",
@@ -1820,13 +1879,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "Book a consultation if you want a private place to think about what is going on."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -1850,9 +1915,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -1916,8 +1984,8 @@ window.SITE_COPY = {
             "a": "Fee",
             "b": "€100 or £90 per session"
           }, {
-            "a": "Introductory call",
-            "b": "Free 30-minute clarity call"
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
           }]
         }, {
           "t": "p",
@@ -1966,13 +2034,22 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you would prefer to work in Greek, mention it when you contact me."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
+        }, {
+          "t": "p",
+          "text": "If you would prefer to talk in Greek, mention it when you get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -1996,9 +2073,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -2090,13 +2170,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If the relationship is the reason you are looking for therapy, say that directly."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -2117,9 +2203,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -2218,13 +2307,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you are going through a separation or divorce and want somewhere to think clearly, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -2245,9 +2340,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -2374,13 +2472,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If work has become a regular source of conflict at home, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -2405,9 +2509,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -2554,13 +2661,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you have been functioning through exhaustion for a while, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -2584,9 +2697,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -2688,13 +2804,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you have been circling the same career decision for months, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -2716,9 +2838,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -2808,13 +2933,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If the same analysis keeps restarting, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -2838,9 +2969,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -2946,13 +3080,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If achievement has started carrying more psychological weight than you want it to, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -2973,9 +3113,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -3046,13 +3189,10 @@ window.SITE_COPY = {
         "id": "the-first-conversation",
         "blocks": [{
           "t": "p",
-          "text": "Send a short note about what brings you here and where you are located."
+          "text": "The first conversation is a free, confidential 30-minute chat. You can bring a specific problem or simply what has been on your mind, and I’ll offer my perspective and help where I can. There is no expectation that it leads to therapy."
         }, {
           "t": "p",
-          "text": "If the situation fits what I offer, we arrange an initial conversation. The relevant fee and any location-specific practicalities are made clear before ongoing work begins."
-        }, {
-          "t": "p",
-          "text": "The first conversation is a free 30-minute clarity call, and ongoing sessions are €100 or £90 each."
+          "text": "If you do decide to start therapy, ongoing sessions are €100 or £90 each. The fee and any location-specific practicalities are made clear before ongoing work begins."
         }, {
           "t": "ctas",
           "items": [{
@@ -3065,13 +3205,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you want to find out whether this fits, book a consultation."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -3320,7 +3466,7 @@ window.SITE_COPY = {
           "h3": "Is the first conversation free?",
           "blocks": [{
             "t": "p",
-            "text": "Yes. The first conversation is a free 30-minute clarity call."
+            "text": "Yes. It is a free, confidential 30-minute chat. You can talk through whatever is on your mind and I’ll offer my perspective and help where I can. There is no obligation to continue."
           }]
         }]
       }, {
@@ -3331,7 +3477,7 @@ window.SITE_COPY = {
           "h3": "What happens when I contact you?",
           "blocks": [{
             "t": "p",
-            "text": "Send a short description of what brings you here and where you are currently located. I read it myself. If the situation falls within what I offer, we arrange an initial conversation."
+            "text": "Send a short note through the contact form. I read it myself and reply by email to arrange a time for a free 30-minute chat."
           }]
         }, {
           "t": "sub",
@@ -3470,13 +3616,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you have a question that is specific to your situation, ask it directly."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -3552,16 +3704,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If the way I work sounds right for you, you can read more about therapy or get in touch."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Considering therapy",
-            "href": "/considering-therapy/"
-          }, {
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -3637,7 +3792,7 @@ window.SITE_COPY = {
             "label": "Considering therapy",
             "href": "/considering-therapy/"
           }, {
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
         }]
@@ -3823,15 +3978,15 @@ window.SITE_COPY = {
           }]
         }]
       }, {
-        "h2": "Undisguised",
-        "id": "undisguised",
+        "h2": "Newsletter",
+        "id": "newsletter",
         "blocks": [{
           "t": "p",
-          "text": "Undisguised is my email newsletter. It includes essays and shorter ideas about work, relationships, identity and psychotherapy, including pieces that do not need to become permanent website articles."
+          "text": "I also write an email newsletter. It includes essays and shorter ideas about work, relationships, identity and psychotherapy, including pieces that do not need to become permanent website articles."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Read Undisguised",
+            "label": "Read the newsletter",
             "href": "https://undisguisednotes.substack.com/"
           }]
         }]
@@ -3840,16 +3995,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you have already spent a long time thinking about something and want to talk about it directly, get in touch."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Considering therapy",
-            "href": "/considering-therapy/"
-          }, {
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -3859,18 +4017,21 @@ window.SITE_COPY = {
       "name": "Contact",
       "url": "/contact/",
       "type": "contact",
-      "seoTitle": "Free 30-Minute Clarity Call | Aggelos Mouzakitis",
-      "metaDescription": "A free 30-minute clarity call to talk through something you’re stuck with, get an honest outside perspective and consider next steps. No obligation to continue.",
+      "seoTitle": "Book a Free 30-Minute Chat | Aggelos Mouzakitis",
+      "metaDescription": "Talk through whatever is weighing on you in a free, confidential 30-minute conversation with Aggelos Mouzakitis. No sales pitch and no obligation to continue.",
       "hero": {
         "eyebrow": "CONTACT",
-        "h1": "Start with what’s been on your mind.",
+        "h1": "Let’s talk.",
         "sub": "Free · 30 minutes · Online · Confidential",
         "blocks": [{
           "t": "p",
-          "text": "30 minutes on something you’re stuck with. I’ll give you my honest take and suggest next steps where I can. You can leave it at one call."
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
+        }, {
+          "t": "p",
+          "text": "You can bring a specific problem, a situation you’re dealing with or a concern you haven’t fully put into words. You don’t need to be in crisis or looking for a therapist. There’s no sales pitch and no expectation to continue, and what we discuss is confidential within professional and legal limits."
         }, {
           "t": "meta",
-          "text": "If you’d like, we can record the call and I’ll send you a short written summary."
+          "text": "If you’d like, we can record the conversation and I’ll send you a short written summary."
         }]
       },
       "sections": [{
@@ -3907,39 +4068,23 @@ window.SITE_COPY = {
         }, {
           "t": "field",
           "key": "location",
-          "label": "Country you’ll be in for the call"
-        }, {
-          "t": "field",
-          "key": "service",
-          "label": "Service",
-          "hint": "(optional)",
-          "options": [{
-            "label": "Not sure",
-            "value": "Not sure"
-          }, {
-            "label": "Individual psychotherapy",
-            "value": "Individual Psychotherapy"
-          }, {
-            "label": "Couples therapy",
-            "value": "Couples Therapy"
-          }, {
-            "label": "Professional coaching",
-            "value": "Professional Coaching"
-          }]
+          "label": "Country you’ll be in",
+          "hint": "(optional)"
         }, {
           "t": "field",
           "key": "message",
           "label": "What would you like to talk about?",
+          "hint": "(optional)",
           "placeholder": "A sentence or two is enough. You don’t need to have it all worked out."
         }],
         "submit": {
           "t": "submit",
-          "label": "Request a free clarity call"
+          "label": "Book a free chat"
         },
         "text": {
           "sending": "Sending…",
           "success": "Thanks for getting in touch.",
-          "successMessage": "I’ll read your message personally and email you to arrange a time for our free 30-minute clarity call.",
+          "successMessage": "I’ll read your message personally and email you to arrange a time for our free 30-minute chat.",
           "error": "Your message couldn’t be sent. Please try again.",
           "emailLink": "You can also email me directly."
         },
@@ -4013,27 +4158,27 @@ window.SITE_COPY = {
     "undisguised": {
       "id": "undisguised",
       "num": 26,
-      "name": "Undisguised",
+      "name": "The Thinking Behind My Work",
       "url": "/undisguised/",
-      "type": "manifesto",
-      "seoTitle": "Undisguised: A Manifesto for Living Deliberately | Aggelos Mouzakitis",
-      "metaDescription": "A manifesto by Aggelos Mouzakitis on understanding what drives us, questioning the roles we’ve learned to play and making more deliberate choices about how we live.",
-      "navLabel": "Undisguised",
-      "note": "Undisguised is a point of view, not a clinical model, a treatment method or a service. The four familiar patterns (Ambition, Independence, Responsibility, Being liked) describe where things show up; the four movements of the map (See Clearly, Choose Deliberately, Act Courageously, Live Connected) are something to return to, not a fixed sequence of steps.",
+      "type": "perspective",
+      "seoTitle": "The Thinking Behind My Work | Aggelos Mouzakitis",
+      "metaDescription": "The thinking behind Aggelos Mouzakitis’s work: understanding what drives us, questioning the roles we’ve learned to play and making more deliberate choices.",
+      "navLabel": "The Thinking Behind My Work",
+      "note": "The thinking behind my work is a point of view, not a clinical model, a treatment method or a service, and not a separate brand. The page keeps its original URL (/undisguised/) and anchors. The four familiar patterns (Ambition, Independence, Responsibility, Being liked) describe where things show up; the four movements of the map (See Clearly, Choose Deliberately, Act Courageously, Live Connected) are something to return to, not a fixed sequence of steps.",
       "hero": {
-        "eyebrow": "UNDISGUISED · A MANIFESTO",
-        "h1": "Undisguised.",
+        "eyebrow": "A POINT OF VIEW",
+        "h1": "The thinking behind my work.",
         "sub": "Living deliberately, rather than by fear, approval, performance or inherited expectations.",
         "blocks": [{
           "t": "p",
-          "text": "Undisguised is an approach to life about understanding what drives us, questioning the roles we’ve learned to play, and making more deliberate choices about how we live."
+          "text": "It’s about understanding what drives us, questioning the roles we’ve learned to play, and making more deliberate choices about how we live. It isn’t a clinical model, a treatment method or a service."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Explore the Undisguised Map",
+            "label": "Explore the map",
             "href": "/undisguised/#map"
           }, {
-            "label": "Read the Undisguised newsletter",
+            "label": "Read the newsletter",
             "href": "https://undisguisednotes.substack.com/"
           }]
         }]
@@ -4106,8 +4251,8 @@ window.SITE_COPY = {
           "text": "These patterns have different explanations for different people. They’re worth examining when they become difficult to change, even when they’re costing us something important."
         }]
       }, {
-        "h2": "The Undisguised Map",
-        "id": "the-undisguised-map",
+        "h2": "The map",
+        "id": "the-map",
         "eyebrow": "Something to return to",
         "blocks": [{
           "t": "p",
@@ -4209,18 +4354,18 @@ window.SITE_COPY = {
           "text": "We can get better at recognizing these patterns and deciding how we want to respond."
         }]
       }, {
-        "h2": "The Undisguised Map",
-        "id": "the-undisguised-map",
+        "h2": "The map",
+        "id": "the-map",
         "blocks": [{
           "t": "p",
-          "text": "The Undisguised Map is something to return to when we notice ourselves slipping into familiar ways of living without much thought."
+          "text": "The map is something to return to when we notice ourselves slipping into familiar ways of living without much thought."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Return to the Map",
+            "label": "Return to the map",
             "href": "/undisguised/#map"
           }, {
-            "label": "Read Undisguised",
+            "label": "Read the newsletter",
             "href": "https://undisguisednotes.substack.com/"
           }]
         }]
@@ -4246,9 +4391,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -4333,8 +4481,8 @@ window.SITE_COPY = {
             "a": "Fee",
             "b": "€100 or £90 per session"
           }, {
-            "a": "Introductory call",
-            "b": "Free 30-minute clarity call"
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
           }]
         }, {
           "t": "p",
@@ -4383,13 +4531,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "Tell me briefly what has been happening and where you are currently located."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -4413,9 +4567,12 @@ window.SITE_COPY = {
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -4497,8 +4654,8 @@ window.SITE_COPY = {
             "a": "Fee",
             "b": "€100 or £90 per session"
           }, {
-            "a": "Introductory call",
-            "b": "Free 30-minute clarity call"
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
           }]
         }, {
           "t": "p",
@@ -4547,13 +4704,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If work keeps occupying more of your life than you want it to, tell me what has been happening."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     },
@@ -4564,19 +4727,22 @@ window.SITE_COPY = {
       "url": "/fees-and-practicalities/",
       "type": "resource",
       "seoTitle": "Therapy Fees & Practicalities | Aggelos Mouzakitis",
-      "metaDescription": "Online therapy costs €100 or £90 for a standard session. Session length, frequency, languages, the free introductory call and longer couples sessions.",
+      "metaDescription": "Online therapy costs €100 or £90 for a standard session. Session length, frequency, languages, the free 30-minute chat and longer couples sessions.",
       "hero": {
         "eyebrow": "FEES & PRACTICALITIES",
         "h1": "Fees and practicalities.",
         "blocks": [{
           "t": "p",
-          "text": "Individual psychotherapy sessions cost €100 or £90 and usually last 50–60 minutes. The first conversation is a free 30-minute clarity call."
+          "text": "Individual psychotherapy sessions cost €100 or £90 and usually last 50–60 minutes. The first conversation is a free 30-minute chat and doesn’t commit you to anything."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       },
       "sections": [{
@@ -4640,10 +4806,10 @@ window.SITE_COPY = {
         "id": "the-first-conversation",
         "blocks": [{
           "t": "p",
-          "text": "Send a short note about what brings you here and where you are located. I read it myself. If the situation fits what I offer, we arrange an introductory call."
+          "text": "The first conversation is free and separate from the fees above. Send a short note through the contact form and I’ll reply to arrange a 30-minute chat. You can talk through whatever is on your mind, and there is no obligation to continue."
         }, {
           "t": "p",
-          "text": "The call gives us both a chance to consider whether working together makes sense before ongoing sessions are agreed."
+          "text": "If you later decide to start therapy or coaching, we agree the fee and the practical arrangements before ongoing sessions begin."
         }, {
           "t": "ctas",
           "items": [{
@@ -4676,13 +4842,19 @@ window.SITE_COPY = {
         "id": "contact",
         "blocks": [{
           "t": "p",
-          "text": "If you have a practical question that is specific to your situation, include it in your message."
+          "text": "Let’s talk."
+        }, {
+          "t": "p",
+          "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch."
         }, {
           "t": "ctas",
           "items": [{
-            "label": "Book a free clarity call",
+            "label": "Book a free chat",
             "href": "/contact/"
           }]
+        }, {
+          "t": "meta",
+          "text": "30 minutes · Confidential · No obligation to continue"
         }]
       }]
     }

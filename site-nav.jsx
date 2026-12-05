@@ -72,7 +72,7 @@ window.SITE_NAV = {
             "href": "/therapy-vs-coaching/"
           },
           {
-            "label": "Undisguised",
+            "label": "The Thinking Behind My Work",
             "href": "/undisguised/"
           },
           {
@@ -95,18 +95,14 @@ window.SITE_NAV = {
       }
     ],
     "cta": {
-      "label": "Book a free clarity call",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },
   "footer": {
     "brand": "Aggelos.",
     "tagline": "BACP-registered psychotherapist · Background in tech, product & growth",
-    "signature": {
-      "label": "Undisguised",
-      "text": "The thinking behind my work",
-      "href": "/undisguised/"
-    },
+    "signature": null,
     "groups": [
       {
         "label": "Work with me",
@@ -197,6 +193,10 @@ window.SITE_NAV = {
           {
             "label": "Therapy vs Coaching",
             "href": "/therapy-vs-coaching/"
+          },
+          {
+            "label": "The Thinking Behind My Work",
+            "href": "/undisguised/"
           },
           {
             "label": "Writing",

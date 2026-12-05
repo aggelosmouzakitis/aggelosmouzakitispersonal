@@ -405,9 +405,9 @@ window.SITE_ARTICLE_PAGES["burnout-at-work"] = {
     "id": "talk-through-exhaustion",
     "eyebrow": "WORK WITH ME",
     "h2": "Talk through what has left you exhausted",
-    "text": "I work with people whose working lives have become difficult to sustain. An initial conversation can help us consider what needs attention and whether psychotherapy would be useful. If the situation calls for medical care, changes at work or another kind of support, that should be part of the discussion.",
+    "text": "I work with people whose working lives have become difficult to sustain. In a free 30-minute chat, we can talk through what has left you exhausted and what needs attention, and I’ll offer my perspective. If the situation calls for medical care, changes at work or another kind of support, that should be part of the discussion.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

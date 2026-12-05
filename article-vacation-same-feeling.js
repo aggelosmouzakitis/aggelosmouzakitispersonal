@@ -86,12 +86,11 @@ window.SITE_ARTICLE_PAGES["vacation-same-feeling"] = {
   "cta": null,
   "close": {
     "label": "Contact",
-    "text": "If you have already spent a long time thinking about something and want to talk about it directly, get in touch.",
+    "heading": "Let’s talk.",
+    "text": "If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch.",
+    "note": "30 minutes · Confidential · No obligation to continue",
     "actions": [{
-      "label": "Considering therapy",
-      "href": "/considering-therapy/"
-    }, {
-      "label": "Book a free clarity call",
+      "label": "Book a free chat",
       "href": "/contact/"
     }]
   },

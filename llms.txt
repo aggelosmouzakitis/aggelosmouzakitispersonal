@@ -19,7 +19,8 @@ and situations.
 - Fees: €100 or £90 per standard session (individual psychotherapy, a standard
   50–60-minute couples session or professional coaching). The fee for the
   longer couples session is agreed separately before booking.
-- The first conversation is a free 30-minute clarity call.
+- The first conversation is a free, confidential 30-minute chat online, with no
+  obligation to continue. It is separate from the fees for ongoing sessions.
 - Clients are across the UK and Europe, including Ireland and Greece, with the UK as the main focus.
 - Professional rules depend on where both therapist and client are located;
   eligibility is confirmed before ongoing therapy begins.
@@ -31,7 +32,7 @@ and situations.
 - [Individual Psychotherapy](https://aggelosmouzakitis.com/individual-psychotherapy/): Online individual psychotherapy for relationships, burnout, anxiety, difficult decisions and recurring patterns, with a BACP-registered psychotherapist.
 - [Couples Therapy](https://aggelosmouzakitis.com/couples-therapy/): Online couples therapy for recurring conflict, emotional distance and relationships affected by work, pressure and major life changes.
 - [Professional Coaching](https://aggelosmouzakitis.com/professional-coaching/): Career and leadership coaching for experienced people in tech, startups and business with a real decision to make: leaving, going independent or stepping up.
-- [Fees & Practicalities](https://aggelosmouzakitis.com/fees-and-practicalities/): Online therapy costs €100 or £90 for a standard session. Session length, frequency, languages, the free introductory call and longer couples sessions.
+- [Fees & Practicalities](https://aggelosmouzakitis.com/fees-and-practicalities/): Online therapy costs €100 or £90 for a standard session. Session length, frequency, languages, the free 30-minute chat and longer couples sessions.
 
 ## Who I work with
 
@@ -56,7 +57,7 @@ and situations.
 
 - [Considering Therapy](https://aggelosmouzakitis.com/considering-therapy/): A plain explanation of what psychotherapy with Aggelos Mouzakitis is like, what happens in sessions, how often therapy meets and whether it may fit.
 - [Therapy vs Coaching](https://aggelosmouzakitis.com/therapy-vs-coaching/): A practical guide to the difference between psychotherapy and professional coaching, especially for career decisions, anxiety, recurring patterns and problems that cross between work and personal life.
-- [Undisguised](https://aggelosmouzakitis.com/undisguised/): A manifesto by Aggelos Mouzakitis on understanding what drives us, questioning the roles we’ve learned to play and making more deliberate choices about how we live.
+- [The Thinking Behind My Work](https://aggelosmouzakitis.com/undisguised/): The thinking behind Aggelos Mouzakitis’s work: understanding what drives us, questioning the roles we’ve learned to play and making more deliberate choices.
 - [FAQ](https://aggelosmouzakitis.com/faq/): Practical answers about services, session length, frequency, fees, confidentiality, languages and online psychotherapy with Aggelos Mouzakitis.
 - [Writing](https://aggelosmouzakitis.com/blog/): Essays on work, ambition, burnout, relationships, career decisions, anxiety, achievement and the psychological life behind demanding careers.
 - [Free Tools](https://aggelosmouzakitis.com/free-tools/): Short reflection tools for burnout, difficult career decisions and situations where work has become hard to separate from the rest of life.
@@ -87,7 +88,7 @@ and situations.
 ## About and contact
 
 - [About](https://aggelosmouzakitis.com/about/): About Aggelos Mouzakitis, BACP-registered psychotherapist with integrative, EMDR and somatic training and 18+ years in technology, product and growth.
-- [Contact](https://aggelosmouzakitis.com/contact/): A free 30-minute clarity call to talk through something you’re stuck with, get an honest outside perspective and consider next steps. No obligation to continue.
+- [Contact](https://aggelosmouzakitis.com/contact/): Talk through whatever is weighing on you in a free, confidential 30-minute conversation with Aggelos Mouzakitis. No sales pitch and no obligation to continue.
 - [Confidentiality](https://aggelosmouzakitis.com/confidentiality/): Information about confidentiality, clinical supervision, records, communication and the limits that apply to psychotherapy with Aggelos Mouzakitis.
 
 ## Notes
@@ -99,13 +100,13 @@ and situations.
   requires one, and may list the name as Angelos Mouzakitis. The practice is based in Ireland and works
   primarily online; where a listing differs from this site on location, fee or
   format, this site is current.
-- Undisguised (https://aggelosmouzakitis.com/undisguised/) is Aggelos Mouzakitis's point of view on
-  living deliberately: a manifesto, not a clinical model, treatment method,
-  assessment or service. It names four familiar patterns (Ambition,
-  Independence, Responsibility, Being liked) and four movements (See Clearly,
-  Choose Deliberately, Act Courageously, Live Connected); the movements are
-  something to return to, not a fixed sequence of steps. The Undisguised
-  newsletter is at https://undisguisednotes.substack.com/.
+- The thinking behind my work (https://aggelosmouzakitis.com/undisguised/) is Aggelos
+  Mouzakitis's point of view on living deliberately: not a clinical model,
+  treatment method, assessment, service or separate brand. It names four
+  familiar patterns (Ambition, Independence, Responsibility, Being liked) and
+  four movements (See Clearly, Choose Deliberately, Act Courageously, Live
+  Connected); the movements are something to return to, not a fixed sequence
+  of steps. His newsletter is at https://undisguisednotes.substack.com/.
 - The previous business and career advisory site has been retired; its
   service, tool and Greek-language (/el/) URLs redirect to their closest
   current page or return 410 Gone.

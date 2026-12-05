@@ -4,7 +4,7 @@
 // Plain React in one closure (nothing leaks but the exports below), compiled
 // by babel like the other .jsx bundles, loaded on every page after site-nav.js (the header and footer wording, generated from the
 // canonical copy) and before the page's own bundle. Exposes on window:
-//   ChromeStyles, SiteHeader, SiteFooterX, CloseBand, LegacyShell, UdMark,
+//   ChromeStyles, SiteHeader, SiteFooterX, CloseBand, CTA_NOTE, NoteText, LegacyShell, UdMark,
 //   EXTERNAL, CONTACT_URL, currentPath
 //
 // Visual reference: "Direction v4" (one grid, one type scale, one of each
@@ -133,11 +133,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .close__text{margin:0 auto;max-width:24ch;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + .7vw),32px);font-weight:650;line-height:1.18;letter-spacing:-0.02em;color:var(--bone);text-wrap:balance}
 .close__text--long{max-width:56ch;font-family:var(--font-body);font-size:clamp(18px,calc(17px + .2vw),20px);font-weight:400;line-height:1.6;letter-spacing:0;color:var(--on-forest)}
 .close__actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 28px;margin-top:32px}
+/* A short opening line ("Let's talk.") over a longer sentence. */
+.close__text + .close__text--long{margin-top:18px}
+/* The small line under the primary action (30 minutes · Confidential …). */
+.close__note{margin:16px 0 0;font-size:14px;line-height:1.5;letter-spacing:.01em;color:var(--on-forest-2)}
+/* A "·"-separated line breaks only between its parts (NoteText). */
+.nw{white-space:nowrap}
 /* A quieter pathway under the primary action (UdLink, site-pages.jsx). */
 .close__aside{display:flex;flex-wrap:wrap;justify-content:center;margin:14px 0 0}
 
-/* The Undisguised mark: the manifesto map's ring with its "you are here"
-   point at I. It signs every quiet link to /undisguised/. */
+/* The map's ring with its "you are here" point at I (/undisguised/). */
 .ud-mark{flex:0 0 auto;width:16px;height:16px;overflow:visible}
 .ud-mark__ring{fill:none;stroke:var(--ud-ring,currentColor);stroke-width:1.6}
 .ud-mark__dot{fill:var(--ud-dot,var(--heading));stroke:var(--ud-cut,var(--bone));stroke-width:1.8}
@@ -219,7 +224,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 
   // ─── HEADER ──────────────────────────────────────────────────────────────────
   // Desktop (≥1080px): Home · About · Services ▾ · Resources ▾ · FAQ and the
-  // outlined Book a free clarity call. Services and Resources are disclosure buttons
+  // outlined Book a free chat. Services and Resources are disclosure buttons
   // (aria-expanded/aria-controls) over a bone panel; Escape closes and returns
   // focus to the button, as do a click outside and focus leaving the nav.
   // Below 1080px one Menu button opens a bone panel: Services and Resources as
@@ -395,11 +400,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
     }, ce('span'), ce('span'), ce('span')))), mobile);
   }
 
-  // ─── UNDISGUISED MARK ────────────────────────────────────────────────────────
-  // The ring of the Undisguised map with its point at I ("you are here"), drawn
-  // at text size beside the footer signature and the quiet links to the
-  // manifesto. Colours come from --ud-ring, --ud-dot and --ud-cut (the ground it
-  // sits on, which the point cuts out of the ring).
+  // ─── MAP MARK ────────────────────────────────────────────────────────────────
+  // The ring of the map on /undisguised/ with its point at I ("you are here"),
+  // drawn at text size. Kept for the footer signature, should the document give
+  // one again; quiet links to /undisguised/ no longer carry it. Colours come
+  // from --ud-ring, --ud-dot and --ud-cut (the ground it sits on, which the
+  // point cuts out of the ring).
   function UdMark() {
     return ce('svg', {
       className: 'ud-mark',
@@ -423,33 +429,55 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 
   // ─── CLOSE ───────────────────────────────────────────────────────────────────
   // The dark, centred close of a page: its "Contact" heading set as a label,
-  // one sentence, the primary action (and any secondary links, on dark).
-  // `aside` is a quieter pathway set under the actions, never beside the
-  // primary one.
+  // an optional short opening line (`heading`, "Let's talk."), one sentence or
+  // paragraph, the primary action (and any secondary links, on dark), and the
+  // small line under it (`note`). `aside` is a quieter pathway set under the
+  // actions, never beside the primary one.
+  const CTA_NOTE = '30 minutes · Confidential · No obligation to continue';
+  // A "·"-separated line whose parts each stay on one line, so a narrow screen
+  // breaks it between them ("No obligation to continue" is never split).
+  function NoteText({
+    text
+  }) {
+    const parts = String(text).split(' · ');
+    return ce(React.Fragment, null, parts.map((t, i) => ce(React.Fragment, {
+      key: i
+    }, i ? ' · ' : null, ce('span', {
+      className: 'nw'
+    }, t))));
+  }
   function CloseBand({
     label,
+    heading,
     text,
     actions,
+    note,
     aside
   }) {
-    const long = text && text.length > 110;
+    const long = text && (text.length > 110 || !!heading);
     return ce('section', {
       className: 'band close on-dark',
       'aria-labelledby': label ? 'close-h' : undefined,
-      'aria-label': label ? undefined : 'Book a free clarity call'
+      'aria-label': label ? undefined : 'Book a free chat'
     }, ce('div', {
       className: 'read close__in'
     }, label ? ce('h2', {
       id: 'close-h',
       className: 'close__label'
-    }, label) : null, text ? ce('p', {
+    }, label) : null, heading ? ce('p', {
+      className: 'close__text'
+    }, heading) : null, text ? ce('p', {
       className: 'close__text' + (long ? ' close__text--long' : '')
     }, text) : null, ce('div', {
       className: 'close__actions',
-      style: text || label ? null : {
+      style: text || label || heading ? null : {
         marginTop: 0
       }
-    }, actions), aside ? ce('p', {
+    }, actions), note ? ce('p', {
+      className: 'close__note'
+    }, ce(NoteText, {
+      text: note
+    })) : null, aside ? ce('p', {
       className: 'close__aside'
     }, aside) : null));
   }
@@ -545,7 +573,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
     cta = true
   }) {
     const cta0 = NAV_DATA.nav.cta || {
-      label: 'Book a free clarity call',
+      label: 'Book a free chat',
       href: CONTACT_URL
     };
     return ce(React.Fragment, null, ce(ChromeStyles), ce(SiteHeader), ce('main', {
@@ -564,7 +592,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
         href: cta0.href
       }, cta0.label, ce('span', {
         'aria-hidden': 'true'
-      }, '→'))
+      }, '→')),
+      note: CTA_NOTE
     }) : null), ce(SiteFooterX));
   }
   Object.assign(window, {
@@ -572,6 +601,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
     SiteHeader,
     SiteFooterX,
     CloseBand,
+    CTA_NOTE,
+    NoteText,
     LegacyShell,
     UdMark,
     EXTERNAL,

@@ -308,9 +308,9 @@ window.SITE_ARTICLE_PAGES["career-change-anxiety"] = {
     "id": "talk-through-the-career-decision-you-keep-returning-to",
     "eyebrow": "WORK WITH ME",
     "h2": "Talk through the career decision you keep returning to",
-    "text": "If you are considering a change and finding the decision difficult to resolve, you can enquire about working with Aggelos. An initial conversation can explore whether professional coaching or psychotherapy fits your situation, including the practical constraints and any recurring patterns involved. The choice remains yours.",
+    "text": "If you are considering a change and finding the decision difficult to resolve, you can talk it through with Aggelos in a free 30-minute chat, including the practical constraints and any recurring patterns involved. The choice remains yours.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

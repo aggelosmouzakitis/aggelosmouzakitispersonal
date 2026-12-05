@@ -117,14 +117,14 @@ Name:
 Email:
 <email>
 
-Country you’ll be in for the call:
-<location>
+Country you’ll be in:
+<location, or "Not given": optional>
 
-Interest / reason for contact:      (Not sure, unless another service was chosen)
+Interest / reason for contact:      (only if the form asks for a service; it does not at present)
 <service>
 
 Message:
-<full message>
+<full message, or "Not given": optional>
 
 Page:
 <page URL>

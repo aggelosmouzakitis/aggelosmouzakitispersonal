@@ -271,7 +271,7 @@ WORK WITH ME
 
 If this has become a recurring problem at work or at home, we can start with the situations that keep repeating and work out what would need to change. I work mainly with men in tech, business and demanding careers, online.
 
-[Book a consultation](/contact/)
+[Book a free chat](/contact/)
 
 *Online sessions · English or Greek · [Fees and practicalities](/fees-and-practicalities/)*
 
@@ -339,7 +339,7 @@ Use the site's established long-form CTA design, clearly separated from Referenc
 - Eyebrow: `WORK WITH ME`.
 - Exact heading: `When agreeing to everything has started costing you`.
 - First paragraph: `If this has become a recurring problem at work or at home, we can start with the situations that keep repeating and work out what would need to change. I work mainly with men in tech, business and demanding careers, online.`
-- Primary button: `Book a consultation`; destination `/contact/`.
+- Primary button: `Book a free chat`; destination `/contact/`.
 - Final sentence: `*Online sessions · English or Greek · [Fees and practicalities](/fees-and-practicalities/)*`.
 
 Add no earlier CTA, sticky booking bar, popup, testimonial or promotional card.

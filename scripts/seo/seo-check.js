@@ -63,6 +63,11 @@ const RETIRED_LABELS = [
   /working globally/i, /\bworldwide\b/i,
   /psychotherapy \/ decision coaching/i, /career strategy consulting/i,
   /solo business growth consulting/i,
+  // The first conversation is "a free chat" (Book a free chat), never a
+  // clarity, discovery or introductory call or a consultation; and the
+  // thinking behind the work is not a manifesto or a brand.
+  /clarity call/i, /discovery call/i, /introductory call/i, /book a consultation/i,
+  /book a conversation/i, /\bmanifesto\b/i,
   // ("Not sure where to start?" was retired with the old /start-here/ flow; it
   // is back, by brief, as the eyebrow of the homepage Work & Life Check panel.)
 ];

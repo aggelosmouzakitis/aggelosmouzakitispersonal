@@ -308,9 +308,9 @@ window.SITE_ARTICLE_PAGES["imposter-syndrome-at-work"] = {
     "id": "discuss-the-pattern-behind-the-doubt",
     "eyebrow": "WORK WITH ME",
     "h2": "Discuss the pattern behind the doubt",
-    "text": "I work with professionals whose concerns about competence keep shaping how they work, even when the feedback is positive. We can discuss the situation, the behaviour you want to change and whether therapy is an appropriate way to work on it.",
+    "text": "I work with professionals whose concerns about competence keep shaping how they work, even when the feedback is positive. In a free 30-minute chat, we can talk through the situation and the behaviour you want to change, and I’ll offer my perspective.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

@@ -502,9 +502,16 @@ function extract(a) {
     // eslint-disable-next-line no-eval
     eval(fs.readFileSync(path.join(ROOT, 'site-copy.jsx'), 'utf8'));
     const writing = window.SITE_COPY.pages.blog.sections.find((s) => s.id === 'contact');
+    // As the Writing page sets it (site-pages.jsx, Close): a short first line
+    // ("Let's talk.") as the close's heading, the rest under it, and the
+    // italic line under the button as its note.
+    const ps = writing.blocks.filter((b) => b.t === 'p').map((b) => b.text);
+    const heading = ps.length > 1 && ps[0].length <= 40 ? ps[0] : null;
     close = {
       label: writing.h2,
-      text: writing.blocks.filter((b) => b.t === 'p').map((b) => b.text).join(' '),
+      heading,
+      text: (heading ? ps.slice(1) : ps).join(' '),
+      note: writing.blocks.filter((b) => b.t === 'meta').map((b) => b.text).join(' ') || null,
       actions: [].concat(...writing.blocks.filter((b) => b.t === 'ctas').map((b) => b.items)).filter((it) => it.href),
     };
   }

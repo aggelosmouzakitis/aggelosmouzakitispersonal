@@ -460,7 +460,7 @@ window.SITE_ARTICLE_PAGES["people-pleasing-in-men"] = {
     "h2": "When agreeing to everything has started costing you",
     "text": "If this has become a recurring problem at work or at home, we can start with the situations that keep repeating and work out what would need to change. I work mainly with men in tech, business and demanding careers, online.",
     "button": {
-      "label": "Book a consultation",
+      "label": "Book a free chat",
       "href": "/contact/"
     },
     "blocks": [{
@@ -468,7 +468,7 @@ window.SITE_ARTICLE_PAGES["people-pleasing-in-men"] = {
       "text": "If this has become a recurring problem at work or at home, we can start with the situations that keep repeating and work out what would need to change. I work mainly with men in tech, business and demanding careers, online."
     }, {
       "t": "button",
-      "label": "Book a consultation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }, {
       "t": "p",

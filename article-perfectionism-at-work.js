@@ -313,9 +313,9 @@ window.SITE_ARTICLE_PAGES["perfectionism-at-work"] = {
     "id": "discuss-what-makes-stopping-difficult",
     "eyebrow": "WORK WITH ME",
     "h2": "Discuss what makes stopping difficult",
-    "text": "I work with professionals whose concerns about mistakes, criticism or performance keep shaping how they work. We can discuss the situation, what you have already tried and whether therapy would be useful for the pattern you want to change.",
+    "text": "I work with professionals whose concerns about mistakes, criticism or performance keep shaping how they work. In a free 30-minute chat, we can talk through the situation and what you have already tried, and I’ll offer my perspective on the pattern you want to change.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

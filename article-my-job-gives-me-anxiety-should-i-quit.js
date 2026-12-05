@@ -273,9 +273,9 @@ window.SITE_ARTICLE_PAGES["my-job-gives-me-anxiety-should-i-quit"] = {
     "id": "talk-through-the-decision-about-your-job",
     "eyebrow": "WORK WITH ME",
     "h2": "Talk through the decision about your job",
-    "text": "I work with people whose career decisions are tied up with anxiety, self-worth or repeated difficulty choosing. If you would like help examining what is keeping this decision open, tell me briefly what is happening. We can discuss whether psychotherapy, professional coaching or another kind of support fits your situation.",
+    "text": "I work with people whose career decisions are tied up with anxiety, self-worth or repeated difficulty choosing. If you would like help examining what is keeping this decision open, tell me briefly what is happening and we can talk it through in a free 30-minute chat.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

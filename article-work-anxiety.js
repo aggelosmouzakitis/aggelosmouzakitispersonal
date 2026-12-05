@@ -408,9 +408,9 @@ window.SITE_ARTICLE_PAGES["work-anxiety"] = {
     "id": "talk-through-work-anxiety",
     "eyebrow": "WORK WITH ME",
     "h2": "Talk through what is happening around work",
-    "text": "I work with people whose anxiety around work is affecting how they spend their days or how they are at home. An initial conversation can help us consider what needs attention and whether working together makes sense. If another kind of support fits better, I will say so.",
+    "text": "I work with people whose anxiety around work is affecting how they spend their days or how they are at home. In a free 30-minute chat, we can talk through what is happening and what needs attention, and I’ll offer my perspective. If another kind of support fits better, I will say so.",
     "button": {
-      "label": "Book a conversation",
+      "label": "Book a free chat",
       "href": "/contact/"
     }
   },

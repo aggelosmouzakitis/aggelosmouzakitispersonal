@@ -172,9 +172,9 @@ WORK WITH ME
 
 ## Talk through the pattern behind your exhaustion
 
-If you are still delivering but finding work increasingly difficult to sustain, you can enquire about working with Aggelos. An initial conversation can explore what is happening, what kind of support you need and whether psychotherapy is appropriate. Practical changes at work may be part of that discussion.
+If you are still delivering but finding work increasingly difficult to sustain, you can talk it through with Aggelos in a free 30-minute chat: what is happening and what kind of support might help. Practical changes at work may be part of that discussion.
 
-[Book a conversation](/contact/)
+[Book a free chat](/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -246,13 +246,13 @@ Exact heading: `Talk through the pattern behind your exhaustion`.
 
 Exact copy:
 
-> If you are still delivering but finding work increasingly difficult to sustain, you can enquire about working with Aggelos. An initial conversation can explore what is happening, what kind of support you need and whether psychotherapy is appropriate. Practical changes at work may be part of that discussion.
+> If you are still delivering but finding work increasingly difficult to sustain, you can talk it through with Aggelos in a free 30-minute chat: what is happening and what kind of support might help. Practical changes at work may be part of that discussion.
 
-Exact button label: `Book a conversation`.
+Exact button label: `Book a free chat`.
 
 Destination: `/contact/`.
 
-This is the site's enquiry route. Do not add a promise of free treatment, an immediate appointment, a fixed recovery timeline or a diagnostic score. Do not introduce another CTA above the article or within its sections.
+This is the site's enquiry route. The first conversation is a free 30-minute chat; ongoing sessions are not free. Do not add a promise of an immediate appointment, a fixed recovery timeline or a diagnostic score. Do not introduce another CTA above the article or within its sections.
 
 ### Structured data
 
@@ -280,7 +280,7 @@ The article Markdown is the editorial source of truth. Claude Code must preserve
 - [ ] Recovery H3s, manager conversation and evidence caveats remain in their specified positions.
 - [ ] Four FAQ questions and full answers are available in HTML, with accessible behaviour if an accordion is used.
 - [ ] Ten numbered references are preserved after FAQ, with correct titles, authors, dates and links.
-- [ ] Final CTA follows References; exact heading, copy and sole `Book a conversation` button lead to `/contact/`.
+- [ ] Final CTA follows References; exact heading, copy and sole `Book a free chat` button lead to `/contact/`.
 - [ ] Mobile text, long headings, TOC items, references and table wrap without page overflow; established article spacing, link contrast and tap targets are retained.
 - [ ] `BlogPosting` matches visible content and real author/publisher identities; no `FAQPage`, invented review claim or diagnostic-test schema.
 - [ ] Public prose, paragraphs, lists, table, links and sparse bold emphasis match Part 2 exactly; no implementation notes are published.

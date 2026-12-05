@@ -160,9 +160,9 @@ WORK WITH ME
 
 ## A conversation about what keeps work on your mind
 
-If work keeps occupying your evenings, we can look at what happens when you try to stop and what you expect checking to prevent. You can bring the practical demands of the job into that conversation. Describe what is happening and where you are located, and we can discuss whether psychotherapy, coaching or another form of support fits.
+If work keeps occupying your evenings, we can use a free 30-minute chat to look at what happens when you try to stop and what you expect checking to prevent. You can bring the practical demands of the job into that conversation, and I'll offer my perspective on what might help.
 
-[Book a conversation](/contact/)
+[Book a free chat](/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -228,11 +228,11 @@ Use the site's established long-form CTA design after the References section, vi
 
 - Eyebrow: `WORK WITH ME`
 - Heading: `A conversation about what keeps work on your mind`
-- Copy: `If work keeps occupying your evenings, we can look at what happens when you try to stop and what you expect checking to prevent. You can bring the practical demands of the job into that conversation. Describe what is happening and where you are located, and we can discuss whether psychotherapy, coaching or another form of support fits.`
-- Button label: `Book a conversation`
+- Copy: `If work keeps occupying your evenings, we can use a free 30-minute chat to look at what happens when you try to stop and what you expect checking to prevent. You can bring the practical demands of the job into that conversation, and I'll offer my perspective on what might help.`
+- Button label: `Book a free chat`
 - Destination: `https://aggelosmouzakitis.com/contact/`
 
-The contact destination is an enquiry form. Do not add claims about a free session, immediate booking or guaranteed suitability.
+The contact destination is an enquiry form. The first conversation is a free 30-minute chat. Do not add claims about immediate booking or guaranteed suitability.
 
 ### Structured data
 

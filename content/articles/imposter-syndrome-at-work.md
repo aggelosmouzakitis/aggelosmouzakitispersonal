@@ -175,9 +175,9 @@ WORK WITH ME
 
 ## Discuss the pattern behind the doubt
 
-I work with professionals whose concerns about competence keep shaping how they work, even when the feedback is positive. We can discuss the situation, the behaviour you want to change and whether therapy is an appropriate way to work on it.
+I work with professionals whose concerns about competence keep shaping how they work, even when the feedback is positive. In a free 30-minute chat, we can talk through the situation and the behaviour you want to change, and I'll offer my perspective.
 
-[Book a conversation](/contact/)
+[Book a free chat](/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -252,11 +252,11 @@ Use the site's established long-form CTA design, with a clear visual boundary af
 
 - Eyebrow: `WORK WITH ME`.
 - Heading: `Discuss the pattern behind the doubt`.
-- Copy: `I work with professionals whose concerns about competence keep shaping how they work, even when the feedback is positive. We can discuss the situation, the behaviour you want to change and whether therapy is an appropriate way to work on it.`
-- Button label: `Book a conversation`.
+- Copy: `I work with professionals whose concerns about competence keep shaping how they work, even when the feedback is positive. In a free 30-minute chat, we can talk through the situation and the behaviour you want to change, and I'll offer my perspective.`
+- Button label: `Book a free chat`.
 - Destination: `/contact/`.
 
-This is the established enquiry destination. Do not describe the conversation as free or imply an automatically booked appointment. Retain the contextual `/imposter-syndrome-therapy/` link in the body. Do not add an earlier CTA.
+This is the established enquiry destination. The first conversation is a free 30-minute chat. Do not imply an automatically booked appointment. Retain the contextual `/imposter-syndrome-therapy/` link in the body. Do not add an earlier CTA.
 
 ### Structured data
 
@@ -292,7 +292,7 @@ The article Markdown is the editorial source of truth. Claude Code must preserve
 - [ ] All seven behavioural bullets and both bold distinctions remain; the practical experiment retains required quality checks and makes no outcome guarantee.
 - [ ] Four FAQ answers are complete in the initial HTML; any imposed accordion uses accessible controls and visible focus.
 - [ ] Eight references retain numbered editorial styling, clickable titles and verified author/date/journal details.
-- [ ] The exact single final CTA appears after References with `Book a conversation` linking to `/contact/`.
+- [ ] The exact single final CTA appears after References with `Book a free chat` linking to `/contact/`.
 - [ ] Mobile typography, portrait, TOC and table remain readable without clipped text or whole-page horizontal overflow.
 - [ ] `BlogPosting` uses the correct author, canonical, actual dates, `en-GB` and editorial word count; no unsupported diagnosis, reviewer, image or FAQ rich-result claims are added.
 - [ ] Compare the rendered article with Part 2 for wording, paragraph boundaries, headings, emphasis, links, list, table, FAQ, references and CTA; confirm only the authorised link substitution was made.

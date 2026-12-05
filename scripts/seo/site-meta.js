@@ -189,7 +189,7 @@ const CANONICAL = [
   ['considering-therapy', '0.7', 'monthly', 'Considering Therapy'],
   ['fees-and-practicalities', '0.7', 'monthly', 'Fees & Practicalities'],
   ['therapy-vs-coaching', '0.7', 'monthly', 'Therapy vs Coaching'],
-  ['undisguised', '0.6', 'monthly', 'Undisguised'],
+  ['undisguised', '0.6', 'monthly', 'The Thinking Behind My Work'],
   ['faq', '0.6', 'monthly', 'FAQ'],
   ['reviews', '0.6', 'monthly', 'Reviews'],
   ['free-tools', '0.5', 'monthly', 'Free Tools'],
@@ -254,7 +254,7 @@ function faqOf(c) {
 const PAGE_TYPE = { about: 'ProfilePage', contact: 'ContactPage', 'free-tools': 'CollectionPage' };
 // A page whose H1 changed after its share card was published gets a new card
 // file: /img/* is served immutable, so the old URL keeps the old picture.
-const OG_FILE = { 'free-tools': 'free-tools-2', contact: 'contact-2' };
+const OG_FILE = { 'free-tools': 'free-tools-2', contact: 'contact-3', undisguised: 'undisguised-2' };
 
 // The free tools in the order /free-tools/ shows them (the Work & Life Check
 // first, the entry point) — the ItemList and llms.txt use the same order.

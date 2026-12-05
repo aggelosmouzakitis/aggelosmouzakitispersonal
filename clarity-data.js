@@ -1121,7 +1121,7 @@ window.CLARITY_DATA['quit-your-job'] = {
     count: '20 questions',
     start: 'Start assessment →'
   },
-  // Result links: the related page and the consultation route (the labels
+  // Result links: the related page and the free chat (the labels
   // are the Free Tools page's own, from the canonical copy).
   cta: {
     heading: 'Want another perspective?',
@@ -1129,7 +1129,7 @@ window.CLARITY_DATA['quit-your-job'] = {
       label: 'Career Change & Decisions',
       href: '/career-transition-therapy/'
     }, {
-      label: 'Book a free clarity call',
+      label: 'Book a free chat',
       href: '/contact/',
       primary: true
     }]
@@ -2295,7 +2295,7 @@ window.CLARITY_DATA['burned-out'] = {
       label: 'Burnout & Can\u2019t Switch Off',
       href: '/executive-burnout-therapy/'
     }, {
-      label: 'Book a free clarity call',
+      label: 'Book a free chat',
       href: '/contact/',
       primary: true
     }]

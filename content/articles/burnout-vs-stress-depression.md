@@ -160,9 +160,9 @@ WORK WITH ME
 
 ## Discuss what has changed and what support may help
 
-If work pressure, overthinking or difficulty stopping is affecting your life, we can discuss what has been happening and whether psychotherapy with me would be appropriate. Where medical assessment or a different kind of support is needed, that belongs in the conversation too.
+If work pressure, overthinking or difficulty stopping is affecting your life, we can talk through what has been happening in a free 30-minute chat, and I'll offer my perspective. Where medical assessment or a different kind of support is needed, that belongs in the conversation too.
 
-[Book a conversation](/contact/)
+[Book a free chat](/contact/)
 
 ## PART 3 — CLAUDE CODE IMPLEMENTATION NOTES
 
@@ -231,11 +231,11 @@ Use the site's established long-form CTA design, clearly separated from Referenc
 
 - Eyebrow: `WORK WITH ME`.
 - Heading: `Discuss what has changed and what support may help`.
-- Copy: `If work pressure, overthinking or difficulty stopping is affecting your life, we can discuss what has been happening and whether psychotherapy with me would be appropriate. Where medical assessment or a different kind of support is needed, that belongs in the conversation too.`
-- Button label: `Book a conversation`.
+- Copy: `If work pressure, overthinking or difficulty stopping is affecting your life, we can talk through what has been happening in a free 30-minute chat, and I'll offer my perspective. Where medical assessment or a different kind of support is needed, that belongs in the conversation too.`
+- Button label: `Book a free chat`.
 - Destination: `/contact/`.
 
-This is an ordinary practice enquiry. Do not present the button as urgent support, place it within the urgent-help section, promise a free consultation or imply an automatically booked appointment. Add no earlier CTA.
+This is an ordinary practice enquiry. Do not present the button as urgent support, place it within the urgent-help section, or imply an automatically booked appointment. The first conversation is a free 30-minute chat. Add no earlier CTA.
 
 ### Structured data
 
