@@ -104,31 +104,6 @@ window.SITE_COPY = {
           }]
         }]
       }, {
-        "h2": "How I work",
-        "id": "how-i-work",
-        "blocks": [{
-          "t": "p",
-          "text": "I am fairly active in sessions. The work is conversational, but it is not passive. We stay close to what happened, what you made of it and what followed. Patterns and contradictions are pointed out when they seem important."
-        }, {
-          "t": "p",
-          "text": "Earlier experiences can shape how you react, what you feel and how you relate to people now. Stress can also show up physically: tension that does not ease, difficulty switching off, irritability, overwhelm or shutting down emotionally. We work at a pace that respects what you need and what you choose to talk about. Where it is appropriate, I use EMDR to help process distressing experiences that continue to affect you."
-        }, {
-          "t": "p",
-          "text": "Not every difficulty needs a hidden psychological explanation. A job can be badly designed, a relationship can be ending and money can be a real constraint. The work goes deeper when there is a reason to go deeper."
-        }, {
-          "t": "ctas",
-          "items": [{
-            "label": "How individual psychotherapy works",
-            "href": "/individual-psychotherapy/"
-          }]
-        }, {
-          "t": "ctas",
-          "items": [{
-            "label": "The thinking behind my work",
-            "href": "/undisguised/"
-          }]
-        }]
-      }, {
         "h2": "Ways to work with me",
         "id": "ways-to-work-with-me",
         "blocks": [{

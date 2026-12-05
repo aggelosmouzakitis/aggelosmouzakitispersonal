@@ -167,18 +167,6 @@ Before psychotherapy, I spent more than 18 years in tech, product and growth, in
 
 **About me →**
 
-## How I work
-
-I am fairly active in sessions. The work is conversational, but it is not passive. We stay close to what happened, what you made of it and what followed. Patterns and contradictions are pointed out when they seem important.
-
-Earlier experiences can shape how you react, what you feel and how you relate to people now. Stress can also show up physically: tension that does not ease, difficulty switching off, irritability, overwhelm or shutting down emotionally. We work at a pace that respects what you need and what you choose to talk about. Where it is appropriate, I use EMDR to help process distressing experiences that continue to affect you.
-
-Not every difficulty needs a hidden psychological explanation. A job can be badly designed, a relationship can be ending and money can be a real constraint. The work goes deeper when there is a reason to go deeper.
-
-**How individual psychotherapy works →**
-
-**The thinking behind my work →**
-
 ## Ways to work with me
 
 ### Individual Psychotherapy
