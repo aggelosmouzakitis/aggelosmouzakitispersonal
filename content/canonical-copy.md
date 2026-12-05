@@ -124,11 +124,13 @@ Confidentiality
 
 ## Hero
 
-**BACP-REGISTERED PSYCHOTHERAPIST · BACKGROUND IN TECH, PRODUCT & GROWTH**
+**INTEGRATIVE PSYCHOTHERAPIST · TRAUMA-INFORMED · EMDR THERAPY · 18+ YEARS IN TECH**
 
 # Therapy for men in tech, startups and demanding careers.
 
 The people who come here are often used to solving problems for a living. That works well until the problem is a relationship, a career you no longer want, or a mind that keeps working long after the day is over.
+
+My work takes into account how past experiences and ongoing stress affect both the mind and body. I draw on different therapeutic approaches, including EMDR, depending on what is happening in your life and what is useful for you.
 
 **Book a free chat →**  
 *30 minutes · Confidential · No obligation to continue*
@@ -136,16 +138,16 @@ The people who come here are often used to solving problems for a living. That w
 ## Credential strip
 
 **18+ years**  
-Product & growth
-
-**100+**  
-Technology companies
+Tech, product & growth
 
 **MSc**  
 Integrative Counselling & Psychotherapy
 
-**BACP**  
-Registered psychotherapist
+**EMDR**  
+Trained in EMDR therapy
+
+**Online**  
+In English or Greek
 
 ## What brings people here
 
@@ -163,13 +165,15 @@ The practice is focused mainly on men whose professional lives carry a lot of we
 
 A well-paid role can be difficult to leave when a family depends on the income. A founder cannot treat a company like a job with a notice period. A reorganisation can be handled professionally and still have a significant personal effect.
 
-Before psychotherapy, I spent more than 18 years in product and growth, including seven years running a consultancy and work with more than 100 technology companies.
+Before psychotherapy, I spent more than 18 years in tech, product and growth, including seven years running a consultancy.
 
 **About me →**
 
 ## How I work
 
 I am fairly active in sessions. The work is conversational, but it is not passive. We stay close to what happened, what you made of it and what followed. Patterns and contradictions are pointed out when they seem important.
+
+Earlier experiences can shape how you react, what you feel and how you relate to people now. Stress can also show up physically: tension that does not ease, difficulty switching off, irritability, overwhelm or shutting down emotionally. We work at a pace that respects what you need and what you choose to talk about. Where it is appropriate, I use EMDR to help process distressing experiences that continue to affect you.
 
 Not every difficulty needs a hidden psychological explanation. A job can be badly designed, a relationship can be ending and money can be a real constraint. The work goes deeper when there is a reason to go deeper.
 

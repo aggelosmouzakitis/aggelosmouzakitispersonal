@@ -56,7 +56,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=5d5e245bf0">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=b708bdc3f1">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=022b5f081c">
-<meta name="theme-color" content="#F3F0E8">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="author" content="Aggelos Mouzakitis">
 <link rel="manifest" href="/manifest.json">
 <style>
@@ -73,13 +73,11 @@
 }
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { background: #F3F0E8; color: #171919; font-family: var(--font-body); font-size: 18px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+body { background: #FFFFFF; color: #171919; font-family: var(--font-body); font-size: 18px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: clip; }
 #root { display: block; }
 a { color: inherit; text-decoration: none; }
 ::selection { background: #047857; color: #F3F0E8; }
 img { max-width: 100%; filter: grayscale(1) contrast(1.12) brightness(0.96) sepia(0.14); }
-.site-grain { position: fixed; inset: 0; pointer-events: none; z-index: 90; opacity: 0.06; mix-blend-mode: multiply; background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='g'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.9'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23g)'/%3E%3C/svg%3E"); background-size: 160px 160px; }
-@media print { .site-grain { display: none; } }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #047857; outline-offset: 2px; border-radius: 2px; }
 @media (prefers-reduced-motion: reduce){ html { scroll-behavior: auto; } *{transition-duration:.001ms!important;animation-duration:.001ms!important} }
 @media print { .site-hdr, .site-ftr, .cta-strip { display: none !important; } }
@@ -109,10 +107,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://aggelosmouzakitis.com/greek-speaking-psychotherapist/#webpage","url":"https://aggelosmouzakitis.com/greek-speaking-psychotherapist/","name":"Greek-Speaking Psychotherapist Online | Aggelos Mouzakitis","isPartOf":{"@id":"https://aggelosmouzakitis.com/#website"},"inLanguage":"en","about":{"@id":"https://aggelosmouzakitis.com/#person"}},{"@type":"BreadcrumbList","@id":"https://aggelosmouzakitis.com/greek-speaking-psychotherapist/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aggelosmouzakitis.com/"},{"@type":"ListItem","position":2,"name":"Greek-speaking Psychotherapy","item":"https://aggelosmouzakitis.com/greek-speaking-psychotherapist/"}]},{"@type":"Person","@id":"https://aggelosmouzakitis.com/#person","name":"Aggelos Mouzakitis","url":"https://aggelosmouzakitis.com/"},{"@type":"FAQPage","@id":"https://aggelosmouzakitis.com/greek-speaking-psychotherapist/#faq","isPartOf":{"@id":"https://aggelosmouzakitis.com/greek-speaking-psychotherapist/#webpage"},"mainEntity":[{"@type":"Question","name":"Can sessions be entirely in Greek?","acceptedAnswer":{"@type":"Answer","text":"Yes."}},{"@type":"Question","name":"Can we switch between Greek and English?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use whichever language makes the conversation more accurate."}},{"@type":"Question","name":"Do I need to live outside Greece?","acceptedAnswer":{"@type":"Answer","text":"No. This page is particularly relevant to Greeks abroad because finding a Greek-speaking therapist with similar professional context can be difficult locally, but the service is not defined by migration status."}},{"@type":"Question","name":"Do you work only with men?","acceptedAnswer":{"@type":"Answer","text":"No. The wider practice is positioned mainly towards men in tech, startups, business and demanding careers. Greek-speaking psychotherapy is broader."}}]}]}</script>
 </head>
 <body>
-<div class="site-grain" aria-hidden="true"></div>
 <div id="root"><style>
 :root{
-  --bone:#F3F0E8;--bone-deep:#EDE8DB;--sage-bg:#DAE4D8;--forest:#16231E;
+  /* --paper is every light background (pure white); --bone, the warm
+     off-white, is kept for type and marks on the dark grounds. */
+  --paper:#FFFFFF;--bone:#F3F0E8;--sage-bg:#DAE4D8;--forest:#16231E;
   --green:#047857;--green-pressed:#03654A;--sage:#8FBFA7;
   --heading:#14201C;--ink:#171919;--body:#2C312C;--ink-2:#3A403A;--meta:#6A6F67;
   --on-forest:#C8D1C8;--on-forest-2:#C0C9BF;
@@ -126,12 +125,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 }
 html,body,#root{height:auto}
 #root{display:block;overflow:visible}
-body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}
-.site-grain{opacity:0.06}
+/* The paper grain is retired: light backgrounds are pure white. */
+.site-grain{display:none}
 .wrap{width:min(var(--site-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
 .read{width:min(var(--read-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
-.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--bone);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--paper);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
 .skip-link:focus{top:12px}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 .on-dark a:focus-visible,.on-dark button:focus-visible{outline-color:var(--sage)}
@@ -158,7 +158,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .hdr__link.is-current,.hdr__btn.is-current{border-bottom-color:var(--green)}
 .hdr__btn svg{transition:transform 200ms cubic-bezier(.22,1,.36,1)}
 .hdr__btn[aria-expanded="true"] svg{transform:rotate(180deg)}
-.hdr__panel{position:absolute;top:calc(100% + 15px);left:-20px;width:360px;background:var(--bone);border:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 44px -20px rgba(0,0,0,0.4);padding:8px 0}
+.hdr__panel{position:absolute;top:calc(100% + 15px);left:-20px;width:360px;background:var(--paper);border:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 44px -20px rgba(0,0,0,0.4);padding:8px 0}
 .hdr__panel[hidden],.mmenu[hidden],.mmenu__links[hidden]{display:none}
 .hdr__panel a{display:block;padding:12px 20px;font-size:16px;font-weight:500;line-height:1.35;color:var(--heading)}
 .hdr__panel a:hover{background:rgba(4,120,87,0.07);color:var(--green)}
@@ -171,7 +171,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .hdr__burger span{height:2px;background:var(--bone)}
 @media (max-width:1079px){.hdr__nav,.hdr__cta{display:none}.hdr__menu-btn{display:inline-flex}}
 @media (min-width:1080px){.mmenu{display:none}}
-.mmenu{background:var(--bone);border-bottom:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 40px -24px rgba(0,0,0,0.35)}
+.mmenu{background:var(--paper);border-bottom:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 40px -24px rgba(0,0,0,0.35)}
 .mmenu__in{width:calc(100% - 44px);margin-inline:auto;padding:8px 0 22px}
 .mmenu__group{border-bottom:1px solid rgba(23,25,25,0.14)}
 .mmenu__toggle{display:flex;width:100%;justify-content:space-between;align-items:center;min-height:56px;padding:0;background:none;border:0;cursor:pointer;color:var(--heading);font-family:inherit;font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase}
@@ -351,9 +351,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .faq__a{padding:0 0 24px}
 .faq__a .p{font-size:clamp(17px,calc(16.4px + .1vw),17.5px);line-height:1.65}
 /* The featured set (/faq/ "Questions you might not ask out loud."): the card
-   of .tool--featured, reaching --feat-bleed past the reading axis; on its
-   bone-deep ground the green text is the pressed green (see .sage). */
-.read.faq-feature{--feat-bleed:min(24px,calc(var(--gutter) - 8px));width:min(calc(var(--read-max) + 2 * var(--feat-bleed)),calc(100% - 2 * var(--gutter) + 2 * var(--feat-bleed)));padding:clamp(28px,4vw,44px) var(--feat-bleed) clamp(12px,2vw,20px);background:var(--bone-deep);border-top:3px solid var(--green)}
+   of .tool--featured, reaching --feat-bleed past the reading axis, under
+   its green rule; its green text is the pressed green, as before. */
+.read.faq-feature{--feat-bleed:min(24px,calc(var(--gutter) - 8px));width:min(calc(var(--read-max) + 2 * var(--feat-bleed)),calc(100% - 2 * var(--gutter) + 2 * var(--feat-bleed)));padding:clamp(28px,4vw,44px) var(--feat-bleed) clamp(12px,2vw,20px);background:var(--paper);border-top:3px solid var(--green)}
 .faq-feature .faq summary:hover h3,.faq-feature .faq__sign{color:var(--green-pressed)}
 
 /* Continue with */
@@ -384,10 +384,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 @media (max-width:899px){.cols3{grid-template-columns:minmax(0,1fr)}}
 .sage{background:var(--sage-bg)}
 .sage__in{padding-block:var(--sec)}
-/* Green text on a tinted ground (sage here, bone-deep below) is the pressed
-   green: #047857 is 4.2:1 on sage and 4.48:1 on bone-deep, under the 4.5:1
-   text needs; the pressed green is 5.4:1 and 5.8:1. Rules and buttons keep
-   the brand green. */
+/* Green text on the sage ground is the pressed green: #047857 is 4.2:1 on
+   sage, under the 4.5:1 text needs; the pressed green is 5.4:1. Rules and
+   buttons keep the brand green. (The featured cards, notice and callout,
+   once tinted, are white now and keep the pressed green.) */
 .sage .tlink,.sage .inl,.sage .eyebrow{color:var(--green-pressed)}
 
 /* Routes, triggers, facts, lists, quotes */
@@ -426,10 +426,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .home-fig{position:relative;z-index:1;width:clamp(320px,32vw,460px);aspect-ratio:1;justify-self:end;margin:0}
 .home-fig__disc,.home-fig__cut{position:absolute;inset:6% -4% -2% 8%;border-radius:50%}
 .home-fig__disc{background:var(--green)}
-.home-fig__cut{background:linear-gradient(90deg,rgba(243,240,232,0) 58%,rgba(243,240,232,.92) 58%)}
+.home-fig__cut{background:linear-gradient(90deg,rgba(255,255,255,0) 58%,rgba(255,255,255,.92) 58%)}
 .home-fig__img{position:absolute;inset:0;overflow:hidden;border-radius:50%;background:var(--forest)}
-/* The photo is the square of the portrait the circle shows (PHOTOS). */
-.home-fig__img img{position:absolute;left:0;top:0;width:100%;height:100%}
+/* The photo is the square of the portrait the circle shows (PHOTOS). Its
+   files are already a natural black and white (scripts/images.js), so it
+   takes none of the other photos' tone and contrast. */
+.home-fig__img img{position:absolute;left:0;top:0;width:100%;height:100%;filter:none}
 @media (max-width:899px){.home-hero__lines{display:none}.home-hero__in{grid-template-columns:minmax(0,1fr)}.home-fig{width:min(80%,320px);justify-self:center}}
 .creds{border-block:1px solid rgba(23,25,25,.16)}
 .creds ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -451,13 +453,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .tool__related{margin-top:18px}
 /* The card reaches --feat-bleed past the reading axis on each side (24px on
    desktop, less than the gutter on small screens); its copy stays on the axis. */
-.tool--featured{--feat-bleed:min(24px,calc(var(--gutter) - 8px));margin-inline:calc(-1 * var(--feat-bleed));padding:clamp(28px,4vw,44px) var(--feat-bleed);background:var(--bone-deep);border-top:3px solid var(--green)}
+.tool--featured{--feat-bleed:min(24px,calc(var(--gutter) - 8px));margin-inline:calc(-1 * var(--feat-bleed));padding:clamp(28px,4vw,44px) var(--feat-bleed);background:var(--paper);border-top:3px solid var(--green)}
 .tool--featured .eyebrow{margin-bottom:14px}
 .tool--featured .eyebrow,.tool--featured .tlink,.tool--featured .inl{color:var(--green-pressed)}
 .tool--featured .meta{color:var(--ink-2)}
 
 /* The Work & Life Check call to action (WorkLifeCheckCTA) */
-.wlcta--feature{padding:clamp(28px,4vw,44px);background:var(--bone-deep);border-top:3px solid var(--green)}
+.wlcta--feature{padding:clamp(28px,4vw,44px);background:var(--paper);border-top:3px solid var(--green)}
 .wlcta--feature .eyebrow{margin-bottom:14px;color:var(--green-pressed)}
 .wlcta__h{margin:0 0 16px;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + 1vw),34px);font-weight:800;line-height:1.1;letter-spacing:-.03em;color:var(--heading);text-wrap:balance}
 .wlcta--feature .actions{margin-top:26px}
@@ -508,7 +510,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .ct-field{display:block;margin:0 0 20px;padding:0;border:0;min-width:0}
 .ct-label{display:block;margin-bottom:8px;padding:0;font-size:14px;font-weight:700;line-height:1.45;color:var(--heading)}
 .ct-label__hint{font-weight:500;color:var(--ink-2)}
-.ct-input{display:block;width:100%;min-height:52px;padding:12px 14px;background:var(--bone);border:1px solid rgba(23,25,25,.3);border-radius:0;font:inherit;font-size:16px;line-height:1.4;color:var(--heading)}
+.ct-input{display:block;width:100%;min-height:52px;padding:12px 14px;background:var(--paper);border:1px solid rgba(23,25,25,.3);border-radius:0;font:inherit;font-size:16px;line-height:1.4;color:var(--heading)}
 .ct-input:focus{outline:3px solid var(--green);outline-offset:1px;border-color:var(--green)}
 .ct-input[aria-invalid="true"]{border-color:#A3362A}
 .ct-input::placeholder{color:var(--meta);opacity:1}

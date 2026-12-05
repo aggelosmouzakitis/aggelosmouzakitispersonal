@@ -281,7 +281,7 @@ function ClarityBar({ dim, C }) {
 function ClarityHeadline({ head, C, compact }) {
   if (!head) return null;
   var tone = toneFor(head.type, head.bracket);
-  return React.createElement('div', { style: { border: '1px solid rgba(23,25,25,.14)', borderLeft: '3px solid ' + tone, borderRadius: '10px', padding: compact ? '1.1rem 1.2rem' : '1.4rem 1.5rem', background: '#F3F0E8', marginBottom: compact ? 0 : '1rem', flex: compact ? 1 : 'none', minWidth: 0 } },
+  return React.createElement('div', { style: { border: '1px solid rgba(23,25,25,.14)', borderLeft: '3px solid ' + tone, borderRadius: '10px', padding: compact ? '1.1rem 1.2rem' : '1.4rem 1.5rem', background: '#FFFFFF', marginBottom: compact ? 0 : '1rem', flex: compact ? 1 : 'none', minWidth: 0 } },
     React.createElement('div', { style: { fontSize: '12px', fontWeight: 700, letterSpacing: '.05em', textTransform: 'uppercase', color: '#6A6F67', marginBottom: '.5rem' } }, head.name),
     React.createElement('div', { style: { display: 'flex', alignItems: 'baseline', gap: '.5rem', flexWrap: 'wrap' } },
       React.createElement('span', { style: { fontFamily: 'var(--font-heading)', fontSize: compact ? '34px' : '44px', fontWeight: 800, letterSpacing: '-.03em', color: '#3A403A', lineHeight: 1 } }, head.score),

@@ -768,7 +768,7 @@
 .wlc-area__text{margin-top:28px}
 
 /* 5. Secondary: body size, set off, clearly second */
-.wlc-secondary{padding:22px 24px 24px;background:var(--bone-deep);border-left:2px solid var(--sage)}
+.wlc-secondary{padding:22px 24px 24px;background:var(--paper);border-left:2px solid var(--sage)}
 .wlc-secondary .wlc-eyebrow{color:var(--meta)}
 
 /* 6. Five-area bars: one hue, the strongest area(s) marked */
@@ -787,7 +787,7 @@
 /* 8. Next */
 .wlc-question{padding-left:18px;border-left:2px solid var(--green)}
 .wlc-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
-.wlc-card{min-width:0;padding:22px 22px 18px;border-top:1px solid rgba(23,25,25,.3);background:rgba(237,232,219,.55)}
+.wlc-card{min-width:0;padding:22px 22px 18px;border-top:1px solid rgba(23,25,25,.3);background:var(--paper)}
 .wlc-card .wlc-label{margin-bottom:12px}
 .wlc-card .wlc-p{font-size:16.5px;line-height:1.6}
 .wlc-card__links{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-top:10px}

@@ -56,7 +56,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=5d5e245bf0">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=b708bdc3f1">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=022b5f081c">
-<meta name="theme-color" content="#F3F0E8">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="author" content="Aggelos Mouzakitis">
 <link rel="manifest" href="/manifest.json">
 <style>
@@ -73,13 +73,11 @@
 }
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { background: #F3F0E8; color: #171919; font-family: var(--font-body); font-size: 18px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+body { background: #FFFFFF; color: #171919; font-family: var(--font-body); font-size: 18px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: clip; }
 #root { display: block; }
 a { color: inherit; text-decoration: none; }
 ::selection { background: #047857; color: #F3F0E8; }
 img { max-width: 100%; filter: grayscale(1) contrast(1.12) brightness(0.96) sepia(0.14); }
-.site-grain { position: fixed; inset: 0; pointer-events: none; z-index: 90; opacity: 0.06; mix-blend-mode: multiply; background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='g'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.9'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23g)'/%3E%3C/svg%3E"); background-size: 160px 160px; }
-@media print { .site-grain { display: none; } }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #047857; outline-offset: 2px; border-radius: 2px; }
 @media (prefers-reduced-motion: reduce){ html { scroll-behavior: auto; } *{transition-duration:.001ms!important;animation-duration:.001ms!important} }
 @media print { .site-hdr, .site-ftr, .cta-strip { display: none !important; } }
@@ -109,10 +107,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://aggelosmouzakitis.com/fees-and-practicalities/#webpage","url":"https://aggelosmouzakitis.com/fees-and-practicalities/","name":"Therapy Fees & Practicalities | Aggelos Mouzakitis","isPartOf":{"@id":"https://aggelosmouzakitis.com/#website"},"inLanguage":"en","about":{"@id":"https://aggelosmouzakitis.com/#person"}},{"@type":"BreadcrumbList","@id":"https://aggelosmouzakitis.com/fees-and-practicalities/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aggelosmouzakitis.com/"},{"@type":"ListItem","position":2,"name":"Fees & Practicalities","item":"https://aggelosmouzakitis.com/fees-and-practicalities/"}]},{"@type":"Person","@id":"https://aggelosmouzakitis.com/#person","name":"Aggelos Mouzakitis","url":"https://aggelosmouzakitis.com/"}]}</script>
 </head>
 <body>
-<div class="site-grain" aria-hidden="true"></div>
 <div id="root"><style>
 :root{
-  --bone:#F3F0E8;--bone-deep:#EDE8DB;--sage-bg:#DAE4D8;--forest:#16231E;
+  /* --paper is every light background (pure white); --bone, the warm
+     off-white, is kept for type and marks on the dark grounds. */
+  --paper:#FFFFFF;--bone:#F3F0E8;--sage-bg:#DAE4D8;--forest:#16231E;
   --green:#047857;--green-pressed:#03654A;--sage:#8FBFA7;
   --heading:#14201C;--ink:#171919;--body:#2C312C;--ink-2:#3A403A;--meta:#6A6F67;
   --on-forest:#C8D1C8;--on-forest-2:#C0C9BF;
@@ -126,12 +125,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 }
 html,body,#root{height:auto}
 #root{display:block;overflow:visible}
-body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}
-.site-grain{opacity:0.06}
+/* The paper grain is retired: light backgrounds are pure white. */
+.site-grain{display:none}
 .wrap{width:min(var(--site-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
 .read{width:min(var(--read-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
-.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--bone);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--paper);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
 .skip-link:focus{top:12px}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 .on-dark a:focus-visible,.on-dark button:focus-visible{outline-color:var(--sage)}
@@ -158,7 +158,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .hdr__link.is-current,.hdr__btn.is-current{border-bottom-color:var(--green)}
 .hdr__btn svg{transition:transform 200ms cubic-bezier(.22,1,.36,1)}
 .hdr__btn[aria-expanded="true"] svg{transform:rotate(180deg)}
-.hdr__panel{position:absolute;top:calc(100% + 15px);left:-20px;width:360px;background:var(--bone);border:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 44px -20px rgba(0,0,0,0.4);padding:8px 0}
+.hdr__panel{position:absolute;top:calc(100% + 15px);left:-20px;width:360px;background:var(--paper);border:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 44px -20px rgba(0,0,0,0.4);padding:8px 0}
 .hdr__panel[hidden],.mmenu[hidden],.mmenu__links[hidden]{display:none}
 .hdr__panel a{display:block;padding:12px 20px;font-size:16px;font-weight:500;line-height:1.35;color:var(--heading)}
 .hdr__panel a:hover{background:rgba(4,120,87,0.07);color:var(--green)}
@@ -171,7 +171,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .hdr__burger span{height:2px;background:var(--bone)}
 @media (max-width:1079px){.hdr__nav,.hdr__cta{display:none}.hdr__menu-btn{display:inline-flex}}
 @media (min-width:1080px){.mmenu{display:none}}
-.mmenu{background:var(--bone);border-bottom:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 40px -24px rgba(0,0,0,0.35)}
+.mmenu{background:var(--paper);border-bottom:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 40px -24px rgba(0,0,0,0.35)}
 .mmenu__in{width:calc(100% - 44px);margin-inline:auto;padding:8px 0 22px}
 .mmenu__group{border-bottom:1px solid rgba(23,25,25,0.14)}
 .mmenu__toggle{display:flex;width:100%;justify-content:space-between;align-items:center;min-height:56px;padding:0;background:none;border:0;cursor:pointer;color:var(--heading);font-family:inherit;font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase}
@@ -351,9 +351,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .faq__a{padding:0 0 24px}
 .faq__a .p{font-size:clamp(17px,calc(16.4px + .1vw),17.5px);line-height:1.65}
 /* The featured set (/faq/ "Questions you might not ask out loud."): the card
-   of .tool--featured, reaching --feat-bleed past the reading axis; on its
-   bone-deep ground the green text is the pressed green (see .sage). */
-.read.faq-feature{--feat-bleed:min(24px,calc(var(--gutter) - 8px));width:min(calc(var(--read-max) + 2 * var(--feat-bleed)),calc(100% - 2 * var(--gutter) + 2 * var(--feat-bleed)));padding:clamp(28px,4vw,44px) var(--feat-bleed) clamp(12px,2vw,20px);background:var(--bone-deep);border-top:3px solid var(--green)}
+   of .tool--featured, reaching --feat-bleed past the reading axis, under
+   its green rule; its green text is the pressed green, as before. */
+.read.faq-feature{--feat-bleed:min(24px,calc(var(--gutter) - 8px));width:min(calc(var(--read-max) + 2 * var(--feat-bleed)),calc(100% - 2 * var(--gutter) + 2 * var(--feat-bleed)));padding:clamp(28px,4vw,44px) var(--feat-bleed) clamp(12px,2vw,20px);background:var(--paper);border-top:3px solid var(--green)}
 .faq-feature .faq summary:hover h3,.faq-feature .faq__sign{color:var(--green-pressed)}
 
 /* Continue with */
@@ -384,10 +384,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 @media (max-width:899px){.cols3{grid-template-columns:minmax(0,1fr)}}
 .sage{background:var(--sage-bg)}
 .sage__in{padding-block:var(--sec)}
-/* Green text on a tinted ground (sage here, bone-deep below) is the pressed
-   green: #047857 is 4.2:1 on sage and 4.48:1 on bone-deep, under the 4.5:1
-   text needs; the pressed green is 5.4:1 and 5.8:1. Rules and buttons keep
-   the brand green. */
+/* Green text on the sage ground is the pressed green: #047857 is 4.2:1 on
+   sage, under the 4.5:1 text needs; the pressed green is 5.4:1. Rules and
+   buttons keep the brand green. (The featured cards, notice and callout,
+   once tinted, are white now and keep the pressed green.) */
 .sage .tlink,.sage .inl,.sage .eyebrow{color:var(--green-pressed)}
 
 /* Routes, triggers, facts, lists, quotes */
@@ -426,10 +426,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .home-fig{position:relative;z-index:1;width:clamp(320px,32vw,460px);aspect-ratio:1;justify-self:end;margin:0}
 .home-fig__disc,.home-fig__cut{position:absolute;inset:6% -4% -2% 8%;border-radius:50%}
 .home-fig__disc{background:var(--green)}
-.home-fig__cut{background:linear-gradient(90deg,rgba(243,240,232,0) 58%,rgba(243,240,232,.92) 58%)}
+.home-fig__cut{background:linear-gradient(90deg,rgba(255,255,255,0) 58%,rgba(255,255,255,.92) 58%)}
 .home-fig__img{position:absolute;inset:0;overflow:hidden;border-radius:50%;background:var(--forest)}
-/* The photo is the square of the portrait the circle shows (PHOTOS). */
-.home-fig__img img{position:absolute;left:0;top:0;width:100%;height:100%}
+/* The photo is the square of the portrait the circle shows (PHOTOS). Its
+   files are already a natural black and white (scripts/images.js), so it
+   takes none of the other photos' tone and contrast. */
+.home-fig__img img{position:absolute;left:0;top:0;width:100%;height:100%;filter:none}
 @media (max-width:899px){.home-hero__lines{display:none}.home-hero__in{grid-template-columns:minmax(0,1fr)}.home-fig{width:min(80%,320px);justify-self:center}}
 .creds{border-block:1px solid rgba(23,25,25,.16)}
 .creds ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -451,13 +453,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .tool__related{margin-top:18px}
 /* The card reaches --feat-bleed past the reading axis on each side (24px on
    desktop, less than the gutter on small screens); its copy stays on the axis. */
-.tool--featured{--feat-bleed:min(24px,calc(var(--gutter) - 8px));margin-inline:calc(-1 * var(--feat-bleed));padding:clamp(28px,4vw,44px) var(--feat-bleed);background:var(--bone-deep);border-top:3px solid var(--green)}
+.tool--featured{--feat-bleed:min(24px,calc(var(--gutter) - 8px));margin-inline:calc(-1 * var(--feat-bleed));padding:clamp(28px,4vw,44px) var(--feat-bleed);background:var(--paper);border-top:3px solid var(--green)}
 .tool--featured .eyebrow{margin-bottom:14px}
 .tool--featured .eyebrow,.tool--featured .tlink,.tool--featured .inl{color:var(--green-pressed)}
 .tool--featured .meta{color:var(--ink-2)}
 
 /* The Work & Life Check call to action (WorkLifeCheckCTA) */
-.wlcta--feature{padding:clamp(28px,4vw,44px);background:var(--bone-deep);border-top:3px solid var(--green)}
+.wlcta--feature{padding:clamp(28px,4vw,44px);background:var(--paper);border-top:3px solid var(--green)}
 .wlcta--feature .eyebrow{margin-bottom:14px;color:var(--green-pressed)}
 .wlcta__h{margin:0 0 16px;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + 1vw),34px);font-weight:800;line-height:1.1;letter-spacing:-.03em;color:var(--heading);text-wrap:balance}
 .wlcta--feature .actions{margin-top:26px}
@@ -508,7 +510,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .ct-field{display:block;margin:0 0 20px;padding:0;border:0;min-width:0}
 .ct-label{display:block;margin-bottom:8px;padding:0;font-size:14px;font-weight:700;line-height:1.45;color:var(--heading)}
 .ct-label__hint{font-weight:500;color:var(--ink-2)}
-.ct-input{display:block;width:100%;min-height:52px;padding:12px 14px;background:var(--bone);border:1px solid rgba(23,25,25,.3);border-radius:0;font:inherit;font-size:16px;line-height:1.4;color:var(--heading)}
+.ct-input{display:block;width:100%;min-height:52px;padding:12px 14px;background:var(--paper);border:1px solid rgba(23,25,25,.3);border-radius:0;font:inherit;font-size:16px;line-height:1.4;color:var(--heading)}
 .ct-input:focus{outline:3px solid var(--green);outline-offset:1px;border-color:var(--green)}
 .ct-input[aria-invalid="true"]{border-color:#A3362A}
 .ct-input::placeholder{color:var(--meta);opacity:1}
@@ -588,7 +590,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
    keyboard can scroll it). A soft shadow shows at an edge only while there is
    more table beyond it: bone covers scroll with the content and hide the
    shadows at either end. */
-.art-table-scroll{overflow-x:auto;overscroll-behavior-x:contain;background:linear-gradient(to right,var(--bone) 40%,rgba(243,240,232,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bone) 40%,rgba(243,240,232,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) right center/12px 100% no-repeat scroll}
+.art-table-scroll{overflow-x:auto;overscroll-behavior-x:contain;background:linear-gradient(to right,var(--paper) 40%,rgba(255,255,255,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--paper) 40%,rgba(255,255,255,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) right center/12px 100% no-repeat scroll}
 .art-table-scroll:focus-visible{outline:3px solid var(--green);outline-offset:4px}
 </style><header class="hdr"><a class="skip-link" href="#main">Skip to content</a><div class="wrap hdr__in"><a href="/" class="hdr__brand" aria-label="Aggelos Mouzakitis, home">Aggelos<span>.</span></a><nav class="hdr__nav" aria-label="Primary"><div class="hdr__item"><a href="/" class="hdr__link">Home</a></div><div class="hdr__item"><a href="/about/" class="hdr__link">About</a></div><div class="hdr__item"><button type="button" class="hdr__btn" aria-expanded="false" aria-controls="nav-services">Services<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></button><div id="nav-services" class="hdr__panel" hidden=""><a href="/individual-psychotherapy/">Individual Psychotherapy</a><a href="/couples-therapy/">Couples Therapy</a><a href="/professional-coaching/">Professional Coaching</a><div class="hdr__sep" role="presentation"></div><a href="/therapy-for-men-in-tech/">Therapy for Men in Tech &amp; Business</a><a href="/therapy-for-software-engineers/">Therapy for Software Engineers</a><a href="/therapy-for-executives/">Therapy for Executives &amp; Senior Leaders</a><a href="/therapy-for-founders/">Therapy for Entrepreneurs, Founders &amp; Business Owners</a><a href="/therapy-for-men/">Therapy for Men</a><a href="/greek-speaking-psychotherapist/">Greek-speaking Psychotherapy</a></div></div><div class="hdr__item"><button type="button" class="hdr__btn" aria-expanded="false" aria-controls="nav-resources">Resources<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></button><div id="nav-resources" class="hdr__panel" hidden=""><a href="/considering-therapy/">Considering Therapy</a><a href="/therapy-vs-coaching/">Therapy vs Coaching</a><a href="/undisguised/">The Thinking Behind My Work</a><a href="/blog/">Writing</a><a href="/free-tools/">Free Tools</a><a href="/reviews/">Reviews</a></div></div><div class="hdr__item"><a href="/faq/" class="hdr__link">FAQ</a></div></nav><a href="/contact/" class="hdr__cta">Book a free chat<span aria-hidden="true">→</span></a><button type="button" class="hdr__menu-btn" aria-expanded="false" aria-controls="site-menu">Menu<span class="hdr__burger" aria-hidden="true"><span></span><span></span><span></span></span></button></div><nav id="site-menu" class="mmenu" aria-label="Primary" hidden=""><div class="mmenu__in"><a href="/" class="mmenu__link">Home</a><a href="/about/" class="mmenu__link">About</a><div class="mmenu__group"><button type="button" class="mmenu__toggle" aria-expanded="false" aria-controls="m-services">Services<span class="mmenu__sign" aria-hidden="true">+</span></button><div id="m-services" class="mmenu__links" hidden=""><a href="/individual-psychotherapy/">Individual Psychotherapy</a><a href="/couples-therapy/">Couples Therapy</a><a href="/professional-coaching/">Professional Coaching</a><div class="mmenu__sep" role="presentation"></div><a href="/therapy-for-men-in-tech/">Therapy for Men in Tech &amp; Business</a><a href="/therapy-for-software-engineers/">Therapy for Software Engineers</a><a href="/therapy-for-executives/">Therapy for Executives &amp; Senior Leaders</a><a href="/therapy-for-founders/">Therapy for Entrepreneurs, Founders &amp; Business Owners</a><a href="/therapy-for-men/">Therapy for Men</a><a href="/greek-speaking-psychotherapist/">Greek-speaking Psychotherapy</a></div></div><div class="mmenu__group"><button type="button" class="mmenu__toggle" aria-expanded="false" aria-controls="m-resources">Resources<span class="mmenu__sign" aria-hidden="true">+</span></button><div id="m-resources" class="mmenu__links" hidden=""><a href="/considering-therapy/">Considering Therapy</a><a href="/therapy-vs-coaching/">Therapy vs Coaching</a><a href="/undisguised/">The Thinking Behind My Work</a><a href="/blog/">Writing</a><a href="/free-tools/">Free Tools</a><a href="/reviews/">Reviews</a></div></div><a href="/faq/" class="mmenu__link">FAQ</a><a href="/contact/" class="mmenu__cta">Book a free chat<span aria-hidden="true">→</span></a></div></nav></header><main id="main" tabindex="-1" class="pg fam-resource pg--fees-and-practicalities"><header class="read hero-read"><p class="eyebrow">FEES &amp; PRACTICALITIES</p><h1 class="h1" id="page-title">Fees and practicalities.</h1><p class="lead">Individual psychotherapy sessions cost €100 or £90 and usually last 50–60 minutes. The first conversation is a free 30-minute chat and doesn’t commit you to anything.</p><div class="actions"><a class="btn" href="/contact/">Book a free chat <span aria-hidden="true">→</span></a></div><p class="meta cta-note"><span class="nw">30 minutes</span> · <span class="nw">Confidential</span> · <span class="nw">No obligation to continue</span></p></header><section class="sec" id="fees" aria-labelledby="fees-h"><div class="read"><h2 class="h2" id="fees-h">Fees</h2><div class="flow"><table class="art-table art-table--stack" role="table" aria-labelledby="fees-h"><colgroup><col class="art-table__key"><col class="art-table__ev"><col class="art-table__ev"></colgroup><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Service</th><th scope="col" role="columnheader">Session format</th><th scope="col" role="columnheader">Fee</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader" data-label="Service">Individual psychotherapy</th><td role="cell" data-label="Session format">Usually 50–60 minutes</td><td role="cell" data-label="Fee">€100 or £90 per session</td></tr><tr role="row"><th scope="row" role="rowheader" data-label="Service">Couples therapy</th><td role="cell" data-label="Session format">Usually 50–60 minutes</td><td role="cell" data-label="Fee">€100 or £90 per session</td></tr><tr role="row"><th scope="row" role="rowheader" data-label="Service">Couples therapy, longer format</th><td role="cell" data-label="Session format">Up to 90 minutes, every two weeks</td><td role="cell" data-label="Fee">Fee agreed before booking</td></tr><tr role="row"><th scope="row" role="rowheader" data-label="Service">Professional coaching</th><td role="cell" data-label="Session format">Format agreed before starting</td><td role="cell" data-label="Fee">€100 or £90 per session</td></tr></tbody></table><p class="p">I confirm the fee and currency before we agree to begin. The fee for the longer couples session is agreed separately.</p></div></div></section><section class="sec" id="how-often-we-meet" aria-labelledby="how-often-we-meet-h"><div class="read"><h2 class="h2" id="how-often-we-meet-h">How often we meet</h2><div class="flow"><p class="p">For individual psychotherapy, I normally work weekly for at least the first few months. We can review frequency later. There is no fixed number of sessions you must complete, and you can stop whenever you choose.</p><p class="p">Couples sessions are normally weekly, or every two weeks in the longer format. Coaching arrangements depend on the professional question we are working on.</p><div class="links"><a class="tlink" href="/individual-psychotherapy/"><span>Individual psychotherapy</span><span aria-hidden="true">→</span></a><a class="tlink" href="/couples-therapy/"><span>Couples therapy</span><span aria-hidden="true">→</span></a><a class="tlink" href="/professional-coaching/"><span>Professional coaching</span><span aria-hidden="true">→</span></a></div></div></div></section><section class="sec" id="online-sessions-and-location" aria-labelledby="online-sessions-and-location-h"><div class="read"><h2 class="h2" id="online-sessions-and-location-h">Online sessions and location</h2><div class="flow"><p class="p">Sessions take place online by video. You need a reliable connection and somewhere you can speak without being overheard.</p><p class="p">I work with clients in the UK and elsewhere in Europe, including Ireland and Greece. Tell me where you are currently located when you get in touch. I confirm whether I can work with you before ongoing therapy begins.</p></div></div></section><section class="sec" id="languages" aria-labelledby="languages-h"><div class="read"><h2 class="h2" id="languages-h">Languages</h2><div class="flow"><p class="p">Sessions can be in English, in Greek or move between the two.</p><div class="links"><a class="tlink" href="/greek-speaking-psychotherapist/"><span>Greek-speaking psychotherapy</span><span aria-hidden="true">→</span></a></div></div></div></section><section class="sec" id="the-first-conversation" aria-labelledby="the-first-conversation-h"><div class="read"><h2 class="h2" id="the-first-conversation-h">The first conversation</h2><div class="flow"><p class="p">The first conversation is free and separate from the fees above. Send a short note through the contact form and I’ll reply to arrange a 30-minute chat. You can talk through whatever is on your mind, and there is no obligation to continue.</p><p class="p">If you later decide to start therapy or coaching, we agree the fee and the practical arrangements before ongoing sessions begin.</p><div class="links"><a class="tlink" href="/considering-therapy/"><span>Considering therapy</span><span aria-hidden="true">→</span></a></div></div></div></section><section class="sec" id="confidentiality" aria-labelledby="confidentiality-h"><div class="read"><h2 class="h2" id="confidentiality-h">Confidentiality</h2><div class="flow"><p class="p">Psychotherapy is confidential within the professional and legal limits that apply. I explain those limits before ongoing work begins.</p><div class="links"><a class="tlink" href="/confidentiality/"><span>Confidentiality</span><span aria-hidden="true">→</span></a></div></div></div></section><section class="sec" id="urgent-help" aria-labelledby="urgent-help-h"><div class="read"><h2 class="h2" id="urgent-help-h">Urgent help</h2><div class="flow"><p class="p">I do not provide emergency psychiatric or crisis-response services. If you or somebody else is in immediate danger, contact the appropriate emergency service where you are located.</p></div></div></section><section class="band close on-dark" aria-labelledby="close-h"><div class="read close__in"><h2 id="close-h" class="close__label">Contact</h2><p class="close__text">Let’s talk.</p><p class="close__text close__text--long">If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch.</p><div class="close__actions"><a class="btn" href="/contact/">Book a free chat <span aria-hidden="true">→</span></a></div><p class="close__note"><span class="nw">30 minutes</span> · <span class="nw">Confidential</span> · <span class="nw">No obligation to continue</span></p></div></section></main><footer class="ftr"><div class="wrap"><div class="ftr__grid"><div class="ftr__id"><a href="/" class="ftr__brand" aria-label="Aggelos Mouzakitis, home">Aggelos<span>.</span></a><p class="ftr__tag">BACP-registered psychotherapist · Background in tech, product &amp; growth</p><ul class="ftr__social" aria-label="Social media"><li><a href="https://www.linkedin.com/in/growth-product-manager/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg></a></li><li><a href="https://www.instagram.com/_aggelosmouzakitis_/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07zM12 7.85a4.15 4.15 0 1 0 0 8.3 4.15 4.15 0 0 0 0-8.3zm0 6.85a2.7 2.7 0 1 1 0-5.4 2.7 2.7 0 0 1 0 5.4zm5.28-7.01a.97.97 0 1 1-1.94 0 .97.97 0 0 1 1.94 0z"></path></svg></a></li><li><a href="https://www.tiktok.com/@aggelosmouz" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-3.1v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 1 1 .8-5.05V9.7a5.7 5.7 0 0 0-.8-.06 5.68 5.68 0 1 0 5.68 5.68V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.29 4.29 0 0 1-3.23-1.48z"></path></svg></a></li></ul></div><nav class="ftr__col" aria-label="Work with me"><p class="ftr__head">Work with me</p><a href="/individual-psychotherapy/">Individual Psychotherapy</a><a href="/couples-therapy/">Couples Therapy</a><a href="/professional-coaching/">Professional Coaching</a></nav><nav class="ftr__col" aria-label="Who I work with"><p class="ftr__head">Who I work with</p><a href="/therapy-for-men/">Therapy for Men</a><a href="/therapy-for-men-in-tech/">Men in Tech &amp; Demanding Careers</a><a href="/therapy-for-software-engineers/">Software Engineers</a><a href="/therapy-for-founders/">Founders &amp; Business Owners</a><a href="/therapy-for-executives/">Executives &amp; Leaders</a><a href="/greek-speaking-psychotherapist/">Greek-speaking Psychotherapy</a></nav><nav class="ftr__col" aria-label="Common problems"><p class="ftr__head">Common problems</p><a href="/relationship-problems-men/">Relationships &amp; Separation</a><a href="/work-affecting-relationship/">Work &amp; Relationships</a><a href="/executive-burnout-therapy/">Burnout &amp; Can’t Switch Off</a><a href="/career-transition-therapy/">Career Change &amp; Decisions</a><a href="/anxiety-overthinking/">Anxiety &amp; Overthinking</a><a href="/achievement-self-worth/">Achievement &amp; Self-Worth</a></nav><nav class="ftr__col" aria-label="Practice"><p class="ftr__head">Practice</p><a href="/about/">About</a><a href="/considering-therapy/">Considering Therapy</a><a href="/therapy-vs-coaching/">Therapy vs Coaching</a><a href="/undisguised/">The Thinking Behind My Work</a><a href="/blog/">Writing</a><a href="/free-tools/">Free Tools</a><a href="/faq/">FAQ</a><a href="/fees-and-practicalities/">Fees &amp; Practicalities</a><a href="/reviews/">Reviews</a><a href="/contact/">Contact</a></nav></div><div class="ftr__rule" role="presentation"></div><div class="ftr__bottom"><p style="margin: 0px;">© 2026 Aggelos Mouzakitis. All rights reserved.</p><nav class="ftr__legal" aria-label="Legal"><a href="/confidentiality/">Confidentiality</a></nav></div></div></footer></div>
 <script src="/site-header.js?v=cc311e7df5" async></script>

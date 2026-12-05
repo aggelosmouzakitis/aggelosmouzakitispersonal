@@ -595,7 +595,7 @@ function ClarityHeadline({
       borderLeft: '3px solid ' + tone,
       borderRadius: '10px',
       padding: compact ? '1.1rem 1.2rem' : '1.4rem 1.5rem',
-      background: '#F3F0E8',
+      background: '#FFFFFF',
       marginBottom: compact ? 0 : '1rem',
       flex: compact ? 1 : 'none',
       minWidth: 0

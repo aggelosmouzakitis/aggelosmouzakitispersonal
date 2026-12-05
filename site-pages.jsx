@@ -397,9 +397,10 @@
   // `src` is then the largest cut.
   // PHOTOS:BEGIN
   const PHOTOS = {
-    // The homepage portrait shows only the circle in its top square: the
-    // original, 4:5, was drawn 120% of the circle's width from -10%.
-    '/img/aggelos-home.webp': { name: 'aggelos-home-square', crop: [80, 0, 800, 800], widths: [360, 520, 640, 800] },
+    // The homepage portrait: square, shown whole in the circle. The original
+    // is 400px, so no width above it; `crop` is the whole photo, which makes
+    // the largest grey cut its `src` (never the colour original).
+    '/img/aggelos-mouzakitis-portrait.jpg': { name: 'aggelos-mouzakitis-portrait', crop: [0, 0, 400, 400], widths: [240, 320, 400] },
     '/img/aggelos-about.webp': { widths: [192, 480, 640, 840] },
     '/img/aggelos-opinion.jpeg': { widths: [480, 640, 800] },
     '/img/aggelos-homepage-1600.webp': { widths: [760, 1200, 1600] },
@@ -451,7 +452,7 @@
   }
 
   // Questions and answers: one accordion row each; the page's first is open.
-  // A featured set (FAQ_FEATURED) is the same accordion on the bone-deep card.
+  // A featured set (FAQ_FEATURED) is the same accordion on the featured card.
   const FAQ_FEATURED = { faq: 'questions-you-might-not-ask-out-loud' };
   function FaqSection({ s, ctx, openFirst, featured }) {
     return e('section', { className: 'sec', id: s.id, 'aria-labelledby': s.id + '-h' },
@@ -509,7 +510,9 @@
     if (primaryOnly) ctas = ctas.filter(isPrimary);
     if (extra) ctas = ctas.slice(0, 1).concat([extra], ctas.slice(1));
     return e(React.Fragment, null,
-      e('p', { className: 'eyebrow' }, h.eyebrow),
+      // A "·"-separated eyebrow (the homepage's credentials line) breaks only
+      // between its parts.
+      e('p', { className: 'eyebrow' }, e(window.NoteText, { text: h.eyebrow })),
       e('h1', { className: 'h1' + (h1Class ? ' ' + h1Class : '') + (plain(h.h1).length > 60 ? ' h1--long' : ''), id: 'page-title' }, h.h1),
       h.sub ? e('p', { className: 'sub' }, h.sub) : null,
       ps.map((b, i) => e('p', { key: i, className: 'lead' }, rich(b.text, ctx))),
@@ -732,7 +735,7 @@
 
   // ── Homepage (reference design) ────────────────────────────────────────────
   const HOME_PHOTOS = {
-    hero: { src: '/img/aggelos-home.webp', alt: 'Aggelos Mouzakitis' },
+    hero: { src: '/img/aggelos-mouzakitis-portrait.jpg', alt: 'Portrait of Aggelos Mouzakitis, integrative psychotherapist', size: 400 },
     context: { src: '/img/aggelos-homepage-1600.webp', ratio: 1.5, alt: 'Aggelos Mouzakitis speaking on stage at a technology conference', pos: '44% 38%' },
     about: { src: '/img/wtf-friday-speaking.webp', ratio: 1.5, alt: 'Aggelos Mouzakitis leading a workshop', pos: '28% 30%' },
   };
@@ -754,7 +757,9 @@
         e('figure', { className: 'home-fig' },
           e('span', { className: 'home-fig__disc', 'aria-hidden': 'true' }),
           e('span', { className: 'home-fig__cut', 'aria-hidden': 'true' }),
-          e('span', { className: 'home-fig__img' }, e('img', Object.assign(photoProps(HOME_PHOTOS.hero.src, SIZES.homeHero), { alt: HOME_PHOTOS.hero.alt, fetchPriority: 'high' })))))));
+          // The LCP image: fetched first, never lazy, its intrinsic size set.
+          e('span', { className: 'home-fig__img' }, e('img', Object.assign(photoProps(HOME_PHOTOS.hero.src, SIZES.homeHero), {
+            alt: HOME_PHOTOS.hero.alt, width: HOME_PHOTOS.hero.size, height: HOME_PHOTOS.hero.size, loading: 'eager', fetchPriority: 'high' })))))));
 
     const creds = S['credential-strip'];
     if (creds) {
@@ -779,7 +784,9 @@
     if (how) {
       const ps = how.blocks.filter((b) => b.t === 'p');
       const s1 = sentences(ps[0].text);
-      const s2 = sentences(ps[1].text);
+      const s2 = sentences(ps[ps.length - 1].text);
+      // Any paragraphs between the first and the last, as plain prose.
+      const middle = ps.slice(1, -1);
       // The section's link, then (Actions sets it apart, under the link) the
       // quiet one to the thinking behind my work (/undisguised/).
       const links = [].concat.apply([], how.blocks.filter((b) => b.t === 'ctas').map((b) => b.items));
@@ -794,6 +801,7 @@
           e('div', { className: 'flow' },
             e('p', { className: 'p p--emph' }, s1[0]),
             e('p', { className: 'p' }, s1.slice(1).join(' ')),
+            middle.map((b, i) => e('p', { key: 'm' + i, className: 'p' }, rich(b.text, ctx))),
             s2.length > 1 ? e('p', { className: 'p' }, s2.slice(0, -1).join(' ')) : null,
             e('p', { className: 'p p--strong' }, s2[s2.length - 1]),
             link ? e(Actions, { items: link.items, className: 'links' }) : null)))));
@@ -1851,9 +1859,9 @@
 .faq__a{padding:0 0 24px}
 .faq__a .p{font-size:clamp(17px,calc(16.4px + .1vw),17.5px);line-height:1.65}
 /* The featured set (/faq/ "Questions you might not ask out loud."): the card
-   of .tool--featured, reaching --feat-bleed past the reading axis; on its
-   bone-deep ground the green text is the pressed green (see .sage). */
-.read.faq-feature{--feat-bleed:min(24px,calc(var(--gutter) - 8px));width:min(calc(var(--read-max) + 2 * var(--feat-bleed)),calc(100% - 2 * var(--gutter) + 2 * var(--feat-bleed)));padding:clamp(28px,4vw,44px) var(--feat-bleed) clamp(12px,2vw,20px);background:var(--bone-deep);border-top:3px solid var(--green)}
+   of .tool--featured, reaching --feat-bleed past the reading axis, under
+   its green rule; its green text is the pressed green, as before. */
+.read.faq-feature{--feat-bleed:min(24px,calc(var(--gutter) - 8px));width:min(calc(var(--read-max) + 2 * var(--feat-bleed)),calc(100% - 2 * var(--gutter) + 2 * var(--feat-bleed)));padding:clamp(28px,4vw,44px) var(--feat-bleed) clamp(12px,2vw,20px);background:var(--paper);border-top:3px solid var(--green)}
 .faq-feature .faq summary:hover h3,.faq-feature .faq__sign{color:var(--green-pressed)}
 
 /* Continue with */
@@ -1884,10 +1892,10 @@
 @media (max-width:899px){.cols3{grid-template-columns:minmax(0,1fr)}}
 .sage{background:var(--sage-bg)}
 .sage__in{padding-block:var(--sec)}
-/* Green text on a tinted ground (sage here, bone-deep below) is the pressed
-   green: #047857 is 4.2:1 on sage and 4.48:1 on bone-deep, under the 4.5:1
-   text needs; the pressed green is 5.4:1 and 5.8:1. Rules and buttons keep
-   the brand green. */
+/* Green text on the sage ground is the pressed green: #047857 is 4.2:1 on
+   sage, under the 4.5:1 text needs; the pressed green is 5.4:1. Rules and
+   buttons keep the brand green. (The featured cards, notice and callout,
+   once tinted, are white now and keep the pressed green.) */
 .sage .tlink,.sage .inl,.sage .eyebrow{color:var(--green-pressed)}
 
 /* Routes, triggers, facts, lists, quotes */
@@ -1926,10 +1934,12 @@
 .home-fig{position:relative;z-index:1;width:clamp(320px,32vw,460px);aspect-ratio:1;justify-self:end;margin:0}
 .home-fig__disc,.home-fig__cut{position:absolute;inset:6% -4% -2% 8%;border-radius:50%}
 .home-fig__disc{background:var(--green)}
-.home-fig__cut{background:linear-gradient(90deg,rgba(243,240,232,0) 58%,rgba(243,240,232,.92) 58%)}
+.home-fig__cut{background:linear-gradient(90deg,rgba(255,255,255,0) 58%,rgba(255,255,255,.92) 58%)}
 .home-fig__img{position:absolute;inset:0;overflow:hidden;border-radius:50%;background:var(--forest)}
-/* The photo is the square of the portrait the circle shows (PHOTOS). */
-.home-fig__img img{position:absolute;left:0;top:0;width:100%;height:100%}
+/* The photo is the square of the portrait the circle shows (PHOTOS). Its
+   files are already a natural black and white (scripts/images.js), so it
+   takes none of the other photos' tone and contrast. */
+.home-fig__img img{position:absolute;left:0;top:0;width:100%;height:100%;filter:none}
 @media (max-width:899px){.home-hero__lines{display:none}.home-hero__in{grid-template-columns:minmax(0,1fr)}.home-fig{width:min(80%,320px);justify-self:center}}
 .creds{border-block:1px solid rgba(23,25,25,.16)}
 .creds ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -1951,13 +1961,13 @@
 .tool__related{margin-top:18px}
 /* The card reaches --feat-bleed past the reading axis on each side (24px on
    desktop, less than the gutter on small screens); its copy stays on the axis. */
-.tool--featured{--feat-bleed:min(24px,calc(var(--gutter) - 8px));margin-inline:calc(-1 * var(--feat-bleed));padding:clamp(28px,4vw,44px) var(--feat-bleed);background:var(--bone-deep);border-top:3px solid var(--green)}
+.tool--featured{--feat-bleed:min(24px,calc(var(--gutter) - 8px));margin-inline:calc(-1 * var(--feat-bleed));padding:clamp(28px,4vw,44px) var(--feat-bleed);background:var(--paper);border-top:3px solid var(--green)}
 .tool--featured .eyebrow{margin-bottom:14px}
 .tool--featured .eyebrow,.tool--featured .tlink,.tool--featured .inl{color:var(--green-pressed)}
 .tool--featured .meta{color:var(--ink-2)}
 
 /* The Work & Life Check call to action (WorkLifeCheckCTA) */
-.wlcta--feature{padding:clamp(28px,4vw,44px);background:var(--bone-deep);border-top:3px solid var(--green)}
+.wlcta--feature{padding:clamp(28px,4vw,44px);background:var(--paper);border-top:3px solid var(--green)}
 .wlcta--feature .eyebrow{margin-bottom:14px;color:var(--green-pressed)}
 .wlcta__h{margin:0 0 16px;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + 1vw),34px);font-weight:800;line-height:1.1;letter-spacing:-.03em;color:var(--heading);text-wrap:balance}
 .wlcta--feature .actions{margin-top:26px}
@@ -2008,7 +2018,7 @@
 .ct-field{display:block;margin:0 0 20px;padding:0;border:0;min-width:0}
 .ct-label{display:block;margin-bottom:8px;padding:0;font-size:14px;font-weight:700;line-height:1.45;color:var(--heading)}
 .ct-label__hint{font-weight:500;color:var(--ink-2)}
-.ct-input{display:block;width:100%;min-height:52px;padding:12px 14px;background:var(--bone);border:1px solid rgba(23,25,25,.3);border-radius:0;font:inherit;font-size:16px;line-height:1.4;color:var(--heading)}
+.ct-input{display:block;width:100%;min-height:52px;padding:12px 14px;background:var(--paper);border:1px solid rgba(23,25,25,.3);border-radius:0;font:inherit;font-size:16px;line-height:1.4;color:var(--heading)}
 .ct-input:focus{outline:3px solid var(--green);outline-offset:1px;border-color:var(--green)}
 .ct-input[aria-invalid="true"]{border-color:#A3362A}
 .ct-input::placeholder{color:var(--meta);opacity:1}
@@ -2092,7 +2102,7 @@
    keyboard can scroll it). A soft shadow shows at an edge only while there is
    more table beyond it: bone covers scroll with the content and hide the
    shadows at either end. */
-.art-table-scroll{overflow-x:auto;overscroll-behavior-x:contain;background:linear-gradient(to right,var(--bone) 40%,rgba(243,240,232,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bone) 40%,rgba(243,240,232,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) right center/12px 100% no-repeat scroll}
+.art-table-scroll{overflow-x:auto;overscroll-behavior-x:contain;background:linear-gradient(to right,var(--paper) 40%,rgba(255,255,255,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--paper) 40%,rgba(255,255,255,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) right center/12px 100% no-repeat scroll}
 .art-table-scroll:focus-visible{outline:3px solid var(--green);outline-offset:4px}
 `;
 
@@ -2134,14 +2144,14 @@
 .art-body{padding-top:clamp(48px,5vw,64px)}
 .art h2[id],.art-cta h2[id]{scroll-margin-top:24px}
 .art-sec{padding-top:clamp(56px,6vw,80px)}
-.art-sec--notice{margin-top:clamp(56px,6vw,80px);padding:28px clamp(20px,3vw,32px) 30px;background:var(--bone-deep);border-left:3px solid var(--heading)}
+.art-sec--notice{margin-top:clamp(56px,6vw,80px);padding:28px clamp(20px,3vw,32px) 30px;background:var(--paper);border-left:3px solid var(--heading)}
 .art .h2{margin-bottom:22px;font-size:clamp(28px,calc(24px + 1vw),36px)}
 .art .p{font-size:clamp(17px,calc(16px + .2vw),18.5px);line-height:1.72}
 .art .p strong{font-weight:650}
 .flow>.art-sub{margin-top:clamp(36px,4vw,48px)}
 .art-a{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:rgba(4,120,87,.55);text-underline-offset:.2em;transition:color 180ms,text-decoration-color 180ms}
 .art-a:hover{color:var(--green-pressed);text-decoration-color:currentColor;text-decoration-thickness:2px}
-/* On the bone-deep notice and callout, the pressed green (see .sage). */
+/* On the notice and callout, the pressed green (see .sage). */
 .art-sec--notice .art-a,.art-callout .art-a{color:var(--green-pressed)}
 .art-sec--notice .art-a:hover,.art-callout .art-a:hover{color:var(--heading)}
 .art-list{margin:0;padding-left:1.25em}
@@ -2162,7 +2172,7 @@
 
 ${TABLE_CSS}
 /* The one safety callout: restrained, the paragraph and its links intact */
-.art-callout{padding:20px 22px;background:var(--bone-deep);border-left:3px solid var(--heading)}
+.art-callout{padding:20px 22px;background:var(--paper);border-left:3px solid var(--heading)}
 
 /* Questions, answered in full: no accordion */
 .art-sec--faq .flow>.art-sub{margin-top:0;padding:24px 0 26px;border-top:1px solid var(--rule)}

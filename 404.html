@@ -34,13 +34,13 @@
 @font-face{font-family:'Archivo Black';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/archivo-black-v23-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
 </style>
 <!-- /fonts -->
-<meta name="theme-color" content="#F3F0E8">
+<meta name="theme-color" content="#FFFFFF">
 <!-- Static on purpose: Netlify serves this page for every missing URL at any
      depth, and as the body of every 410, so it loads no bundles. Header, type
      and button follow the site's Direction v4 rules (site-chrome.jsx). -->
 <style>
 :root{
-  --bone:#F3F0E8;--forest:#16231E;--green:#047857;--green-pressed:#03654A;--sage:#8FBFA7;
+  --paper:#FFFFFF;--bone:#F3F0E8;--forest:#16231E;--green:#047857;--green-pressed:#03654A;--sage:#8FBFA7;
   --heading:#14201C;--body:#2C312C;--rule-forest:rgba(243,240,232,0.16);
   --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --font-heading:"Inter Tight","Inter",system-ui,sans-serif;
@@ -48,15 +48,14 @@
   --gutter:clamp(22px,4vw,52px);--sec:clamp(64px,6.7vw,96px);
 }
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--bone);color:var(--body);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{background:var(--paper);color:var(--body);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--green);color:var(--bone)}
 a:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 .hdr a:focus-visible{outline-color:var(--sage)}
-.site-grain{position:fixed;inset:0;pointer-events:none;z-index:90;opacity:0.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='g'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.9'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23g)'/%3E%3C/svg%3E");background-size:160px 160px}
 .wrap{width:min(1240px,calc(100% - 2 * var(--gutter)));margin-inline:auto}
 .read{width:min(760px,calc(100% - 2 * var(--gutter)));margin-inline:auto}
-.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--bone);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--paper);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
 .skip-link:focus{top:12px}
 .hdr{position:relative;z-index:50;background:var(--forest);border-bottom:1px solid var(--rule-forest)}
 .hdr__in{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
@@ -73,11 +72,9 @@ h1{max-width:16ch;font-family:var(--font-display);font-weight:400;font-size:clam
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 24px;background:var(--green);color:var(--bone);font:700 15px/1 var(--font-body);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;transition:gap 180ms,background 180ms}
 .btn:hover{background:var(--green-pressed);gap:13px}
 @media (prefers-reduced-motion:reduce){*{transition-duration:.001ms!important}}
-@media print{.site-grain{display:none}}
 </style>
 </head>
 <body>
-<div class="site-grain" aria-hidden="true"></div>
 <header class="hdr">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="wrap hdr__in">

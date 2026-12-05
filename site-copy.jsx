@@ -26,14 +26,15 @@ window.SITE_COPY = {
       "type": "home",
       "seoTitle": "Aggelos Mouzakitis | Psychotherapist for Men in Tech & Business",
       "metaDescription": "Online psychotherapy primarily for men in tech, startups and demanding careers, with Aggelos Mouzakitis, BACP-registered psychotherapist.",
-      "hero": {"eyebrow": "BACP-REGISTERED PSYCHOTHERAPIST · BACKGROUND IN TECH, PRODUCT & GROWTH", "h1": "Therapy for men in tech, startups and demanding careers.", "blocks": [
+      "hero": {"eyebrow": "INTEGRATIVE PSYCHOTHERAPIST · TRAUMA-INFORMED · EMDR THERAPY · 18+ YEARS IN TECH", "h1": "Therapy for men in tech, startups and demanding careers.", "blocks": [
         {"t": "p", "text": "The people who come here are often used to solving problems for a living. That works well until the problem is a relationship, a career you no longer want, or a mind that keeps working long after the day is over."},
+        {"t": "p", "text": "My work takes into account how past experiences and ongoing stress affect both the mind and body. I draw on different therapeutic approaches, including EMDR, depending on what is happening in your life and what is useful for you."},
         {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
         {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Credential strip", "id": "credential-strip", "blocks": [
-          {"t": "pairs", "items": [{"a": "18+ years", "b": "Product & growth"}, {"a": "100+", "b": "Technology companies"}, {"a": "MSc", "b": "Integrative Counselling & Psychotherapy"}, {"a": "BACP", "b": "Registered psychotherapist"}]}
+          {"t": "pairs", "items": [{"a": "18+ years", "b": "Tech, product & growth"}, {"a": "MSc", "b": "Integrative Counselling & Psychotherapy"}, {"a": "EMDR", "b": "Trained in EMDR therapy"}, {"a": "Online", "b": "In English or Greek"}]}
         ]},
         {"h2": "What brings people here", "id": "what-brings-people-here", "blocks": [
           {"t": "p", "text": "People usually arrive with something specific already happening such as a relationship that is deteriorating, a job they no longer want, anxiety that starts before the week does, or the sense that they are still performing at work but have much less patience everywhere else."},
@@ -42,11 +43,12 @@ window.SITE_COPY = {
         {"h2": "Work is part of the context", "id": "work-is-part-of-the-context", "blocks": [
           {"t": "p", "text": "The practice is focused mainly on men whose professional lives carry a lot of weight. The work is psychotherapy, with enough familiarity with tech, startups and business that the professional environment does not need to be explained from scratch."},
           {"t": "p", "text": "A well-paid role can be difficult to leave when a family depends on the income. A founder cannot treat a company like a job with a notice period. A reorganisation can be handled professionally and still have a significant personal effect."},
-          {"t": "p", "text": "Before psychotherapy, I spent more than 18 years in product and growth, including seven years running a consultancy and work with more than 100 technology companies."},
+          {"t": "p", "text": "Before psychotherapy, I spent more than 18 years in tech, product and growth, including seven years running a consultancy."},
           {"t": "ctas", "items": [{"label": "About me", "href": "/about/"}]}
         ]},
         {"h2": "How I work", "id": "how-i-work", "blocks": [
           {"t": "p", "text": "I am fairly active in sessions. The work is conversational, but it is not passive. We stay close to what happened, what you made of it and what followed. Patterns and contradictions are pointed out when they seem important."},
+          {"t": "p", "text": "Earlier experiences can shape how you react, what you feel and how you relate to people now. Stress can also show up physically: tension that does not ease, difficulty switching off, irritability, overwhelm or shutting down emotionally. We work at a pace that respects what you need and what you choose to talk about. Where it is appropriate, I use EMDR to help process distressing experiences that continue to affect you."},
           {"t": "p", "text": "Not every difficulty needs a hidden psychological explanation. A job can be badly designed, a relationship can be ending and money can be a real constraint. The work goes deeper when there is a reason to go deeper."},
           {"t": "ctas", "items": [{"label": "How individual psychotherapy works", "href": "/individual-psychotherapy/"}]},
           {"t": "ctas", "items": [{"label": "The thinking behind my work", "href": "/undisguised/"}]}

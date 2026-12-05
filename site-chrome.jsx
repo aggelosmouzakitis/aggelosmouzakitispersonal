@@ -44,7 +44,9 @@ function currentPath() {
 // html,body,#root{height:100%}, #root{display:flex;overflow:hidden}.
 const CHROME_CSS = `
 :root{
-  --bone:#F3F0E8;--bone-deep:#EDE8DB;--sage-bg:#DAE4D8;--forest:#16231E;
+  /* --paper is every light background (pure white); --bone, the warm
+     off-white, is kept for type and marks on the dark grounds. */
+  --paper:#FFFFFF;--bone:#F3F0E8;--sage-bg:#DAE4D8;--forest:#16231E;
   --green:#047857;--green-pressed:#03654A;--sage:#8FBFA7;
   --heading:#14201C;--ink:#171919;--body:#2C312C;--ink-2:#3A403A;--meta:#6A6F67;
   --on-forest:#C8D1C8;--on-forest-2:#C0C9BF;
@@ -58,12 +60,13 @@ const CHROME_CSS = `
 }
 html,body,#root{height:auto}
 #root{display:block;overflow:visible}
-body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}
-.site-grain{opacity:0.06}
+/* The paper grain is retired: light backgrounds are pure white. */
+.site-grain{display:none}
 .wrap{width:min(var(--site-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
 .read{width:min(var(--read-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
-.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--bone);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--paper);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
 .skip-link:focus{top:12px}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 .on-dark a:focus-visible,.on-dark button:focus-visible{outline-color:var(--sage)}
@@ -90,7 +93,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .hdr__link.is-current,.hdr__btn.is-current{border-bottom-color:var(--green)}
 .hdr__btn svg{transition:transform 200ms cubic-bezier(.22,1,.36,1)}
 .hdr__btn[aria-expanded="true"] svg{transform:rotate(180deg)}
-.hdr__panel{position:absolute;top:calc(100% + 15px);left:-20px;width:360px;background:var(--bone);border:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 44px -20px rgba(0,0,0,0.4);padding:8px 0}
+.hdr__panel{position:absolute;top:calc(100% + 15px);left:-20px;width:360px;background:var(--paper);border:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 44px -20px rgba(0,0,0,0.4);padding:8px 0}
 .hdr__panel[hidden],.mmenu[hidden],.mmenu__links[hidden]{display:none}
 .hdr__panel a{display:block;padding:12px 20px;font-size:16px;font-weight:500;line-height:1.35;color:var(--heading)}
 .hdr__panel a:hover{background:rgba(4,120,87,0.07);color:var(--green)}
@@ -103,7 +106,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .hdr__burger span{height:2px;background:var(--bone)}
 @media (max-width:1079px){.hdr__nav,.hdr__cta{display:none}.hdr__menu-btn{display:inline-flex}}
 @media (min-width:1080px){.mmenu{display:none}}
-.mmenu{background:var(--bone);border-bottom:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 40px -24px rgba(0,0,0,0.35)}
+.mmenu{background:var(--paper);border-bottom:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 40px -24px rgba(0,0,0,0.35)}
 .mmenu__in{width:calc(100% - 44px);margin-inline:auto;padding:8px 0 22px}
 .mmenu__group{border-bottom:1px solid rgba(23,25,25,0.14)}
 .mmenu__toggle{display:flex;width:100%;justify-content:space-between;align-items:center;min-height:56px;padding:0;background:none;border:0;cursor:pointer;color:var(--heading);font-family:inherit;font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase}
@@ -330,6 +333,7 @@ const CTA_NOTE = '30 minutes · Confidential · No obligation to continue';
 // breaks it between them ("No obligation to continue" is never split).
 function NoteText({ text }) {
   const parts = String(text).split(' · ');
+  if (parts.length < 2) return text; // nothing to keep together
   return ce(React.Fragment, null, parts.map((t, i) => ce(React.Fragment, { key: i },
     i ? ' · ' : null, ce('span', { className: 'nw' }, t))));
 }
