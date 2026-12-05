@@ -130,8 +130,6 @@ Confidentiality
 
 The people who come here are often used to solving problems for a living. That works well until the problem is a relationship, a career you no longer want, or a mind that keeps working long after the day is over.
 
-My work takes into account how past experiences and ongoing stress affect both the mind and body. I draw on different therapeutic approaches, including EMDR, depending on what is happening in your life and what is useful for you.
-
 **Book a free chat →**  
 *30 minutes · Confidential · No obligation to continue*
 
@@ -143,7 +141,7 @@ Tech, product & growth
 **MSc**  
 Integrative Counselling & Psychotherapy
 
-**EMDR**  
+**Trauma-informed**  
 Trained in EMDR therapy
 
 **Online**  

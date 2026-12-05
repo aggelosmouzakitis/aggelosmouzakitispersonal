@@ -33,9 +33,6 @@ window.SITE_COPY = {
           "t": "p",
           "text": "The people who come here are often used to solving problems for a living. That works well until the problem is a relationship, a career you no longer want, or a mind that keeps working long after the day is over."
         }, {
-          "t": "p",
-          "text": "My work takes into account how past experiences and ongoing stress affect both the mind and body. I draw on different therapeutic approaches, including EMDR, depending on what is happening in your life and what is useful for you."
-        }, {
           "t": "ctas",
           "items": [{
             "label": "Book a free chat",
@@ -58,7 +55,7 @@ window.SITE_COPY = {
             "a": "MSc",
             "b": "Integrative Counselling & Psychotherapy"
           }, {
-            "a": "EMDR",
+            "a": "Trauma-informed",
             "b": "Trained in EMDR therapy"
           }, {
             "a": "Online",

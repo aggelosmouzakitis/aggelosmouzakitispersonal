@@ -28,13 +28,12 @@ window.SITE_COPY = {
       "metaDescription": "Online psychotherapy primarily for men in tech, startups and demanding careers, with Aggelos Mouzakitis, BACP-registered psychotherapist.",
       "hero": {"eyebrow": "INTEGRATIVE PSYCHOTHERAPIST · TRAUMA-INFORMED · EMDR THERAPY · 18+ YEARS IN TECH", "h1": "Therapy for men in tech, startups and demanding careers.", "blocks": [
         {"t": "p", "text": "The people who come here are often used to solving problems for a living. That works well until the problem is a relationship, a career you no longer want, or a mind that keeps working long after the day is over."},
-        {"t": "p", "text": "My work takes into account how past experiences and ongoing stress affect both the mind and body. I draw on different therapeutic approaches, including EMDR, depending on what is happening in your life and what is useful for you."},
         {"t": "ctas", "items": [{"label": "Book a free chat", "href": "/contact/"}]},
         {"t": "meta", "text": "30 minutes · Confidential · No obligation to continue"}
       ]},
       "sections": [
         {"h2": "Credential strip", "id": "credential-strip", "blocks": [
-          {"t": "pairs", "items": [{"a": "18+ years", "b": "Tech, product & growth"}, {"a": "MSc", "b": "Integrative Counselling & Psychotherapy"}, {"a": "EMDR", "b": "Trained in EMDR therapy"}, {"a": "Online", "b": "In English or Greek"}]}
+          {"t": "pairs", "items": [{"a": "18+ years", "b": "Tech, product & growth"}, {"a": "MSc", "b": "Integrative Counselling & Psychotherapy"}, {"a": "Trauma-informed", "b": "Trained in EMDR therapy"}, {"a": "Online", "b": "In English or Greek"}]}
         ]},
         {"h2": "What brings people here", "id": "what-brings-people-here", "blocks": [
           {"t": "p", "text": "People usually arrive with something specific already happening such as a relationship that is deteriorating, a job they no longer want, anxiety that starts before the week does, or the sense that they are still performing at work but have much less patience everywhere else."},
