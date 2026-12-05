@@ -638,11 +638,14 @@
   const PHOTOS = {
     // The homepage portrait: square, shown whole in the circle. The original
     // is 400px, so no width above it; `crop` is the whole photo, which makes
-    // the largest grey cut its `src` (never the colour original).
+    // the largest grey cut its `src` (never the colour original). It is drawn
+    // at up to 460px (more on dense screens), so it is kept at quality 95:
+    // at 75 the compression showed once the browser enlarged it.
     '/img/aggelos-mouzakitis-portrait.jpg': {
-      name: 'aggelos-mouzakitis-portrait',
+      name: 'aggelos-mouzakitis-portrait-hq',
       crop: [0, 0, 400, 400],
-      widths: [240, 320, 400]
+      widths: [240, 320, 400],
+      quality: 95
     },
     '/img/aggelos-about.webp': {
       widths: [192, 480, 640, 840]

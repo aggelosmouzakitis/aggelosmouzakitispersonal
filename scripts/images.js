@@ -33,6 +33,8 @@ try { sharp = require('sharp'); } catch (e) {
 }
 
 const ROOT = path.resolve(__dirname, '..');
+// The WebP quality; an entry's own `quality` overrides it (a photo shown
+// near or above its full size, where compression shows).
 const QUALITY = 75;
 // CSS grayscale(1): each channel becomes 0.2126 R + 0.7152 G + 0.0722 B.
 const GREY = [0.2126, 0.7152, 0.0722];
@@ -67,7 +69,7 @@ async function main() {
         .extract({ left, top, width, height })
         .resize({ width: w })
         .recomb([GREY, GREY, GREY])
-        .webp({ quality: QUALITY, effort: 6 })
+        .webp({ quality: p.quality || QUALITY, effort: 6 })
         .toFile(out);
       written++;
       console.log(`  ${rel}  ${(fs.statSync(out).size / 1024).toFixed(1)} KB`);
