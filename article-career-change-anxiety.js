@@ -78,7 +78,7 @@ window.SITE_ARTICLE_PAGES["career-change-anxiety"] = {
     "text": "The spreadsheet has several versions. You have compared salaries, read about retraining and worked out what the mortgage would cost on a lower income. Then you open it again, adjust an assumption and arrive at roughly the same conclusion. You still cannot commit."
   }, {
     "t": "p",
-    "text": "More analysis helps when an important question remains unanswered. It becomes less useful when you are asking the figures to guarantee that you will enjoy the new work, avoid regret or never disappoint anyone."
+    "text": "More analysis helps when an important question remains unanswered. It becomes less useful when you are [asking the figures to guarantee that you will enjoy the new work](/what-should-i-do-with-my-life/), avoid regret or never disappoint anyone."
   }, {
     "t": "p",
     "text": "Career change anxiety is a description of worry around a professional transition, rather than a diagnosis. Feeling scared to change career cannot establish whether the move is sensible. Some changes are financially unworkable in their current form; others remain frightening after the important risks have been addressed. Those situations need different responses."

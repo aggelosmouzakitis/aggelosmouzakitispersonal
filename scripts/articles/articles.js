@@ -71,6 +71,10 @@
 //               another: { from: to }, the target its netlify.toml 301 rule
 //               already gives (the extractor checks it). The anchor text stays;
 //               the link skips the redirect.
+//   citations   true when the article cites its references by number: each
+//               [n] in the text links to the nth reference (#ref-n), which
+//               carries that id. Every reference must be cited; the words of
+//               the text are unchanged.
 //   notice      the H2 of a section the brief keeps fully visible in the
 //               restrained notice treatment (an urgent-help section): the
 //               whole section, heading included, in the callout's style.
@@ -248,7 +252,8 @@ const ARTICLES = [
   },
   {
     slug: 'career-change-anxiety',
-    contextLinks: [['An adjacent move may preserve more experience than retraining for a completely different occupation', '/career-change-at-40/']],
+    contextLinks: [['An adjacent move may preserve more experience than retraining for a completely different occupation', '/career-change-at-40/'],
+      ['asking the figures to guarantee that you will enjoy the new work', '/what-should-i-do-with-my-life/']],
     brief: 'content/articles/career-change-anxiety.md',
     published: '2026-10-01T23:20:00+01:00',
     modified: null,
@@ -439,6 +444,46 @@ const ARTICLES = [
     wordCount: ['headline', 'deck', 'body'],
     // "the approved portrait as the author's image": the BlogPosting's
     // author, not an invented article image.
+    schemaImage: 'author',
+    links: {},
+  },
+  {
+    slug: 'what-should-i-do-with-my-life',
+    // Where the wording already names the subject of another guide or page.
+    contextLinks: [
+      ['career changes', '/career-change-anxiety/'],
+      ['the need to prove one’s worth', '/achievement-self-worth/'],
+      ['A persistent loss of interest or pleasure can also be associated with depression', '/burnout-vs-stress-depression/'],
+      ['thinking that repeatedly revisits the same concerns', '/anxiety-overthinking/'],
+      ['problems associated with your working conditions', '/burnout-at-work/'],
+      ['particularly when you have invested considerably in it', '/career-change-at-40/'],
+      ['Therapy can be useful', '/considering-therapy/'],
+    ],
+    brief: 'content/articles/what-should-i-do-with-my-life.md',
+    // The essay the manuscript links to was replaced by the guide its URL
+    // now 301s to: the link goes straight there.
+    relink: { '/blog/high-functioning-burnout-pandemic/': '/high-functioning-burnout/' },
+    // Europe/Dublin is on GMT (+00:00). The actual release: if the page goes
+    // live at another time, change this and re-run the pipeline.
+    published: '2026-12-07T12:00:00+00:00',
+    modified: null,
+    // "`dateModified`: the publication timestamp until a substantive update"
+    schemaModified: 'published',
+    category: 'Guide',
+    readTime: '24 min read',
+    authorImage: '/img/aggelos-about.webp',
+    authorImageSize: [840, 1050],
+    related: { label: 'Anxiety & Overthinking', href: '/anxiety-overthinking/' },
+    // Part 3 names the table by its H3 (hidden); two columns that wrap,
+    // the questions as row headers.
+    table: { caption: 'Different questions require different ways of answering them', captionFrom: 'brief', captionHidden: true, narrow: 'fit' },
+    callout: null,
+    // In-text markers [1]–[9] link to their references (#ref-1 …).
+    citations: true,
+    // "computed from the visible editorial word count (headline, deck and
+    // body including the FAQ)"
+    wordCount: ['headline', 'deck', 'body'],
+    // "with the approved portrait as the author's image"
     schemaImage: 'author',
     links: {},
   },

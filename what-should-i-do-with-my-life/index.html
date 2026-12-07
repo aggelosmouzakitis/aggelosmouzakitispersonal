@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KV83RRF6ZM');
+  // gtag.js, the heaviest script the page loads, comes in on the reader's
+  // first scroll, tap, click or key press, or 5 seconds after the page has
+  // loaded, so it never competes with the page itself; what is queued above
+  // is sent when it runs.
+  (function () {
+    var events = ['scroll', 'wheel', 'pointerdown', 'pointermove', 'touchstart', 'keydown'];
+    var done = false;
+    function load() {
+      if (done) return;
+      done = true;
+      events.forEach(function (t) { removeEventListener(t, load, true); });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KV83RRF6ZM';
+      document.head.appendChild(s);
+    }
+    events.forEach(function (t) { addEventListener(t, load, { capture: true, passive: true }); });
+    addEventListener('load', function () { setTimeout(load, 5000); });
+  })();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- fonts -->
+<link rel="preload" href="/fonts/inter-v20-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-black-v23-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-tight-v9-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-greek.woff2) format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-greek-ext.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-greek.woff2) format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-greek-ext.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Archivo Black';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/archivo-black-v23-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Archivo Black';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/archivo-black-v23-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+</style>
+<!-- /fonts -->
+<!-- Favicon / site icons -->
+<link rel="icon" href="/favicon.ico?v=2edc963114" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=5d5e245bf0">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=b708bdc3f1">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=022b5f081c">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="author" content="Aggelos Mouzakitis">
+<link rel="manifest" href="/manifest.json">
+<style>
+:root{
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Inter Tight", "Inter", system-ui, sans-serif;
+  --font-display: "Archivo Black", "Inter Tight", "Inter", system-ui, sans-serif;
+  --brand-green: #047857;
+  /* Editorial Japandi palette (ten tokens) */
+  --bone: #F3F0E8; --bone-deep: #EDE8DB; --forest: #16231E; --forest-deep: #101A16;
+  --green: #047857; --green-pressed: #03654A; --sage: #8FBFA7;
+  --ink: #171919; --heading-ink: #14201C; --ink-2: #3A403A; --on-forest: #C0C9BF; --meta: #6A6F67;
+  --rule: rgba(23,25,25,0.18); --rule-on-forest: rgba(243,240,232,0.16);
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: #FFFFFF; color: #171919; font-family: var(--font-body); font-size: 18px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+#root { display: block; }
+a { color: inherit; text-decoration: none; }
+::selection { background: #047857; color: #F3F0E8; }
+img { max-width: 100%; filter: grayscale(1) contrast(1.12) brightness(0.96) sepia(0.14); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #047857; outline-offset: 2px; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce){ html { scroll-behavior: auto; } *{transition-duration:.001ms!important;animation-duration:.001ms!important} }
+@media print { .site-hdr, .site-ftr, .cta-strip { display: none !important; } }
+</style>
+<title>What Should I Do With My Life? The Overthinking Trap</title>
+<meta name="description" content="Don’t know what to do with your life despite constantly thinking about it? A psychotherapist explains why thinking harder can keep you stuck and what helps.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://aggelosmouzakitis.com/what-should-i-do-with-my-life/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Aggelos Mouzakitis">
+<meta property="og:locale" content="en_IE">
+<meta property="og:title" content="What Should I Do With My Life? The Overthinking Trap">
+<meta property="og:description" content="Don’t know what to do with your life despite constantly thinking about it? A psychotherapist explains why thinking harder can keep you stuck and what helps.">
+<meta property="og:url" content="https://aggelosmouzakitis.com/what-should-i-do-with-my-life/">
+<meta property="og:image" content="https://aggelosmouzakitis.com/img/og/v2/what-should-i-do-with-my-life.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What Should I Do With My Life? When Thinking Harder Isn’t Helping">
+<meta property="article:published_time" content="2026-12-07T12:00:00+00:00">
+<meta property="article:section" content="Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Should I Do With My Life? The Overthinking Trap">
+<meta name="twitter:description" content="Don’t know what to do with your life despite constantly thinking about it? A psychotherapist explains why thinking harder can keep you stuck and what helps.">
+<meta name="twitter:image" content="https://aggelosmouzakitis.com/img/og/v2/what-should-i-do-with-my-life.png">
+<meta name="twitter:image:alt" content="What Should I Do With My Life? When Thinking Harder Isn’t Helping">
+<link rel="alternate" hreflang="en" href="https://aggelosmouzakitis.com/what-should-i-do-with-my-life/">
+<link rel="alternate" hreflang="x-default" href="https://aggelosmouzakitis.com/what-should-i-do-with-my-life/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://aggelosmouzakitis.com/what-should-i-do-with-my-life/#article","url":"https://aggelosmouzakitis.com/what-should-i-do-with-my-life/","mainEntityOfPage":"https://aggelosmouzakitis.com/what-should-i-do-with-my-life/","headline":"What Should I Do With My Life? When Thinking Harder Isn’t Helping","description":"Don’t know what to do with your life despite constantly thinking about it? A psychotherapist explains why thinking harder can keep you stuck and what helps.","author":{"@type":"Person","@id":"https://aggelosmouzakitis.com/#person","name":"Aggelos Mouzakitis","url":"https://aggelosmouzakitis.com/about/","image":"https://aggelosmouzakitis.com/img/aggelos-about.webp"},"publisher":{"@id":"https://aggelosmouzakitis.com/#person"},"datePublished":"2026-12-07T12:00:00+00:00","dateModified":"2026-12-07T12:00:00+00:00","inLanguage":"en-GB","articleSection":"Guide","wordCount":4929},{"@type":"BreadcrumbList","@id":"https://aggelosmouzakitis.com/what-should-i-do-with-my-life/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aggelosmouzakitis.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://aggelosmouzakitis.com/blog/"},{"@type":"ListItem","position":3,"name":"What Should I Do With My Life? When Thinking Harder Isn’t Helping","item":"https://aggelosmouzakitis.com/what-should-i-do-with-my-life/"}]}]}</script>
+</head>
+<body>
+<div id="root"><style>
+:root{
+  /* --paper is every light background (pure white); --bone, the warm
+     off-white, is kept for type and marks on the dark grounds. */
+  --paper:#FFFFFF;--bone:#F3F0E8;--sage-bg:#DAE4D8;--forest:#16231E;
+  --green:#047857;--green-pressed:#03654A;--sage:#8FBFA7;
+  --heading:#14201C;--ink:#171919;--body:#2C312C;--ink-2:#3A403A;--meta:#6A6F67;
+  --on-forest:#C8D1C8;--on-forest-2:#C0C9BF;
+  --rule:rgba(23,25,25,0.18);--rule-2:rgba(23,25,25,0.22);--rule-forest:rgba(243,240,232,0.16);
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-heading:"Inter Tight","Inter",system-ui,sans-serif;
+  --font-display:"Archivo Black","Inter Tight","Inter",system-ui,sans-serif;
+  --site-max:1240px;--read-max:760px;
+  --gutter:clamp(22px,4vw,52px);
+  --sec:clamp(64px,6.7vw,96px);
+}
+html,body,#root{height:auto}
+#root{display:block;overflow:visible}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+/* The paper grain is retired: light backgrounds are pure white. */
+.site-grain{display:none}
+.wrap{width:min(var(--site-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
+.read{width:min(var(--read-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--paper);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
+.skip-link:focus{top:12px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.on-dark a:focus-visible,.on-dark button:focus-visible{outline-color:var(--sage)}
+
+/* Primary action: green rectangle, 52px, 15px/700 caps. */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 24px;background:var(--green);color:var(--bone);border:0;border-radius:0;font:700 15px/1 var(--font-body);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;cursor:pointer;transition:gap 180ms,background 180ms}
+.btn:hover{background:var(--green-pressed);color:var(--bone);gap:13px}
+/* Secondary action: 16px/600 green, underline + arrow. */
+.tlink{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:600;line-height:1.3;color:var(--green);transition:gap 180ms,color 180ms}
+.tlink>span:first-child{border-bottom:1.5px solid currentColor;padding-bottom:2px}
+.tlink:hover{color:var(--green-pressed);gap:12px}
+.on-dark .tlink{color:var(--bone)}
+.on-dark .tlink:hover{color:var(--sage)}
+
+/* Header */
+.hdr{position:relative;z-index:50;background:var(--forest);border-bottom:1px solid var(--rule-forest);font-family:var(--font-body)}
+.hdr__in{min-height:74px;display:flex;align-items:center;gap:24px}
+.hdr__brand{display:inline-flex;align-items:center;min-height:44px;gap:1px;color:var(--bone);font-family:var(--font-heading);font-size:25px;font-weight:750;line-height:1;letter-spacing:-0.035em;white-space:nowrap}
+.hdr__brand span,.ftr__brand span{color:var(--green)}
+.hdr__nav{margin-left:auto;display:flex;align-items:center;gap:30px}
+.hdr__item{position:relative;display:flex;align-items:center}
+.hdr__link,.hdr__btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0;background:none;border:0;border-bottom:2px solid transparent;color:var(--bone);font-family:inherit;font-size:13.5px;font-weight:650;line-height:1;letter-spacing:0.06em;text-transform:uppercase;opacity:.85;cursor:pointer}
+.hdr__link:hover,.hdr__btn:hover,.hdr__btn[aria-expanded="true"],.hdr__link.is-current,.hdr__btn.is-current{opacity:1;color:var(--bone)}
+.hdr__link.is-current,.hdr__btn.is-current{border-bottom-color:var(--green)}
+.hdr__btn svg{transition:transform 200ms cubic-bezier(.22,1,.36,1)}
+.hdr__btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.hdr__panel{position:absolute;top:calc(100% + 15px);left:-20px;width:360px;background:var(--paper);border:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 44px -20px rgba(0,0,0,0.4);padding:8px 0}
+.hdr__panel[hidden],.mmenu[hidden],.mmenu__links[hidden]{display:none}
+.hdr__panel a{display:block;padding:12px 20px;font-size:16px;font-weight:500;line-height:1.35;color:var(--heading)}
+.hdr__panel a:hover{background:rgba(4,120,87,0.07);color:var(--green)}
+.hdr__panel a[aria-current="page"],.hdr__panel a[aria-current="true"]{color:var(--green);font-weight:600}
+.hdr__sep{height:1px;margin:8px 20px;background:rgba(23,25,25,0.16)}
+.hdr__cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;background:transparent;border:1px solid rgba(243,240,232,0.7);color:var(--bone);font-size:13.5px;font-weight:700;line-height:1;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap;transition:background 180ms,color 180ms,border-color 180ms}
+.hdr__cta:hover{background:var(--bone);color:var(--forest);border-color:var(--bone)}
+.hdr__menu-btn{display:none;margin-left:auto;align-items:center;gap:12px;min-height:48px;padding:0 2px 0 12px;background:none;border:0;cursor:pointer;color:var(--bone);font-family:inherit;font-size:13.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase}
+.hdr__burger{display:flex;flex-direction:column;gap:5px;width:22px}
+.hdr__burger span{height:2px;background:var(--bone)}
+@media (max-width:1079px){.hdr__nav,.hdr__cta{display:none}.hdr__menu-btn{display:inline-flex}}
+@media (min-width:1080px){.mmenu{display:none}}
+.mmenu{background:var(--paper);border-bottom:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 40px -24px rgba(0,0,0,0.35)}
+.mmenu__in{width:calc(100% - 44px);margin-inline:auto;padding:8px 0 22px}
+.mmenu__group{border-bottom:1px solid rgba(23,25,25,0.14)}
+.mmenu__toggle{display:flex;width:100%;justify-content:space-between;align-items:center;min-height:56px;padding:0;background:none;border:0;cursor:pointer;color:var(--heading);font-family:inherit;font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase}
+.mmenu__sign{font-size:22px;font-weight:400;color:var(--green)}
+.mmenu__links{padding:0 0 12px}
+.mmenu__links a{display:flex;align-items:center;min-height:46px;font-size:17px;font-weight:500;color:var(--heading)}
+.mmenu__links a[aria-current="page"],.mmenu__links a[aria-current="true"]{color:var(--green);font-weight:600}
+.mmenu__sep{height:1px;margin:6px 0;background:rgba(23,25,25,0.12)}
+.mmenu__link{display:flex;align-items:center;min-height:56px;border-bottom:1px solid rgba(23,25,25,0.14);font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--heading)}
+.mmenu__cta{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;margin-top:20px;background:var(--green);color:var(--bone);font-size:15px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase}
+
+/* Close: a 13px label above one sentence and the primary action. */
+.close{background:var(--forest);text-align:center}
+.close__in{padding-block:var(--sec)}
+.close__label{margin:0 0 18px;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:0.08em;text-transform:uppercase;color:var(--sage)}
+.close__text{margin:0 auto;max-width:24ch;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + .7vw),32px);font-weight:650;line-height:1.18;letter-spacing:-0.02em;color:var(--bone);text-wrap:balance}
+.close__text--long{max-width:56ch;font-family:var(--font-body);font-size:clamp(18px,calc(17px + .2vw),20px);font-weight:400;line-height:1.6;letter-spacing:0;color:var(--on-forest)}
+.close__actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 28px;margin-top:32px}
+/* A short opening line ("Let's talk.") over a longer sentence. */
+.close__text + .close__text--long{margin-top:18px}
+/* The small line under the primary action (30 minutes · Confidential …). */
+.close__note{margin:16px 0 0;font-size:14px;line-height:1.5;letter-spacing:.01em;color:var(--on-forest-2)}
+/* A "·"-separated line breaks only between its parts (NoteText). */
+.nw{white-space:nowrap}
+/* A quieter pathway under the primary action (UdLink, site-pages.jsx). */
+.close__aside{display:flex;flex-wrap:wrap;justify-content:center;margin:14px 0 0}
+
+/* The map's ring with its "you are here" point at I (/undisguised/). */
+.ud-mark{flex:0 0 auto;width:16px;height:16px;overflow:visible}
+.ud-mark__ring{fill:none;stroke:var(--ud-ring,currentColor);stroke-width:1.6}
+.ud-mark__dot{fill:var(--ud-dot,var(--heading));stroke:var(--ud-cut,var(--bone));stroke-width:1.8}
+
+/* Footer */
+.ftr{background:var(--forest);color:var(--on-forest-2);border-top:2px solid var(--green);padding-block:clamp(48px,6vw,72px) 32px;font-family:var(--font-body)}
+.ftr__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:40px;align-items:start}
+.ftr__brand{display:inline-flex;align-items:center;min-height:44px;color:var(--bone);font-family:var(--font-heading);font-size:22px;font-weight:750;line-height:1;letter-spacing:-0.035em}
+.ftr__tag{margin:18px 0 0;max-width:26ch;font-size:15px;line-height:1.5}
+/* The signature under the brand description: secondary to it, sage. */
+.ftr__sig{--ud-ring:var(--sage);--ud-dot:var(--bone);--ud-cut:var(--forest);display:block;width:fit-content;max-width:100%;margin-top:6px;padding-block:12px;font-size:14px;line-height:1.4;color:var(--on-forest-2);transition:color 180ms}
+.ftr__sig .ud-mark{display:inline-block;margin-right:8px;vertical-align:-3px}
+.ftr__sig-label{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);white-space:nowrap;transition:color 180ms}
+.ftr__sig-arrow{display:inline-block;color:var(--sage);transition:transform 180ms}
+.ftr__sig:hover,.ftr__sig:hover .ftr__sig-label{color:var(--bone)}
+.ftr__sig:hover .ftr__sig-arrow{transform:translate(2px,-2px)}
+.ftr__sig+.ftr__social{margin-top:12px}
+/* One line where it fits; in the narrow brand column of the wide footer, a
+   two-line lockup (the separator stays, for screen readers). */
+.ftr__id{min-width:0;container-type:inline-size}
+@container (max-width:339px){
+  .ftr__sig-label{display:block;margin-bottom:4px}
+  .ftr__sig-sep{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}
+.ftr__social{display:flex;gap:14px;margin:20px 0 0;padding:0;list-style:none}
+.ftr__social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--rule-forest);color:var(--on-forest-2)}
+.ftr__social a:hover{color:var(--bone);border-color:var(--sage)}
+.ftr__col{display:flex;flex-direction:column;min-width:0}
+.ftr__head{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--sage)}
+.ftr__col a{padding:7px 0;font-size:15px;line-height:1.4}
+.ftr__col a:hover,.ftr__legal a:hover{color:var(--bone)}
+.ftr__rule{height:1px;background:var(--rule-forest);margin-block:48px 24px}
+.ftr__bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;font-size:13px;line-height:1.5}
+.ftr__legal{display:flex;flex-wrap:wrap;gap:4px 24px}
+.ftr__legal a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:759px){.ftr__col a{display:flex;align-items:center;min-height:44px;padding:0}}
+
+/* Legacy shell: the tools and /ask-me-anything/el render their own content. */
+.u-main{padding-block:64px 96px}
+.u-form{width:min(var(--read-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
+
+@media print{.hdr,.ftr,.close,.site-grain{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.001ms!important;animation-duration:.001ms!important}}
+</style><style>
+.pg{display:block;outline:none}
+.pg img{filter:grayscale(1) contrast(1.12) brightness(.96) sepia(.14)}
+.label{margin:0;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--meta)}
+
+/* Type */
+.eyebrow{margin:0 0 18px;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.h1{margin:0;max-width:17ch;font-family:var(--font-display);font-weight:400;font-size:clamp(34px,calc(22px + 2.9vw),60px);line-height:1.0;letter-spacing:-.04em;color:var(--heading);text-wrap:balance}
+.hero-read .h1{max-width:none}
+.h1--home{max-width:none;font-size:clamp(34px,calc(18.5px + 2.9vw),60px)}
+.h1--long{max-width:none;font-size:clamp(34px,calc(20px + 1.95vw),48px);line-height:1.04}
+.sub{margin:22px 0 0;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + .6vw),30px);font-weight:650;line-height:1.2;letter-spacing:-.02em;color:var(--green);text-wrap:balance}
+.lead{margin:24px 0 0;max-width:32em;font-size:clamp(19px,calc(18.4px + .12vw),20px);line-height:1.55;color:var(--body);text-wrap:pretty}
+.sub + .lead{margin-top:26px}
+.lead + .lead{margin-top:16px}
+.h2{margin:0 0 24px;font-family:var(--font-heading);font-size:clamp(30px,calc(26px + 1vw),40px);font-weight:800;line-height:1.08;letter-spacing:-.03em;color:var(--heading);text-wrap:balance}
+.h3{margin:0 0 14px;font-family:var(--font-heading);font-size:clamp(22px,calc(20.5px + .3vw),24.5px);font-weight:700;line-height:1.2;letter-spacing:-.018em;color:var(--heading);text-wrap:balance}
+.p{margin:0;font-size:clamp(17px,calc(16px + .14vw),18px);line-height:1.7;color:var(--body);text-wrap:pretty}
+.p strong{font-weight:600;color:var(--heading)}
+.p--emph{font-size:clamp(19px,calc(18.4px + .14vw),20.5px);font-weight:550;line-height:1.45;color:var(--heading)}
+.p--strong{font-weight:600;color:var(--heading)}
+.inl{color:var(--green);font-weight:600;border-bottom:1.5px solid currentColor}
+.inl:hover{color:var(--green-pressed)}
+.meta{margin:0;font-size:15px;line-height:1.5;color:var(--meta)}
+/* The line under the primary action: 30 minutes · Confidential · … */
+.cta-note{margin-top:14px}
+.flow>.links+.meta,.flow>.actions+.meta{margin-top:12px}
+.related{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font-size:15px;color:var(--meta)}
+
+/* The quiet link to /undisguised/ (UdLink): under a section's links, one
+   step below them — 15px, the lead-in muted, the name the underlined word. */
+.ud-aside{margin:0;display:flex;flex-wrap:wrap;gap:0 24px}
+.flow>.links+.ud-aside,.flow>.actions+.ud-aside{margin-top:0}
+.ud-link{display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:.42em;min-height:44px;font-size:15px;font-weight:500;line-height:1.4;color:var(--ink-2);transition:color 180ms}
+.ud-link__name{font-weight:650;color:var(--green);border-bottom:1.5px solid currentColor;padding-bottom:1px;transition:color 180ms}
+.ud-link__arrow{color:var(--green);transition:transform 180ms,color 180ms}
+.ud-link:hover{color:var(--heading)}
+.ud-link:hover .ud-link__name,.ud-link:hover .ud-link__arrow{color:var(--green-pressed)}
+.ud-link:hover .ud-link__arrow{transform:translateX(3px)}
+.on-dark .ud-link{color:var(--on-forest)}
+.on-dark .ud-link__name,.on-dark .ud-link__arrow{color:var(--bone)}
+.on-dark .ud-link:hover{color:var(--bone)}
+.on-dark .ud-link:hover .ud-link__name,.on-dark .ud-link:hover .ud-link__arrow{color:var(--sage)}
+
+/* Flow: paragraph → paragraph 18px, content → link 22px */
+.flow>*{margin-top:0;margin-bottom:0}
+.flow>*+*{margin-top:18px}
+.flow>.links,.flow>.actions{margin-top:22px}
+.flow>.facts+*{margin-top:32px}
+.flow>.p--emph+*{margin-top:20px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:32px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px}
+.subsec+.subsec{margin-top:40px}
+
+/* Heroes */
+.hero-split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(40px,5vw,72px);align-items:center;padding-block:clamp(48px,5vw,72px) clamp(56px,6vw,88px)}
+.hero-read{padding-top:clamp(56px,6vw,88px)}
+.frame{position:relative;margin:12px;justify-self:end;width:min(calc(100% - 24px),420px)}
+.frame::before{content:"";position:absolute;inset:-12px;border:1px solid rgba(4,120,87,.6);pointer-events:none}
+.frame__img{aspect-ratio:4/5;overflow:hidden;background:var(--forest)}
+.frame__img img{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:899px){.hero-split{grid-template-columns:minmax(0,1fr)}.frame{justify-self:start;width:min(calc(100% - 24px),320px)}}
+
+/* Sections: 96px apart; reading sections on problem pages 88px */
+.sec{padding-top:var(--sec)}
+.fam-problem .sec+.sec{padding-top:clamp(64px,6.1vw,88px)}
+.pg>:last-child:not(.band){padding-bottom:var(--sec)}
+.band{margin-top:var(--sec)}
+.band+.band{margin-top:0}
+.pg>.band:first-child{margin-top:0}
+
+/* Dark section: one reading column on the 760 axis */
+.dark{background:var(--forest);color:var(--bone)}
+.dark__in{padding-block:var(--sec)}
+.dark .h2{color:var(--bone)}
+.dark .p{color:var(--on-forest)}
+.dark .p strong{color:var(--bone)}
+.dark .p--emph{color:var(--sage)}
+.dark .p--rule{padding-left:18px;border-left:2px solid var(--sage);font-weight:600;color:var(--bone)}
+/* An inline link on forest is bone, like the secondary link there: green is
+   only 3:1 on forest. */
+.on-dark .inl{color:var(--bone)}
+.on-dark .inl:hover{color:var(--sage)}
+
+/* Photo split: 1:1, the photograph full-bleed */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);container-type:inline-size}
+.split--dark{background:var(--forest);color:var(--bone)}
+.split--dark .h2{color:var(--bone)}
+.split--dark .p{color:var(--on-forest)}
+.split__fig{position:relative;margin:0;min-height:600px;overflow:hidden;background:var(--forest)}
+.split__fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split--dark .split__fig img{filter:grayscale(1) contrast(1.12) brightness(.9) sepia(.14)}
+.split__body{min-width:0;display:flex;align-items:center;padding:var(--sec) calc((100vw - min(1240px, 100vw - 2 * var(--gutter))) / 2) var(--sec) clamp(48px,5.5vw,80px);padding-right:calc((100cqw - min(1240px, 100cqw - 2 * var(--gutter))) / 2)}
+.split__text{max-width:560px}
+@media (max-width:899px){.split{grid-template-columns:minmax(0,1fr)}.split__fig{min-height:280px}.split__body{padding:56px var(--gutter) 64px}}
+
+/* FAQ rows */
+.faq{border-top:1px solid var(--rule-2)}
+.faq details{border-bottom:1px solid var(--rule-2)}
+.faq summary{display:flex;justify-content:space-between;align-items:baseline;gap:24px;min-height:64px;padding:22px 0;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary h3{margin:0;font-family:var(--font-heading);font-size:clamp(19px,calc(18.5px + .1vw),20px);font-weight:650;line-height:1.35;color:var(--heading)}
+.faq summary:hover h3{color:var(--green)}
+.faq__sign{flex:0 0 auto;color:var(--green);font-size:24px;line-height:1;transition:transform 200ms cubic-bezier(.22,1,.36,1)}
+.faq details[open] .faq__sign{transform:rotate(45deg)}
+.faq__a{padding:0 0 24px}
+.faq__a .p{font-size:clamp(17px,calc(16.4px + .1vw),17.5px);line-height:1.65}
+/* The featured set (/faq/ "Questions you might not ask out loud."): the card
+   of .tool--featured, reaching --feat-bleed past the reading axis, under
+   its green rule; its green text is the pressed green, as before. */
+.read.faq-feature{--feat-bleed:min(24px,calc(var(--gutter) - 8px));width:min(calc(var(--read-max) + 2 * var(--feat-bleed)),calc(100% - 2 * var(--gutter) + 2 * var(--feat-bleed)));padding:clamp(28px,4vw,44px) var(--feat-bleed) clamp(12px,2vw,20px);background:var(--paper);border-top:3px solid var(--green)}
+.faq-feature .faq summary:hover h3,.faq-feature .faq__sign{color:var(--green-pressed)}
+
+/* Continue with */
+.continue{padding-top:clamp(56px,5vw,72px)}
+.continue__label{margin:0 0 14px;color:var(--meta)}
+.continue__list{border-bottom:1px solid rgba(23,25,25,.2)}
+.continue__list a{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;border-top:1px solid rgba(23,25,25,.2);font-size:17px;font-weight:600;color:var(--heading)}
+.continue__list a span{color:var(--green)}
+.continue__list a:hover{color:var(--green)}
+
+/* Service rows */
+.rows{border-bottom:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:56px minmax(0,5fr) minmax(0,7fr);gap:8px 32px;padding:32px 0;border-top:1px solid var(--rule);align-items:start}
+.row__num{font-size:14px;font-weight:700;line-height:1.9;letter-spacing:.04em;color:var(--meta)}
+.row__title{margin:0;font-family:var(--font-heading);font-size:clamp(22px,calc(20.5px + .4vw),26px);font-weight:700;line-height:1.2;letter-spacing:-.018em;color:var(--heading)}
+.row__body{min-width:0}
+.row__body .p{max-width:52ch;line-height:1.65}
+.row__body .links{margin-top:12px}
+@media (max-width:899px){.row{grid-template-columns:minmax(0,1fr)}}
+
+/* Resource columns */
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(32px,4vw,56px)}
+.col{min-width:0;padding-top:20px;border-top:1px solid rgba(23,25,25,.3)}
+.col .h3{margin-bottom:12px}
+.col .p{font-size:17px;line-height:1.62}
+.col .links{margin-top:14px}
+.col .flow>.links{margin-top:14px}
+@media (max-width:899px){.cols3{grid-template-columns:minmax(0,1fr)}}
+.sage{background:var(--sage-bg)}
+.sage__in{padding-block:var(--sec)}
+/* Green text on the sage ground is the pressed green: #047857 is 4.2:1 on
+   sage, under the 4.5:1 text needs; the pressed green is 5.4:1. Rules and
+   buttons keep the brand green. (The featured cards, notice and callout,
+   once tinted, are white now and keep the pressed green.) */
+.sage .tlink,.sage .inl,.sage .eyebrow{color:var(--green-pressed)}
+
+/* Routes, triggers, facts, lists, quotes */
+.routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(40px,5.5vw,80px);align-items:start}
+.route{min-width:0;padding-top:22px;border-top:1px solid rgba(23,25,25,.24)}
+.route .p{max-width:56ch}
+.route .links{margin-top:22px}
+.recog2{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.recog2 li{padding:20px 0 24px;border-top:1px solid var(--rule);font-size:clamp(17px,calc(16px + .14vw),18px);line-height:1.6;color:var(--heading);text-wrap:pretty}
+@media (max-width:759px){.routes,.recog2{grid-template-columns:minmax(0,1fr)}}
+.facts{margin:0 0 14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--rule-2)}
+.facts div{padding:16px 16px 16px 0}
+.facts dt{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--meta)}
+.facts dd{margin:6px 0 0;font-size:17.5px;font-weight:600;color:var(--heading)}
+@media (max-width:559px){.facts{grid-template-columns:minmax(0,1fr)}.facts div+div{border-top:1px solid var(--rule)}}
+.list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--rule)}
+.list li{padding:14px 0;border-top:1px solid var(--rule);font-size:clamp(17px,calc(16px + .14vw),18px);font-weight:500;line-height:1.5;color:var(--heading)}
+.lines{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--green)}
+.lines li{font-size:clamp(19px,calc(18.4px + .14vw),20.5px);font-weight:550;line-height:1.45;color:var(--heading)}
+.lines li+li{margin-top:10px}
+.quotes{border-top:1px solid var(--rule)}
+.quote{margin:0;padding:28px 0;border-bottom:1px solid var(--rule)}
+.quote blockquote{margin:0}
+.quote blockquote p{margin:0;font-size:clamp(18px,calc(17px + .2vw),19.5px);line-height:1.6;color:var(--heading);text-wrap:pretty}
+.quote figcaption{margin-top:14px;font-size:13px;font-weight:700;line-height:1.4;letter-spacing:.06em;text-transform:uppercase;color:var(--meta)}
+.quotes>.flow{display:block}
+
+/* Homepage */
+.home-hero{position:relative;overflow:clip}
+.home-hero__lines{position:absolute;inset:0;pointer-events:none}
+.home-hero__axis{position:absolute;top:0;bottom:0;left:62%;width:1px;background:rgba(4,120,87,.4)}
+.home-hero__field{position:absolute;left:42%;right:0;height:1px;background:linear-gradient(90deg,rgba(23,25,25,0),rgba(23,25,25,.08))}
+.home-hero__in{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:48px clamp(40px,5vw,72px);padding-block:clamp(48px,5vw,72px) clamp(56px,6vw,88px)}
+.home-hero__text{position:relative;z-index:2;min-width:0}
+.home-hero .lead{max-width:560px}
+.home-fig{position:relative;z-index:1;width:clamp(320px,32vw,460px);aspect-ratio:1;justify-self:end;margin:0}
+.home-fig__disc,.home-fig__cut{position:absolute;inset:6% -4% -2% 8%;border-radius:50%}
+.home-fig__disc{background:var(--green)}
+.home-fig__cut{background:linear-gradient(90deg,rgba(255,255,255,0) 58%,rgba(255,255,255,.92) 58%)}
+.home-fig__img{position:absolute;inset:0;overflow:hidden;border-radius:50%;background:var(--forest)}
+/* The photo is the square of the portrait the circle shows (PHOTOS). Its
+   files are already a natural black and white (scripts/images.js), so it
+   takes none of the other photos' tone and contrast. */
+.home-fig__img img{position:absolute;left:0;top:0;width:100%;height:100%;filter:none}
+@media (max-width:899px){.home-hero__lines{display:none}.home-hero__in{grid-template-columns:minmax(0,1fr)}.home-fig{width:min(80%,320px);justify-self:center}}
+.creds{border-block:1px solid rgba(23,25,25,.16)}
+.creds ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.creds li{padding:22px 24px;border-left:1px solid rgba(23,25,25,.16)}
+.creds li:first-child{padding-left:0;border-left:0}
+.creds__a{display:block;font-size:16.5px;font-weight:650;line-height:1.3;color:var(--heading)}
+.creds__b{display:block;margin-top:4px;font-size:14.5px;line-height:1.4;color:var(--ink-2)}
+@media (max-width:759px){.creds ul{grid-template-columns:repeat(2,minmax(0,1fr))}.creds li{padding:18px 16px 18px 0;border-left:0}.creds li:nth-child(even){padding:18px 0 18px 16px;border-left:1px solid rgba(23,25,25,.16)}.creds li:nth-child(n+3){border-top:1px solid rgba(23,25,25,.16)}}
+.home-brings>.p{max-width:36em}
+
+/* Therapy vs Coaching */
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(40px,5.5vw,80px);align-items:start}
+.compare__col{min-width:0;padding-top:22px;border-top:2px solid var(--heading)}
+.compare__h{margin:0 0 18px;font-family:var(--font-heading);font-size:clamp(22px,calc(20.5px + .4vw),26px);font-weight:700;line-height:1.2;letter-spacing:-.018em;color:var(--heading);text-wrap:balance}
+@media (max-width:899px){.compare{grid-template-columns:minmax(0,1fr)}}
+
+/* Free Tools, Writing */
+.tool .actions{margin-top:26px}
+.tool__related{margin-top:18px}
+/* The card reaches --feat-bleed past the reading axis on each side (24px on
+   desktop, less than the gutter on small screens); its copy stays on the axis. */
+.tool--featured{--feat-bleed:min(24px,calc(var(--gutter) - 8px));margin-inline:calc(-1 * var(--feat-bleed));padding:clamp(28px,4vw,44px) var(--feat-bleed);background:var(--paper);border-top:3px solid var(--green)}
+.tool--featured .eyebrow{margin-bottom:14px}
+.tool--featured .eyebrow,.tool--featured .tlink,.tool--featured .inl{color:var(--green-pressed)}
+.tool--featured .meta{color:var(--ink-2)}
+
+/* The Work & Life Check call to action (WorkLifeCheckCTA) */
+.wlcta--feature{padding:clamp(28px,4vw,44px);background:var(--paper);border-top:3px solid var(--green)}
+.wlcta--feature .eyebrow{margin-bottom:14px;color:var(--green-pressed)}
+.wlcta__h{margin:0 0 16px;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + 1vw),34px);font-weight:800;line-height:1.1;letter-spacing:-.03em;color:var(--heading);text-wrap:balance}
+.wlcta--feature .actions{margin-top:26px}
+.wlcta--inline{margin-top:clamp(40px,4.5vw,56px);padding:26px 0 30px;border-top:2px solid var(--green);border-bottom:1px solid var(--rule)}
+.wlcta__lead{margin:0;max-width:32em;font-family:var(--font-heading);font-size:clamp(21px,calc(19.5px + .4vw),24px);font-weight:700;line-height:1.3;letter-spacing:-.015em;color:var(--heading);text-wrap:balance}
+.wlcta--inline .p{margin-top:12px}
+.wlcta--inline .btn{margin-top:22px}
+.btn--ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1.5px var(--green)}
+.btn--ghost:hover{background:var(--green);color:var(--bone)}
+.wlcta--compact{margin-top:clamp(36px,4vw,48px);padding:18px 0 12px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.wlcta__text{margin:0;max-width:36em;font-size:clamp(17px,calc(16px + .14vw),18px);font-weight:600;line-height:1.5;color:var(--heading);text-wrap:pretty}
+.wlcta--compact .tlink{margin-top:2px}
+.essays{border-bottom:1px solid var(--rule)}
+.essay{padding:28px 0;border-top:1px solid var(--rule)}
+.essay .h3{margin-bottom:10px}
+.essay__meta{margin:0 0 10px;font-size:15px;line-height:1.5;color:var(--meta)}
+.essay__meta .art-meta__cat{font-weight:700;color:var(--heading)}
+.essay__link{color:var(--heading);text-decoration:underline;text-decoration-thickness:1.5px;text-decoration-color:transparent;text-underline-offset:.16em;transition:color 180ms,text-decoration-color 180ms}
+.essay__link:hover{color:var(--green);text-decoration-color:currentColor}
+.essay .flow>.links+.related{margin-top:4px}
+
+/* Contact: a compact opening, then the form (3) beside the mentoring
+   feedback (2) on the 1120 axis; the feedback wraps below the form when the
+   two no longer fit (440px + 280px). */
+.contact{padding-block:clamp(36px,4.5vw,56px) var(--sec)}
+.contact__head{margin-bottom:clamp(32px,3.6vw,48px)}
+.contact__h1{max-width:none;font-size:clamp(32px,calc(22px + 1.9vw),46px);line-height:1.04}
+.contact__facts{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;margin:18px 0 0;padding:0;list-style:none;font-family:var(--font-heading);font-size:clamp(19px,calc(17.6px + .3vw),22px);font-weight:650;line-height:1.3;letter-spacing:-.01em;color:var(--green)}
+.contact__facts li{display:inline-flex;align-items:baseline;gap:14px}
+.contact__facts span{color:var(--sage)}
+.contact__lead{margin-top:20px;max-width:36em}
+.contact__note{margin:12px 0 0;max-width:40em;font-size:16px;line-height:1.5;color:var(--meta);text-wrap:pretty}
+.contact__grid{display:flex;flex-wrap:wrap;align-items:flex-start;gap:56px clamp(48px,6vw,80px)}
+.contact__form{flex:3 1 440px;min-width:0;padding-top:28px;border-top:3px solid var(--green);scroll-margin-top:24px}
+.contact__proof{flex:2 1 280px;min-width:0;padding-top:24px;border-top:1px solid rgba(23,25,25,.26)}
+.contact__proof-h{line-height:1.4;text-wrap:balance}
+.contact__rating{margin:8px 0 0;font-size:15px;line-height:1.5;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.contact__quotes{margin-top:20px}
+.contact__quotes .quote{padding:22px 0 24px}
+.contact__quotes .quote figcaption{margin-top:12px}
+.contact__more{margin-top:10px}
+/* Two fields side by side when each has 240px, else stacked. A pair shares
+   its rows (label, input, error), so the inputs stay level when one label
+   wraps or one field shows an error. */
+.ct-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));column-gap:20px}
+.ct-pair>.ct-field{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}
+.ct-pair .ct-label{align-self:end}
+.ct-field{display:block;margin:0 0 20px;padding:0;border:0;min-width:0}
+.ct-label{display:block;margin-bottom:8px;padding:0;font-size:14px;font-weight:700;line-height:1.45;color:var(--heading)}
+.ct-label__hint{font-weight:500;color:var(--ink-2)}
+.ct-input{display:block;width:100%;min-height:52px;padding:12px 14px;background:var(--paper);border:1px solid rgba(23,25,25,.3);border-radius:0;font:inherit;font-size:16px;line-height:1.4;color:var(--heading)}
+.ct-input:focus{outline:3px solid var(--green);outline-offset:1px;border-color:var(--green)}
+.ct-input[aria-invalid="true"]{border-color:#A3362A}
+.ct-input::placeholder{color:var(--meta);opacity:1}
+.ct-textarea{min-height:132px;padding:14px;line-height:1.55;resize:vertical}
+.ct-select{position:relative;min-width:0}
+.ct-select .ct-input{padding-right:44px;appearance:none;-webkit-appearance:none;cursor:pointer}
+.ct-select__caret{position:absolute;top:50%;right:17px;display:flex;transform:translateY(-50%);pointer-events:none;color:var(--heading)}
+.ct-help{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--meta)}
+.sp-err{margin:6px 0 0;font-size:14px;font-weight:600;line-height:1.45;color:#A3362A}
+.sp-formerr{margin:0 0 16px;padding:14px 16px;border-left:3px solid #A3362A;background:rgba(163,54,42,.06);font-size:16px;line-height:1.55;color:var(--heading)}
+.sp-formerr a{color:var(--green);font-weight:600;border-bottom:1.5px solid currentColor;overflow-wrap:anywhere}
+.sp-formerr p{margin:0}
+.sp-formerr p+p{margin-top:6px}
+.ct-submit{width:100%;min-height:56px}
+.ct-submit[disabled]{opacity:.7;cursor:progress}
+.ct-note{margin:14px 0 0;font-size:16px;line-height:1.5;color:var(--ink-2);text-wrap:pretty}
+.ct-small{margin:6px 0 0;font-size:14px;line-height:1.55;color:var(--meta);text-wrap:pretty}
+.ct-small a{padding:12px 0;font-weight:600;color:var(--green);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;white-space:nowrap}
+.ct-small a:hover{color:var(--green-pressed)}
+.sp-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sp-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sp-form__done{margin:0 0 14px;font-family:var(--font-heading);font-size:clamp(24px,calc(20px + .8vw),32px);font-weight:800;line-height:1.15;letter-spacing:-.03em;color:var(--heading);outline:none}
+.ct-done .p{max-width:34em}
+
+/* Composition axes: 760 reading (.read), 960 paired/practical (.mid), 1120 comparison (.wide), 1240 hero/photo/services (.wrap).
+   Body measure inside the reading axis: 36em (≈ 72 characters); leads 32em (≈ 62). */
+.mid{width:min(960px,calc(100% - 2 * var(--gutter)));margin-inline:auto}
+.wide{width:min(1120px,calc(100% - 2 * var(--gutter)));margin-inline:auto}
+.sec--step{padding-top:clamp(80px,8.4vw,120px)}
+.read .p,.read-l .p,.col .p,.compare .p{max-width:36em}
+.read .p--emph,.read-l .p--emph{max-width:32em}
+/* A reading column that starts on its container's left edge (.wrap or .mid)
+   instead of the page's centred reading axis; same width as .read. */
+.read-l{max-width:var(--read-max)}
+.quote blockquote p{max-width:34em}
+.practical__rest{margin-top:40px}
+.sec--pre-faq + .sec{padding-top:clamp(88px,6.7vw,96px)}
+.cols2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px) and (max-width:1099px){
+  .cols3:not(.cols2){grid-template-columns:minmax(0,1fr);row-gap:0}
+  .cols3:not(.cols2) .col{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:32px;align-content:start;padding-block:22px 30px}
+  .cols3:not(.cols2) .col>*{grid-column:2}
+  .cols3:not(.cols2) .col>.h3{grid-column:1;grid-row:1/span 3}
+}
+@media (max-width:759px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+@media (max-width:599px){.btn{white-space:normal;text-align:center}}
+
+.art-head{padding-top:clamp(48px,5.5vw,80px)}
+.art-crumbs ol{display:flex;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.art-crumbs a{display:inline-flex;align-items:center;min-height:44px;margin-block:-12px;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.art-crumbs a:hover{color:var(--green-pressed);text-decoration:underline;text-underline-offset:4px}
+.art-meta{margin:10px 0 0;font-size:15px;line-height:1.5;color:var(--meta)}
+.art-meta__cat{font-weight:700;color:var(--heading)}
+.art-h1{margin-top:20px}
+.art-deck{max-width:34em}
+
+/* Author strip: compact, one line of image and three of text */
+.art-author{display:flex;align-items:center;gap:16px;margin-top:32px;padding-block:16px;border-block:1px solid var(--rule)}
+.art-author__fig{position:relative;flex:0 0 auto;width:60px;height:60px;border-radius:50%;overflow:hidden;background:var(--forest)}
+.art-author__fig img{position:absolute;left:50%;top:0;width:160%;max-width:none;height:auto;transform:translate(-48%,-9%)}
+.art-author__text{min-width:0}
+.art-author p{margin:0}
+.art-author__name{font-size:16.5px;font-weight:650;line-height:1.35;color:var(--heading)}
+.art-author__name a{border-bottom:1.5px solid rgba(4,120,87,.45);transition:color 180ms,border-color 180ms}
+.art-author__name a:hover{color:var(--green);border-bottom-color:currentColor}
+.art-author__line{margin-top:3px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.art-author__line--bg{color:var(--meta)}
+@media (max-width:559px){.art-author{align-items:flex-start}}
+
+/* On this page: in the flow, numbered like the site's rows */
+.art-toc{margin-top:40px}
+.art-toc__label{margin:0 0 12px;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--meta)}
+.art-toc__list{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule-2);counter-reset:toc}
+.art-toc__list li{counter-increment:toc;border-bottom:1px solid var(--rule)}
+.art-toc__list a{display:flex;align-items:baseline;gap:14px;min-height:44px;padding:10px 0;font-size:16.5px;font-weight:550;line-height:1.4;color:var(--heading);transition:color 180ms}
+.art-toc__list a::before{content:counter(toc,decimal-leading-zero);content:counter(toc,decimal-leading-zero) / "";flex:0 0 26px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--green);font-variant-numeric:tabular-nums}
+.art-toc__list a:hover{color:var(--green)}
+
+/* Body. The site header is not sticky: a target heading only needs air. */
+.art-body{padding-top:clamp(48px,5vw,64px)}
+.art h2[id],.art-cta h2[id],.art-refs li[id]{scroll-margin-top:24px}
+.art-cite{white-space:nowrap;font-variant-numeric:tabular-nums}
+.art-sec{padding-top:clamp(56px,6vw,80px)}
+.art-sec--notice{margin-top:clamp(56px,6vw,80px);padding:28px clamp(20px,3vw,32px) 30px;background:var(--paper);border-left:3px solid var(--heading)}
+.art .h2{margin-bottom:22px;font-size:clamp(28px,calc(24px + 1vw),36px)}
+.art .p{font-size:clamp(17px,calc(16px + .2vw),18.5px);line-height:1.72}
+.art .p strong{font-weight:650}
+.flow>.art-sub{margin-top:clamp(36px,4vw,48px)}
+.art-a{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:rgba(4,120,87,.55);text-underline-offset:.2em;transition:color 180ms,text-decoration-color 180ms}
+.art-a:hover{color:var(--green-pressed);text-decoration-color:currentColor;text-decoration-thickness:2px}
+/* On the notice and callout, the pressed green (see .sage). */
+.art-sec--notice .art-a,.art-callout .art-a{color:var(--green-pressed)}
+.art-sec--notice .art-a:hover,.art-callout .art-a:hover{color:var(--heading)}
+.art-list{margin:0;padding-left:1.25em}
+.art-list li{padding-left:.35em;font-size:clamp(17px,calc(16px + .2vw),18.5px);line-height:1.68;color:var(--body);text-wrap:pretty}
+.art-list li+li{margin-top:12px}
+.art-list li::marker{color:var(--green)}
+.art-list strong{font-weight:650;color:var(--heading)}
+.art-list--ol{padding-left:1.4em}
+.art-list--ol li::marker{font-weight:700;font-variant-numeric:tabular-nums}
+/* An essay's pull quote and section break */
+.art-quote{margin:0;padding:4px 0 4px 22px;border-left:2px solid var(--green)}
+.art .art-quote .p{font-family:var(--font-heading);font-size:clamp(20px,calc(18.5px + .4vw),23px);font-weight:600;line-height:1.45;letter-spacing:-.01em;color:var(--heading)}
+.art-hr{width:64px;height:0;margin-inline:0;border:0;border-top:2px solid var(--rule-2)}
+.flow>.art-quote,.flow>.art-hr{margin-top:32px}
+.flow>.art-quote+*,.flow>.art-hr+*{margin-top:32px}
+.flow>.art-list,.flow>.art-callout{margin-top:24px}
+.flow>.art-list+*,.flow>.art-callout+*{margin-top:24px}
+
+
+.flow>.art-table,.flow>.art-table-scroll{margin-top:24px}
+.flow>.art-table+*,.flow>.art-table-scroll+*{margin-top:24px}
+
+/* Comparison table: the first column narrower than the two evidence columns */
+.art-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15.5px;line-height:1.55;color:var(--body)}
+.art-table caption{caption-side:top;margin:0 0 14px;text-align:left;font-size:17px;font-weight:600;line-height:1.45;color:var(--heading)}
+.art-table__key{width:24%}
+.art-table thead th{padding:0 16px 12px 0;border-bottom:2px solid var(--heading);text-align:left;vertical-align:bottom;font-family:var(--font-heading);font-size:15px;font-weight:700;line-height:1.3;color:var(--heading)}
+.art-table tbody th,.art-table td{padding:14px 18px 16px 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.art-table tbody th{font-weight:650;line-height:1.4;color:var(--heading)}
+.art-table tr>:last-child{padding-right:0}
+.art-table .art-num--right{text-align:right;font-variant-numeric:tabular-nums}
+.art-table .art-num--center{text-align:center}
+.art-table--fit .art-table__key{width:auto}
+.art-table--fit .art-table__ev{width:9.5em}
+@media (max-width:640px){
+  .art-table--stack,.art-table--stack tbody,.art-table--stack tr,.art-table--stack th,.art-table--stack td{display:block;width:auto}
+  .art-table--stack caption{display:block}
+  .art-table--stack colgroup{display:none}
+  .art-table--stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .art-table--stack tbody tr{padding:16px 0 20px;border-top:2px solid var(--heading)}
+  .art-table--stack tbody th,.art-table--stack td{padding:0;border:0}
+  .art-table--stack tbody th{font-family:var(--font-heading);font-size:18px;font-weight:700}
+  .art-table--stack td{margin-top:14px}
+  .art-table--stack [data-label]::before{content:attr(data-label);content:attr(data-label) / "";display:block;margin-bottom:4px;font-family:var(--font-body);font-size:12px;font-weight:700;line-height:1.35;letter-spacing:.06em;text-transform:uppercase;color:var(--meta)}
+  .art-table--scroll{min-width:34rem}
+}
+/* A table that scrolls in its own region on narrow screens (focusable, so a
+   keyboard can scroll it). A soft shadow shows at an edge only while there is
+   more table beyond it: bone covers scroll with the content and hide the
+   shadows at either end. */
+.art-table-scroll{overflow-x:auto;overscroll-behavior-x:contain;background:linear-gradient(to right,var(--paper) 40%,rgba(255,255,255,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--paper) 40%,rgba(255,255,255,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) right center/12px 100% no-repeat scroll}
+.art-table-scroll:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+
+/* The one safety callout: restrained, the paragraph and its links intact */
+.art-callout{padding:20px 22px;background:var(--paper);border-left:3px solid var(--heading)}
+
+/* Questions, answered in full: no accordion */
+.art-sec--faq .flow>.art-sub{margin-top:0;padding:24px 0 26px;border-top:1px solid var(--rule)}
+.art-sec--faq .flow>.art-sub:last-child{border-bottom:1px solid var(--rule)}
+.art-sec--faq .h3{margin-bottom:10px;font-size:clamp(19px,calc(18px + .25vw),21px)}
+
+/* References: the editorial list, smaller, hanging numbers */
+.art-refs{margin:0;padding-left:1.7em;font-size:15.5px;line-height:1.6;color:var(--ink-2)}
+.art-refs li{padding-left:.4em;overflow-wrap:break-word}
+.art-refs li+li{margin-top:10px}
+.art-refs li::marker{font-weight:600;color:var(--meta);font-variant-numeric:tabular-nums}
+
+/* The close: the site's dark band, the article's CTA in it */
+.art-cta .art-cta__h{margin:0 auto}
+.art-cta .art-cta__p{margin:18px auto 0}
+.art-cta .art-a{color:var(--bone);text-decoration-color:rgba(243,240,232,.55)}
+.art-cta .art-a:hover{color:var(--sage)}
+.art-cta .close__actions+.art-cta__p{margin-top:36px}
+</style><header class="hdr"><a class="skip-link" href="#main">Skip to content</a><div class="wrap hdr__in"><a href="/" class="hdr__brand" aria-label="Aggelos Mouzakitis, home">Aggelos<span>.</span></a><nav class="hdr__nav" aria-label="Primary"><div class="hdr__item"><a href="/" class="hdr__link">Home</a></div><div class="hdr__item"><a href="/about/" class="hdr__link">About</a></div><div class="hdr__item"><button type="button" class="hdr__btn" aria-expanded="false" aria-controls="nav-services">Services<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></button><div id="nav-services" class="hdr__panel" hidden=""><a href="/individual-psychotherapy/">Individual Psychotherapy</a><a href="/couples-therapy/">Couples Therapy</a><a href="/professional-coaching/">Professional Coaching</a><div class="hdr__sep" role="presentation"></div><a href="/therapy-for-men-in-tech/">Therapy for Men in Tech &amp; Business</a><a href="/therapy-for-software-engineers/">Therapy for Software Engineers</a><a href="/therapy-for-executives/">Therapy for Executives &amp; Senior Leaders</a><a href="/therapy-for-founders/">Therapy for Entrepreneurs, Founders &amp; Business Owners</a><a href="/therapy-for-men/">Therapy for Men</a><a href="/greek-speaking-psychotherapist/">Greek-speaking Psychotherapy</a></div></div><div class="hdr__item"><button type="button" class="hdr__btn is-current" aria-expanded="false" aria-controls="nav-resources">Resources<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></button><div id="nav-resources" class="hdr__panel" hidden=""><a href="/considering-therapy/">Considering Therapy</a><a href="/therapy-vs-coaching/">Therapy vs Coaching</a><a href="/undisguised/">The Thinking Behind My Work</a><a href="/blog/" aria-current="true">Writing</a><a href="/free-tools/">Free Tools</a><a href="/reviews/">Reviews</a></div></div><div class="hdr__item"><a href="/faq/" class="hdr__link">FAQ</a></div></nav><a href="/contact/" class="hdr__cta">Book a free chat<span aria-hidden="true">→</span></a><button type="button" class="hdr__menu-btn" aria-expanded="false" aria-controls="site-menu">Menu<span class="hdr__burger" aria-hidden="true"><span></span><span></span><span></span></span></button></div><nav id="site-menu" class="mmenu" aria-label="Primary" hidden=""><div class="mmenu__in"><a href="/" class="mmenu__link">Home</a><a href="/about/" class="mmenu__link">About</a><div class="mmenu__group"><button type="button" class="mmenu__toggle" aria-expanded="false" aria-controls="m-services">Services<span class="mmenu__sign" aria-hidden="true">+</span></button><div id="m-services" class="mmenu__links" hidden=""><a href="/individual-psychotherapy/">Individual Psychotherapy</a><a href="/couples-therapy/">Couples Therapy</a><a href="/professional-coaching/">Professional Coaching</a><div class="mmenu__sep" role="presentation"></div><a href="/therapy-for-men-in-tech/">Therapy for Men in Tech &amp; Business</a><a href="/therapy-for-software-engineers/">Therapy for Software Engineers</a><a href="/therapy-for-executives/">Therapy for Executives &amp; Senior Leaders</a><a href="/therapy-for-founders/">Therapy for Entrepreneurs, Founders &amp; Business Owners</a><a href="/therapy-for-men/">Therapy for Men</a><a href="/greek-speaking-psychotherapist/">Greek-speaking Psychotherapy</a></div></div><div class="mmenu__group"><button type="button" class="mmenu__toggle" aria-expanded="false" aria-controls="m-resources">Resources<span class="mmenu__sign" aria-hidden="true">+</span></button><div id="m-resources" class="mmenu__links" hidden=""><a href="/considering-therapy/">Considering Therapy</a><a href="/therapy-vs-coaching/">Therapy vs Coaching</a><a href="/undisguised/">The Thinking Behind My Work</a><a href="/blog/" aria-current="true">Writing</a><a href="/free-tools/">Free Tools</a><a href="/reviews/">Reviews</a></div></div><a href="/faq/" class="mmenu__link">FAQ</a><a href="/contact/" class="mmenu__cta">Book a free chat<span aria-hidden="true">→</span></a></div></nav></header><main id="main" tabindex="-1" class="pg fam-article pg--what-should-i-do-with-my-life"><article class="art" aria-labelledby="page-title"><header class="read art-head"><nav class="art-crumbs" aria-label="Breadcrumb"><ol><li><a href="/blog/">Writing</a></li></ol></nav><p class="art-meta"><span class="art-meta__cat">Guide</span> · <time datetime="2026-12-07T12:00:00+00:00">December 2026</time> · 24 min read</p><h1 class="h1 art-h1 h1--long" id="page-title">What Should I Do With My Life? When Thinking Harder Isn’t Helping</h1><p class="lead art-deck">The paradox of progress for people who think for a living. Why trying to figure out what you want can make it harder to find direction, develop new interests and feel excited about your future again.</p><div class="art-author"><span class="art-author__fig"><img src="/img/aggelos-about.webp" srcset="/img/aggelos-about-192.webp 192w, /img/aggelos-about-480.webp 480w, /img/aggelos-about-640.webp 640w, /img/aggelos-about-840.webp 840w" sizes="96px" alt="Aggelos Mouzakitis, author and psychotherapist" width="840" height="1050" decoding="async"></span><div class="art-author__text"><p class="art-author__name"><a href="/about/" rel="author">Aggelos Mouzakitis</a></p><p class="art-author__line">BACP-registered Psychotherapist · MSc Integrative Counselling &amp; Psychotherapy</p><p class="art-author__line art-author__line--bg">18+ years in tech, product and growth</p></div></div><nav class="art-toc" aria-labelledby="art-toc-label"><p class="art-toc__label" id="art-toc-label">On this page</p><ol class="art-toc__list"><li><a href="#why-you-cant-figure-out-what-to-do-with-your-life">Why you can’t figure out what to do with your life</a></li><li><a href="#when-overthinking-makes-you-feel-productive">When overthinking makes you feel productive</a></li><li><a href="#what-youre-hoping-the-next-chapter-of-your-life-will-give-you">What you’re hoping the next chapter of your life will give you</a></li><li><a href="#why-doing-nothing-feels-irresponsible">Why doing nothing feels irresponsible</a></li><li><a href="#how-trying-to-find-your-passion-can-interfere-with-finding-it">How trying to find your passion can interfere with finding it</a></li><li><a href="#how-to-figure-out-what-you-want-in-life">How to figure out what you want in life</a></li><li><a href="#what-if-nothing-interests-you-anymore">What if nothing interests you anymore?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ol></nav></header><div class="read art-body"><div class="flow"><p class="p">At some point during the week, usually when work is quiet or particularly frustrating, you start thinking about what else you could be doing with your life. You research a few business ideas, look at jobs you would never have considered five years ago, or open ChatGPT and give it a detailed account of your skills and interests, hoping it will identify something you haven’t thought of.</p><p class="p">Some of the suggestions are interesting. You might even spend an entire Sunday looking into one of them. By Wednesday, you have lost interest and are back to wondering what to do next.</p><p class="p">This can go on for months. Sometimes years.</p><p class="p">A considerable number of the men I work with have some version of this problem. Many of them work in tech or have spent a large part of their professional lives solving problems. They are accustomed to dealing with uncertainty, gathering information and making decisions. Yet when it comes to deciding what they want to do with their own lives, those abilities seem considerably less useful.</p><p class="p">I recognise this pattern because I do it myself.</p><p class="p">After nearly two decades of working in product, growth and entrepreneurship, my instinct when confronted with a difficult question is to sit down and think about it. If I haven’t found an answer, I assume I need more information, a different perspective or another hour of thinking.</p><p class="p">It took me a while to appreciate how counterproductive this can be when the question concerns something I want to feel.</p></div><section class="art-sec"><h2 class="h2" id="why-you-cant-figure-out-what-to-do-with-your-life">Why you can’t figure out what to do with your life</h2><div class="flow"><p class="p">There are perfectly legitimate reasons to be confused about your future. The industry you work in may have changed considerably. A career that once offered security may no longer offer it. You may have financial commitments that make changing direction difficult, or you may simply have outgrown the kind of work you have been doing.</p><p class="p">All of these deserve practical consideration.</p><p class="p">What interests me as a psychotherapist is what happens when someone has already done a disproportionate amount of that practical thinking and remains just as confused.</p><p class="p">Take someone trying to decide what business to start. He has researched the markets, looked at competitors, assessed his strengths and identified several opportunities that could plausibly work. Every few weeks, he finds a new one. There is rarely anything particularly wrong with the previous idea. He simply doesn’t feel sufficiently convinced by it to commit.</p><p class="p">From a business perspective, he may have enough information to begin testing one of those ideas. What he is waiting for is a different kind of information: some indication that this is something he would enjoy doing, perhaps enough excitement to make the prospect of spending the next five years on it appealing.</p><p class="p">Unfortunately, there is a limit to what market research can tell him about that.</p><p class="p">The same applies to <a class="art-a" href="/career-change-anxiety/">career changes</a>. You can compare two professions in considerable detail, understand their earning potential and speak to people working in both. Predicting how you would feel six months into either job is a much more difficult exercise.</p><div class="art-sub"><h3 class="h3">Different questions require different ways of answering them</h3><div class="flow"><p class="p">Some questions lend themselves to analysis. Others require us to experience something before we have sufficient information to answer them.</p><table class="art-table art-table--fit" role="table"><caption id="art-table-caption" class="sp-vh">Different questions require different ways of answering them</caption><colgroup><col class="art-table__key"><col class="art-table__ev"></colgroup><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th><th scope="col" role="columnheader">Where useful information comes from</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader" data-label="The question">Can I afford to leave my job?</th><td role="cell" data-label="Where useful information comes from">Financial planning and assessing risk</td></tr><tr role="row"><th scope="row" role="rowheader" data-label="The question">Is there demand for this business idea?</th><td role="cell" data-label="Where useful information comes from">Customer research and market testing</td></tr><tr role="row"><th scope="row" role="rowheader" data-label="The question">Would I enjoy running this business?</th><td role="cell" data-label="Where useful information comes from">Experiencing the work involved</td></tr><tr role="row"><th scope="row" role="rowheader" data-label="The question">Why do I feel so disappointed with my career?</th><td role="cell" data-label="Where useful information comes from">Reflecting on expectations, circumstances and emotional experiences</td></tr><tr role="row"><th scope="row" role="rowheader" data-label="The question">What would make me excited about the future again?</th><td role="cell" data-label="Where useful information comes from">Exploring interests, understanding what has changed and paying attention to how life feels</td></tr></tbody></table><p class="p">These questions often become entangled. Someone who has lost enthusiasm for his career might spend six months researching industries because that is the part of the problem he knows how to work on.</p><p class="p">There is nothing wrong with the research itself. I would be interested in whether it is still producing useful information and what happens emotionally when he stops doing it.</p></div></div></div></section><section class="art-sec"><h2 class="h2" id="when-overthinking-makes-you-feel-productive">When overthinking makes you feel productive</h2><div class="flow"><p class="p">Overthinking gets discussed a lot as though it were an unpleasant habit that people simply cannot get rid of. That description misses something quite important about why we continue doing it.</p><p class="p">Overthinking can be satisfying.</p><p class="p">Imagine you have spent the past hour researching a potential business. You haven’t contacted a customer or tested whether anyone would pay for the product, and you’re still unsure whether you would enjoy building it. Nevertheless, closing the laptop brings a small feeling of accomplishment. You have done something about your situation.</p><p class="p">Compare that with spending the same hour sitting outside, reading a book or doing something entirely unrelated to your future. You may find yourself feeling uncomfortable because the question remains unanswered and you have made no apparent effort to resolve it.</p><p class="p">The difference in how those two hours feel can tell us quite a lot.</p><p class="p">In psychology, there is an area of research concerned with <em>metacognitive beliefs</em>, essentially the beliefs we hold about our own thinking. Adrian Wells’s work on worry examines, among other things, why people consider worrying useful. Someone might believe that thinking extensively about potential problems makes them better prepared or reduces the likelihood of something going wrong. <a class="art-a art-cite" href="#ref-1" aria-label="Reference 1">[1]</a></p><p class="p">The belief can persist even when the thinking itself is generating considerable distress.</p><p class="p">For a person who has spent years being rewarded for anticipating problems, this is particularly understandable. Thinking ahead probably has prevented mistakes at work. It may have made him a better engineer, manager or business owner. He has accumulated plenty of evidence that his analytical abilities are valuable.</p><p class="p">It becomes difficult to recognise when that same behaviour has started serving a different purpose.</p><div class="art-sub"><h3 class="h3">Intellectual procrastination</h3><div class="flow"><p class="p">I sometimes refer to this as intellectual procrastination. It describes the experience of occupying yourself with mentally demanding work around a problem while postponing the encounters that might help you understand or resolve it.</p><p class="p">You can spend three months working out what kind of freelance business would suit you and never have a conversation with a prospective client. You can read extensively about making friends as an adult without putting yourself in a situation where you might meet someone. Both activities can feel considerably more comfortable than their alternatives.</p><p class="p">The distinction can be particularly difficult to make when the problem concerns your emotions.</p><p class="p">In psychotherapy, intellectualization describes a way of dealing with uncomfortable experiences by approaching them primarily through abstract thought. Someone may be able to explain a painful experience in great detail, understand why it happened and even identify how it affected his subsequent behaviour, while struggling to remain with the feeling associated with it.</p><p class="p">Research by psychologist Edward Watkins also distinguishes between forms of repetitive thinking that are constructive and those that can become counterproductive. The context matters, as does whether the person is thinking in abstract, evaluative terms or attending to more concrete aspects of an experience. <a class="art-a art-cite" href="#ref-2" aria-label="Reference 2">[2]</a></p><p class="p">I’m generally interested in what a person gets from continuing to think. If another hour of analysis will produce information needed for a decision, that is probably a worthwhile hour. If its main benefit is that he gets to spend another hour feeling that he is taking responsibility for his future, we have something else to look at.</p></div></div></div></section><section class="art-sec"><h2 class="h2" id="what-youre-hoping-the-next-chapter-of-your-life-will-give-you">What you’re hoping the next chapter of your life will give you</h2><div class="flow"><p class="p">When people tell me that they don’t know what to do with their lives, I often find myself interested in the period before this became a problem.</p><p class="p">There was usually a time when they felt differently. They remember starting their first business, learning something difficult, getting into an industry they were fascinated by or spending evenings working on projects they genuinely wanted to finish.</p><p class="p">They miss that version of themselves.</p><p class="p">Someone might remember being 25 and spending a Saturday night building a website because he couldn’t wait to see whether his idea would work. Nobody was paying him. He had considerably fewer resources than he does today and probably a fraction of his current knowledge.</p><p class="p">Ten or fifteen years later, he has the skills and financial resources to do much more. Yet finding something he wants to spend his Saturday night working on seems almost impossible.</p><p class="p">When he asks himself what business he should start, part of what he may be searching for is that feeling.</p><p class="p">This is worth distinguishing because a commercially promising opportunity and an opportunity that makes you excited about waking up tomorrow are two different assessments. They may overlap, but there is no particular reason why they always should.</p><p class="p">I’ve spoken to people who spend weeks researching an industry they have very little personal interest in. The margins are attractive, the competition is manageable, and they understand how they would acquire customers. The prospect of owning a successful business in that industry appeals to them. Spending an ordinary Tuesday doing the work involved appeals considerably less.</p><p class="p">It is easy to confuse wanting to do something with wanting to be the person who has done it.</p><div class="art-sub"><h3 class="h3">Why you might feel less ambitious than you used to</h3><div class="flow"><p class="p">There is another possibility worth considering, particularly if you have spent a large part of your adult life being ambitious.</p><p class="p">Psychologists Edward Deci and Richard Ryan developed self-determination theory, which, among other things, examines the different ways people become motivated to do things. <a class="art-a art-cite" href="#ref-3" aria-label="Reference 3">[3]</a></p><p class="p">Some motivation comes from enjoyment or personal interest. Some comes from believing that an activity is important. Other forms of motivation are driven by external rewards, internal pressure or the need to maintain a particular view of yourself.</p><p class="p">One of these is called <em>introjected regulation</em>. It describes motivation that operates through internal pressure, including guilt and <a class="art-a" href="/achievement-self-worth/">the need to prove one’s worth</a>.</p><p class="p">A man can spend fifteen years building a career partly because he cannot tolerate the idea of falling behind his peers. That motivation can produce impressive results. He may also genuinely enjoy much of the work, which makes the two sources of motivation difficult to separate.</p><p class="p">Over time, his relationship with achievement may change. Financial security might become less urgent. His priorities may shift as he gets older. He may become exhausted by the amount of pressure he has been putting himself under.</p><p class="p">What he experiences as a loss of ambition could partly be a change in what motivates him.</p><p class="p">I’ve explored a version of this in a conversation about fear-driven ambition, particularly how difficult it can be to separate the enjoyment of building something from the insecurity that originally drove us to build it.</p><p class="p">If you have spent years motivating yourself through pressure, it can take time to learn what motivates you in its absence. Increasing the pressure again may produce a temporary burst of activity, without bringing back much of the enjoyment you remember.</p></div></div></div></section><section class="art-sec"><h2 class="h2" id="why-doing-nothing-feels-irresponsible">Why doing nothing feels irresponsible</h2><div class="flow"><p class="p">I caught myself doing something rather ridiculous recently.</p><p class="p">I had about an hour before an appointment and needed to go to Tesco to buy a few things. I left the house in a hurry, mentally planning how to get through the supermarket as efficiently as possible and make it back in time.</p><p class="p">Then I checked the time. The supermarket was about ten minutes away, I needed four things, and I had more than enough time.</p><p class="p">What I found interesting was that I was quite enjoying the unnecessary urgency. For a moment, a completely ordinary task had become a little challenge. I could be efficient, accomplish something and experience a small sense of achievement.</p><p class="p">The alternative was simply going to the supermarket.</p><p class="p">There is nothing particularly concerning about doing this occasionally. However, if you approach most of your waking hours in this manner, it becomes quite difficult to spend time doing something without evaluating whether you are doing it well enough.</p><p class="p">The same tendency can appear during leisure. A walk becomes an opportunity to listen to a business podcast. A hobby becomes a potential side hustle. A weekend away becomes a chance to work out whether you should move somewhere else.</p><p class="p">Even relaxing starts to require a justification.</p><div class="art-sub"><h3 class="h3">When leisure feels like wasted time</h3><div class="flow"><p class="p">In 2021, researchers published a particularly interesting series of four studies involving 1,310 participants. They examined how people’s beliefs about leisure influenced their enjoyment of it.</p><p class="p">People who viewed leisure as wasteful tended to enjoy it less. The researchers also found that experimentally encouraging people to think of leisure as unproductive reduced their enjoyment of activities undertaken for pleasure. <a class="art-a art-cite" href="#ref-4" aria-label="Reference 4">[4]</a></p><p class="p">Consider someone who is trying to figure out why he doesn’t enjoy anything anymore.</p><p class="p">On Saturday, he goes for a walk but spends much of it thinking about his future. He comes home, plays a video game for an hour and feels slightly guilty afterwards. He considers learning to play an instrument, then questions whether he has the time and whether there would be any point in starting at his age.</p><p class="p">By Sunday evening, he has further evidence for his belief that nothing particularly excites him.</p><p class="p">There may be perfectly good reasons why his enjoyment has diminished. What the research adds is the possibility that his beliefs about how he should spend his time are contributing to the experience.</p><p class="p">This is also why I am somewhat sceptical of productivity advice that sells rest on the basis that it will make you more productive. For someone who already evaluates most of his activities according to their usefulness, turning relaxation into a performance tool can preserve the very belief that makes relaxation difficult.</p><p class="p">An afternoon spent doing something enjoyable can be a perfectly adequate afternoon.</p><p class="p">It doesn’t need to improve Monday’s performance.</p></div></div></div></section><section class="art-sec"><h2 class="h2" id="how-trying-to-find-your-passion-can-interfere-with-finding-it">How trying to find your passion can interfere with finding it</h2><div class="flow"><p class="p">There is an experience most people are familiar with. You go to bed knowing you have to wake up early. You check the time, calculate how many hours of sleep you could still get and begin actively trying to fall asleep.</p><p class="p">Twenty minutes later, you are still awake. Now you are also concerned about the fact that you are still awake.</p><p class="p">Falling asleep is something you can facilitate by changing the conditions around it. Your ability to produce sleep through deliberate effort is considerably more limited.</p><p class="p">Psychologist Daniel Wegner’s research on the ironic effects of mental control offers one explanation for why some attempts to control our mental states can backfire. Trying to produce a particular state can involve monitoring yourself for evidence that you haven’t achieved it. Under certain conditions, that monitoring contributes to the difficulty. <a class="art-a art-cite" href="#ref-5" aria-label="Reference 5">[5]</a></p><p class="p">Something resembling this can happen when we are trying to find our passion in life.</p><p class="p">You decide to try a new activity because you hope it will excite you. During the activity, part of your attention is occupied with evaluating how much you are enjoying it. Perhaps it could become a business. Perhaps you could get quite good at it. Perhaps this is finally the thing you’ve been searching for.</p><p class="p">By the end, you are disappointed that you didn’t feel anything particularly special.</p><p class="p">Research into the pursuit of happiness has demonstrated a related phenomenon. In one experiment, participants who were encouraged to place greater importance on happiness subsequently experienced more disappointment with their emotional response to a positive experience. <a class="art-a art-cite" href="#ref-6" aria-label="Reference 6">[6]</a></p><p class="p">The research concerned happiness rather than career direction, so the comparison has its limits. Nevertheless, it illustrates a difficulty with making a desired emotional experience the object of constant evaluation.</p><p class="p">A person who wants to feel excited again may have developed such high expectations of excitement that ordinary curiosity barely registers.</p><div class="art-sub"><h3 class="h3">You might not have developed your next passion yet</h3><div class="flow"><p class="p">There is a common assumption behind the question of how to find your passion: somewhere within you, there is something you would love doing if only you could identify it.</p><p class="p">Psychologists Paul O’Keefe, Carol Dweck and Gregory Walton investigated this belief in a series of five studies published in 2018. They found that viewing interests as something fixed and waiting to be discovered could make people less receptive to unfamiliar subjects and less persistent when pursuing an interest became difficult. <a class="art-a art-cite" href="#ref-7" aria-label="Reference 7">[7]</a></p><p class="p">Interest often develops gradually.</p><p class="p">You might spend an afternoon repairing something at home and find the process mildly satisfying. A few weeks later, you repair something else. As your understanding improves, you begin noticing problems that you previously wouldn’t have paid attention to. Eventually, you are spending considerable amounts of time on it voluntarily.</p><p class="p">At no particular moment did you discover your passion. You developed an interest through repeated contact with something that initially caught your attention.</p><p class="p">This is consistent with the four-phase model of interest development proposed by researchers Suzanne Hidi and Ann Renninger. Their work describes how temporary, situational interest can gradually develop into a more enduring personal interest. <a class="art-a art-cite" href="#ref-8" aria-label="Reference 8">[8]</a></p><p class="p">The difficulty for someone urgently looking for direction is that an emerging interest can look rather unimpressive compared with everything he is hoping to get from it.</p><p class="p">A person contemplating a career change might dismiss an activity because he cannot imagine dedicating the next ten years of his life to it. Yet he has only experienced it for an afternoon.</p><p class="p">He is making an assessment that would require considerably more experience than he currently has.</p></div></div></div></section><section class="art-sec"><h2 class="h2" id="how-to-figure-out-what-you-want-in-life">How to figure out what you want in life</h2><div class="flow"><p class="p">I would approach this differently depending on how much pressure you are currently experiencing and what you have already tried.</p><p class="p">Someone who has been exhausted for six months may need to recover before making major life decisions. Someone who has relatively good energy but has spent years moving between ideas may benefit from spending considerably less time evaluating them and more time trying them.</p><p class="p">A few distinctions are useful in either case.</p><div class="art-sub"><h3 class="h3">1. Work out what kind of question you are trying to answer</h3><div class="flow"><p class="p">Suppose you are trying to decide whether to start a business.</p><p class="p">There are questions that can be investigated immediately: whether there is demand, whether you have enough money to support yourself, and what it would take to deliver the product or service.</p><p class="p">Then there are questions about your relationship with the work. Whether you would enjoy dealing with customers, whether you would find the problems interesting once the novelty wore off, or whether running the business would suit the kind of life you want.</p><p class="p">Trying to resolve all of these questions inside a single brainstorming session can produce an enormous amount of thinking without making the individual questions any easier to answer.</p><p class="p">Separate them. Where you need information, go and get it. Where you need experience, look for a way to acquire some without unnecessarily exposing yourself to financial or professional risk.</p><p class="p">You can spend a few hours helping someone with a problem before deciding to become a consultant. You can build something for a friend before deciding to start a software company. You can speak to someone who has changed careers without having to make the same decision yourself.</p><p class="p">Pay attention to how much you learn from those experiences compared with what you learned during your previous month of research.</p></div></div><div class="art-sub"><h3 class="h3">2. Notice what happens when you leave a question unanswered</h3><div class="flow"><p class="p">If you have been trying to figure out what to do with your life for quite some time, I would be curious about what happens if you deliberately set the question aside for a week.</p><p class="p">This assumes, of course, that there is no immediate financial or other practical reason requiring a decision.</p><p class="p">You may notice anxiety. You may feel that you are wasting valuable time or falling behind. You might find yourself opening the same document, looking at another business idea or returning to a conversation with AI that you promised yourself you wouldn’t revisit.</p><p class="p">Try to notice the feeling that appeared immediately before you returned to the thinking.</p><p class="p">It can be surprisingly revealing.</p><p class="p">For some people, the prospect of leaving a question unanswered is so uncomfortable that they will happily spend hours working on it even when there is very little prospect of discovering anything new.</p><p class="p">Learning to tolerate that discomfort can gradually make it easier to decide when thinking is useful and when you would rather spend your time elsewhere.</p><p class="p">You can take your future seriously without occupying every available moment with it.</p></div></div><div class="art-sub"><h3 class="h3">3. Start with things you are already mildly interested in</h3><div class="flow"><p class="p">People often underestimate the significance of what they voluntarily spend time doing.</p><p class="p">Perhaps you are the person everyone calls when something needs fixing. Perhaps you frequently find yourself looking up the history of an obscure subject. You might enjoy explaining things to people, organising an event, writing music or building something that would have been considerably cheaper to buy.</p><p class="p">These activities are worth noticing, particularly when nobody expects you to do them.</p><p class="p">They can tell you something about how you like spending your time, which is information that career assessments and lists of your transferable skills may struggle to capture.</p><p class="p">I would resist the temptation to immediately determine whether any of these interests could become a career.</p><p class="p">If you enjoy fixing things, fix a few more things. If you like writing, write something you have no intention of publishing. If you are interested in working outdoors, find a way to experience more of it before deciding whether you need an entirely different profession.</p><p class="p">There will be plenty of opportunity to think about the commercial or practical implications if the interest becomes substantial enough to warrant that discussion.</p></div></div><div class="art-sub"><h3 class="h3">4. Experiment with a possible future before committing to it</h3><div class="flow"><p class="p">Organisational psychologist Herminia Ibarra’s research on professional identity describes how people adapt to new roles by trying out possible versions of themselves. <a class="art-a art-cite" href="#ref-9" aria-label="Reference 9">[9]</a></p><p class="p">Rather than acquiring a complete understanding of who they want to become in advance, people can develop that understanding by experimenting, observing others and evaluating their experiences.</p><p class="p">This has considerable practical value for someone contemplating a change in direction.</p><p class="p">You may have spent months wondering whether you would enjoy teaching. Delivering a single workshop could tell you more about your response to the work than another month of imagining it.</p><p class="p">You might discover that you particularly enjoy explaining difficult subjects but dislike managing a group. That distinction opens up different possibilities that you couldn’t necessarily have anticipated.</p><p class="p">Small experiments also make it possible to discover that you don’t like something without having to explain away a major commitment. You can change your mind at relatively little cost.</p><p class="p">The aim is to learn something about yourself that you couldn’t establish by sitting in front of your laptop.</p></div></div><div class="art-sub"><h3 class="h3">5. Leave some room for play</h3><div class="flow"><p class="p">One phrase I find myself using quite often in conversations about self-discovery is <em>less noise, more play</em>.</p><p class="p">By play, I mean approaching something with sufficient curiosity that you are willing to engage with it before you know where it will lead.</p><p class="p">This could involve learning something difficult. It could involve building a technically complicated project. It can require considerable concentration and effort.</p><p class="p">What changes is the relationship with the activity. You become interested in what you are doing, rather than spending the entire time concerned with what doing it will achieve.</p><p class="p">For people who think for a living, this distinction is particularly important. There is no need to abandon intellectual activities to rediscover enjoyment. Thinking itself can be immensely pleasurable when it is driven by curiosity.</p><p class="p">You probably remember occasions when you became absorbed in solving a problem that nobody had asked you to solve. You looked up from your screen and realised that considerably more time had passed than you expected.</p><p class="p">Compare that with the experience of spending two hours trying to work out what to do with your future because you cannot bear the thought of another week passing without an answer.</p><p class="p">Both involve considerable mental effort. Their emotional qualities are quite different.</p></div></div></div></section><section class="art-sec"><h2 class="h2" id="what-if-nothing-interests-you-anymore">What if nothing interests you anymore?</h2><div class="flow"><p class="p">Everything I have described so far assumes that you have some capacity for curiosity and enjoyment, even if it is difficult to access at the moment.</p><p class="p">That assumption is worth examining.</p><p class="p">There is a difference between being bored with your work and finding that very little in your life gives you pleasure. If the things you previously enjoyed have become flat, including time with people you care about, hobbies, food or activities you normally look forward to, there may be other explanations.</p><p class="p">Prolonged stress can leave you with very little energy for exploration. I have written separately about <a class="art-a" href="/high-functioning-burnout/">high-functioning burnout</a>, particularly the way professional functioning can continue even when someone is struggling considerably outside work.</p><p class="p"><a class="art-a" href="/burnout-vs-stress-depression/">A persistent loss of interest or pleasure can also be associated with depression</a>. Physical health conditions, sleep difficulties and medication can affect how much energy or enjoyment someone experiences.</p><p class="p">If this has been happening most days for more than two weeks, especially alongside changes in sleep, appetite, mood or concentration, I would recommend speaking with a GP or another qualified healthcare professional. The <a class="art-a" href="https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/">NHS guidance on depression symptoms</a> is a useful starting point.</p><p class="p">I would be cautious about interpreting a persistent inability to enjoy things as evidence that you have chosen the wrong career or need to find a bigger purpose.</p><p class="p">Sometimes the person considering a complete reinvention of his life is making that assessment from a state of considerable exhaustion.</p><p class="p">There will be opportunities to make those decisions when he is feeling better.</p></div></section><section class="art-sec art-sec--faq"><h2 class="h2" id="frequently-asked-questions">Frequently asked questions</h2><div class="flow"><div class="art-sub"><h3 class="h3">Is it normal to not know what to do with your life at 30 or 40?</h3><div class="flow"><p class="p">Yes. The idea that you should have identified a permanent direction by a particular age makes very little allowance for how people change.</p><p class="p">What you wanted at 25 may have reflected your circumstances at the time, including financial needs, your relationships and what you knew about the world. You have since accumulated experiences that may have changed your preferences.</p><p class="p">The difficulty can be accepting that a direction you pursued for years no longer feels right, <a class="art-a" href="/career-change-at-40/">particularly when you have invested considerably in it</a>. That may involve some grief as well as uncertainty about the future.</p></div></div><div class="art-sub"><h3 class="h3">Why do I feel lost in life even though I have a good job?</h3><div class="flow"><p class="p">A good job can provide security, interesting work, recognition or an income that supports the rest of your life. It cannot necessarily satisfy all of your needs.</p><p class="p">It is worth looking at what your life consists of outside work and how much of your identity has developed around your professional abilities.</p><p class="p">If you spent most of your twenties building a career, you may have relatively little experience of organising your life around other interests. Feeling lost can become particularly noticeable once you have achieved goals that previously occupied most of your attention.</p></div></div><div class="art-sub"><h3 class="h3">How do I stop overthinking my future?</h3><div class="flow"><p class="p">Start by distinguishing thinking that produces useful information from <a class="art-a" href="/anxiety-overthinking/">thinking that repeatedly revisits the same concerns</a>.</p><p class="p">If you notice that you have been returning to the same question despite having no new information to consider, try postponing further analysis until something changes or until you have a specific time allocated to it.</p><p class="p">Notice whether postponing the thinking generates anxiety or guilt. That response may help explain why you keep returning to the question.</p><p class="p">The objective is to regain some choice over when you engage with the thought.</p></div></div><div class="art-sub"><h3 class="h3">How do I get my ambition and passion back?</h3><div class="flow"><p class="p">I would first want to understand what changed.</p><p class="p">Perhaps you are exhausted. Perhaps you no longer want what previously motivated you. You may have experienced a setback that made pursuing something new considerably more threatening than it used to be.</p><p class="p">It is also possible that you have become so focused on recovering a particular feeling that you overlook smaller experiences of enjoyment.</p><p class="p">Rather than expecting a new business or career to immediately restore your previous level of enthusiasm, consider what generates even a modest amount of genuine curiosity at the moment. That may be a more useful starting point.</p></div></div><div class="art-sub"><h3 class="h3">How do I know if I need a career change or if I’m burned out?</h3><div class="flow"><p class="p">Consider whether your dissatisfaction is specific to the work or present across most of your life.</p><p class="p">Are there aspects of your profession that still interest you under different circumstances? Would the same work with fewer hours, a different manager or a different level of responsibility feel more appealing?</p><p class="p">These questions cannot diagnose burnout, but they can help you separate <a class="art-a" href="/burnout-at-work/">problems associated with your working conditions</a> from broader questions about your career.</p><p class="p">If exhaustion is substantial, it may be sensible to address that before making a decision with significant financial consequences.</p></div></div><div class="art-sub"><h3 class="h3">Can therapy help me figure out what I want to do with my life?</h3><div class="flow"><p class="p"><a class="art-a" href="/considering-therapy/">Therapy can be useful</a> when the question has become associated with considerable anxiety, shame or pressure, or when you repeatedly find yourself approaching decisions in ways that keep you stuck.</p><p class="p">In my work, we might look at how you have been trying to find an answer, what you expect that answer to give you, and what makes it difficult to leave the question unresolved.</p><p class="p">Sometimes people have a fairly good idea of what interests them but dismiss it for reasons worth exploring. Others need time to recover or develop experiences outside the roles that have defined them.</p><p class="p">If the problem is primarily that you need better information about a particular industry or profession, speaking with someone who works in that area may be more useful than therapy.</p></div></div></div></section><section class="art-sec art-sec--references"><h2 class="h2" id="references">References</h2><div class="flow"><ol class="art-refs"><li id="ref-1">Normann, N. &amp; Morina, N. (2018). <a class="art-a" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6246690/">The Efficacy of Metacognitive Therapy: A Systematic Review and Meta-Analysis</a>. <em>Frontiers in Psychology.</em></li><li id="ref-2">Watkins, E. R. (2008). <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/18298268/">Constructive and Unconstructive Repetitive Thought</a>. <em>Psychological Bulletin.</em></li><li id="ref-3">Deci, E. L., Olafsen, A. H. &amp; Ryan, R. M. (2017). <a class="art-a" href="https://doi.org/10.1146/annurev-orgpsych-032516-113108">Self-Determination Theory in Work Organizations: The State of a Science</a>. <em>Annual Review of Organizational Psychology and Organizational Behavior.</em></li><li id="ref-4">Tonietto, G. N., Malkoc, S. A., Reczek, R. W. &amp; Norton, M. I. (2021). <a class="art-a" href="https://doi.org/10.1016/j.jesp.2021.104198">Viewing Leisure as Wasteful Undermines Enjoyment</a>. <em>Journal of Experimental Social Psychology.</em></li><li id="ref-5">Wegner, D. M. (1994). <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/8121959/">Ironic Processes of Mental Control</a>. <em>Psychological Review.</em></li><li id="ref-6">Mauss, I. B., Tamir, M., Anderson, C. L. &amp; Savino, N. S. (2011). <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/21517168/">Can Seeking Happiness Make People Unhappy? Paradoxical Effects of Valuing Happiness</a>. <em>Emotion.</em></li><li id="ref-7">O’Keefe, P. A., Dweck, C. S. &amp; Walton, G. M. (2018). <a class="art-a" href="https://doi.org/10.1177/0956797618780643">Implicit Theories of Interest: Finding Your Passion or Developing It?</a>. <em>Psychological Science.</em></li><li id="ref-8">Hidi, S. &amp; Renninger, K. A. (2006). <a class="art-a" href="https://doi.org/10.1207/s15326985ep4102_4">The Four-Phase Model of Interest Development</a>. <em>Educational Psychologist.</em></li><li id="ref-9">Ibarra, H. (1999). <a class="art-a" href="https://doi.org/10.2307/2667055">Provisional Selves: Experimenting with Image and Identity in Professional Adaptation</a>. <em>Administrative Science Quarterly.</em></li></ol></div></section></div></article><section class="band close on-dark art-cta" aria-labelledby="have-you-been-going-around-the-same-questions-for-a-while"><div class="read close__in"><p class="close__label">WORK WITH ME</p><h2 class="close__text art-cta__h" id="have-you-been-going-around-the-same-questions-for-a-while">Have you been going around the same questions for a while?</h2><p class="close__text close__text--long art-cta__p">I work with men, many of whom come from tech and business backgrounds, who are struggling with decisions about their work, their lives and what they want to do next.</p><p class="close__text close__text--long art-cta__p">If you would like to talk through what’s been going on, we can have an initial conversation and see whether working together would make sense.</p><div class="close__actions"><a class="btn" href="/contact/">Book a free chat <span aria-hidden="true">→</span></a></div><p class="close__text close__text--long art-cta__p">Free · Confidential · No commitment</p></div></section></main><footer class="ftr"><div class="wrap"><div class="ftr__grid"><div class="ftr__id"><a href="/" class="ftr__brand" aria-label="Aggelos Mouzakitis, home">Aggelos<span>.</span></a><p class="ftr__tag">BACP-registered psychotherapist · Background in tech, product &amp; growth</p><ul class="ftr__social" aria-label="Social media"><li><a href="https://www.linkedin.com/in/growth-product-manager/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg></a></li><li><a href="https://www.instagram.com/_aggelosmouzakitis_/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07zM12 7.85a4.15 4.15 0 1 0 0 8.3 4.15 4.15 0 0 0 0-8.3zm0 6.85a2.7 2.7 0 1 1 0-5.4 2.7 2.7 0 0 1 0 5.4zm5.28-7.01a.97.97 0 1 1-1.94 0 .97.97 0 0 1 1.94 0z"></path></svg></a></li><li><a href="https://www.tiktok.com/@aggelosmouz" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-3.1v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 1 1 .8-5.05V9.7a5.7 5.7 0 0 0-.8-.06 5.68 5.68 0 1 0 5.68 5.68V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.29 4.29 0 0 1-3.23-1.48z"></path></svg></a></li></ul></div><nav class="ftr__col" aria-label="Work with me"><p class="ftr__head">Work with me</p><a href="/individual-psychotherapy/">Individual Psychotherapy</a><a href="/couples-therapy/">Couples Therapy</a><a href="/professional-coaching/">Professional Coaching</a></nav><nav class="ftr__col" aria-label="Who I work with"><p class="ftr__head">Who I work with</p><a href="/therapy-for-men/">Therapy for Men</a><a href="/therapy-for-men-in-tech/">Men in Tech &amp; Demanding Careers</a><a href="/therapy-for-software-engineers/">Software Engineers</a><a href="/therapy-for-founders/">Founders &amp; Business Owners</a><a href="/therapy-for-executives/">Executives &amp; Leaders</a><a href="/greek-speaking-psychotherapist/">Greek-speaking Psychotherapy</a></nav><nav class="ftr__col" aria-label="Common problems"><p class="ftr__head">Common problems</p><a href="/relationship-problems-men/">Relationships &amp; Separation</a><a href="/work-affecting-relationship/">Work &amp; Relationships</a><a href="/executive-burnout-therapy/">Burnout &amp; Can’t Switch Off</a><a href="/career-transition-therapy/">Career Change &amp; Decisions</a><a href="/anxiety-overthinking/">Anxiety &amp; Overthinking</a><a href="/achievement-self-worth/">Achievement &amp; Self-Worth</a></nav><nav class="ftr__col" aria-label="Practice"><p class="ftr__head">Practice</p><a href="/about/">About</a><a href="/considering-therapy/">Considering Therapy</a><a href="/therapy-vs-coaching/">Therapy vs Coaching</a><a href="/undisguised/">The Thinking Behind My Work</a><a href="/blog/">Writing</a><a href="/free-tools/">Free Tools</a><a href="/faq/">FAQ</a><a href="/fees-and-practicalities/">Fees &amp; Practicalities</a><a href="/reviews/">Reviews</a><a href="/contact/">Contact</a></nav></div><div class="ftr__rule" role="presentation"></div><div class="ftr__bottom"><p style="margin: 0px;">© 2026 Aggelos Mouzakitis. All rights reserved.</p><nav class="ftr__legal" aria-label="Legal"><a href="/confidentiality/">Confidentiality</a></nav></div></div></footer></div>
+<script src="/site-header.js?v=cc311e7df5" async></script>
+</body>
+</html>

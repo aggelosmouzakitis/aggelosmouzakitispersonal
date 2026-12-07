@@ -56,6 +56,9 @@
     ['career-transition-therapy', 'giving up a version of yourself that took years to build', '/career-change-at-40/'],
     ['anxiety-overthinking', 'Anxiety can increase preparation, checking and work rather than slowing somebody down', '/work-anxiety/'],
     ['achievement-self-worth', 'being careful turns into needing to be beyond criticism', '/perfectionism-at-work/'],
+    ['achievement-self-worth', 'People sometimes discover that they don’t know what to do with the space', '/what-should-i-do-with-my-life/'],
+    ['anxiety-overthinking', 'keep returning to a decision that is already well researched', '/what-should-i-do-with-my-life/'],
+    ['career-transition-therapy', 'less interested in the life attached to it than you expected', '/what-should-i-do-with-my-life/'],
     ['work-affecting-relationship', 'continue thinking about the company for the rest of the evening', '/cant-switch-off-from-work/'],
     ['work-affecting-relationship', 'Burnout often shows up in relationships before it shows up in performance', '/burnout-at-work/'],
     ['work-affecting-relationship', 'it can feel like you are not really there', '/emotionally-unavailable-husband/'],
@@ -135,7 +138,10 @@
         }
         if (mid > i && j < text.length) {
           flush();
-          out.push(e('a', { key: out.length, className: 'art-a', href: text.slice(mid + 2, j) }, inlineMd(text.slice(i + 1, mid))));
+          // A citation marker ([3] → #ref-3) is named for what it opens.
+          const href = text.slice(mid + 2, j);
+          const cite = /^#ref-\d+$/.test(href);
+          out.push(e('a', { key: out.length, className: cite ? 'art-a art-cite' : 'art-a', href, 'aria-label': cite ? 'Reference ' + href.slice(5) : undefined }, inlineMd(text.slice(i + 1, mid))));
           i = j + 1;
           continue;
         }
@@ -1418,7 +1424,8 @@
         case 'ul':
           return e('ul', { key: i, className: 'art-list' }, b.items.map((it, j) => e('li', { key: j }, inlineMd(it))));
         case 'ol':
-          return e('ol', { key: i, className: refs ? 'art-refs' : 'art-list art-list--ol' }, b.items.map((it, j) => e('li', { key: j }, inlineMd(it))));
+          // References the text cites carry the ids its markers link to.
+          return e('ol', { key: i, className: refs ? 'art-refs' : 'art-list art-list--ol' }, b.items.map((it, j) => e('li', { key: j, id: refs && b.cites ? 'ref-' + (j + 1) : undefined }, inlineMd(it))));
         case 'table':
           return e(ArticleTable, { key: i, t: b });
         case 'sub':
@@ -2144,7 +2151,8 @@
 
 /* Body. The site header is not sticky: a target heading only needs air. */
 .art-body{padding-top:clamp(48px,5vw,64px)}
-.art h2[id],.art-cta h2[id]{scroll-margin-top:24px}
+.art h2[id],.art-cta h2[id],.art-refs li[id]{scroll-margin-top:24px}
+.art-cite{white-space:nowrap;font-variant-numeric:tabular-nums}
 .art-sec{padding-top:clamp(56px,6vw,80px)}
 .art-sec--notice{margin-top:clamp(56px,6vw,80px);padding:28px clamp(20px,3vw,32px) 30px;background:var(--paper);border-left:3px solid var(--heading)}
 .art .h2{margin-bottom:22px;font-size:clamp(28px,calc(24px + 1vw),36px)}

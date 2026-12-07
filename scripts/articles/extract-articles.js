@@ -49,8 +49,11 @@ const smart = (s) => s.split(/(\]\([^)\s]*\))/).map((part, i) => (i % 2 ? part
 const straight = (s) => s.replace(/’/g, "'");
 
 // Inline Markdown → plain text: the words a reader sees.
+// A citation marker drawn as a link ([[3]](#ref-3), articles.js citations)
+// reads as the marker the article has: [3].
 function plain(md) {
   return md
+    .replace(/\[\[(\d+)\]\]\(#ref-\d+\)/g, '[$1]')
     .replace(/\[([^\]]*)\]\((?:[^()]|\([^()]*\))*\)/g, '$1')
     .replace(/\*\*([^*]+)\*\*/g, '$1')
     .replace(/\*([^*]+)\*/g, '$1');
@@ -78,8 +81,9 @@ const slugify = (s) => s.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]
 
 // Every bracket and asterisk must belong to markup the renderer draws, so
 // nothing reaches the page as stray Markdown.
-function checkInline(md, slug, where) {
-  if (/[*[\]]/.test(plain(md))) fail(slug, `unbalanced inline Markdown in ${where}: ${md.slice(0, 90)}`);
+function checkInline(md, slug, where, cites) {
+  // (a citation marker, [3], is markup the renderer draws: a link)
+  if (/[*[\]]/.test(cites ? plain(md).replace(/\[\d+\]/g, '') : plain(md))) fail(slug, `unbalanced inline Markdown in ${where}: ${md.slice(0, 90)}`);
 }
 
 // ── The brief ────────────────────────────────────────────────────────────────
@@ -310,9 +314,12 @@ function extract(a) {
   // A link to a page the site has since merged elsewhere goes straight to
   // where that URL now 301s (articles.js relink; checked against netlify.toml).
   const relinked = (md) => md.replace(/\]\(([^)\s]+)\)/g, (m, href) => (a.relink && a.relink[href] ? '](' + a.relink[href] + ')' : m));
+  // Citation markers (articles.js citations): each [n] the text has, not a
+  // link already, links to the nth reference (#ref-n); the words stay.
+  const cited = (md) => (a.citations ? md.replace(/\[(\d+)\](?!\()/g, '[[$1]](#ref-$1)') : md);
   const text = (md, where) => {
-    const out = relinked(normaliseLinks(smart(placeholders(md, where)), slug));
-    checkInline(out, slug, where);
+    const out = cited(relinked(normaliseLinks(smart(placeholders(md, where)), slug)));
+    checkInline(out, slug, where, a.citations);
     return out;
   };
 
@@ -450,10 +457,26 @@ function extract(a) {
     if (a.notice && s.h2 === smart(a.notice)) s.kind = 'notice';
   });
 
-  // A link to a section of the article must land on one of its headings.
+  // Citations: the numbered references carry the ids (ref-1 …) the markers
+  // link to, and every marker names a reference that exists.
+  const refs = sections.filter((s) => s.kind === 'references');
+  const refIds = new Set();
+  if (a.citations) {
+    if (refs.length !== 1) fail(slug, 'citations: the article needs exactly one numbered References section');
+    refs[0].blocks[0].cites = true;
+    refs[0].blocks[0].items.forEach((it, j) => refIds.add('ref-' + (j + 1)));
+  }
+
+  // A link to a section of the article must land on one of its headings (or,
+  // a citation marker, on its reference).
   const allText = JSON.stringify([intro, sections]);
   for (const m of allText.matchAll(/\]\(#([a-z0-9-]+)\)/g)) {
-    if (!used.has(m[1]) && m[1] !== ctaId) fail(slug, `an in-page link to #${m[1]}, which no heading has`);
+    if (!used.has(m[1]) && m[1] !== ctaId && !refIds.has(m[1])) fail(slug, `an in-page link to #${m[1]}, which no heading or reference has`);
+  }
+  if (a.citations) {
+    const citedIds = new Set([...allText.matchAll(/\]\(#(ref-\d+)\)/g)].map((m) => m[1]));
+    const uncited = [...refIds].filter((id) => !citedIds.has(id));
+    if (uncited.length) fail(slug, `citations: no marker in the text for ${uncited.join(', ')}`);
   }
 
   // The CTA against Part 3, word for word; or, for an essay, the Writing

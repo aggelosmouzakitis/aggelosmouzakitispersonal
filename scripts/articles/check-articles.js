@@ -70,9 +70,11 @@ const relative = (href) => (href.startsWith(ORIGIN + '/') ? href.slice(ORIGIN.le
 
 // ── What Part 2 says, block by block ─────────────────────────────────────────
 // Inline runs of one Markdown string: its text, links, bold and italic.
+// A link's text may be a citation marker ([[3]](#ref-3): the text "[3]").
+const LINK = /\[((?:\[\d+\]|[^\]])*)\]\(([^)\s]+)\)/g;
 function runs(md) {
-  const links = [...md.matchAll(/\[([^\]]*)\]\(([^)\s]+)\)/g)].map((m) => ({ text: norm(plain(m[1])), href: relative(m[2]) }));
-  const noLinks = md.replace(/\[([^\]]*)\]\(([^)\s]+)\)/g, '$1');
+  const links = [...md.matchAll(LINK)].map((m) => ({ text: norm(plain(m[1])), href: relative(m[2]) }));
+  const noLinks = md.replace(LINK, '$1');
   const strong = [...noLinks.matchAll(/\*\*([^*]+)\*\*/g)].map((m) => norm(m[1]));
   const em = [...noLinks.replace(/\*\*([^*]+)\*\*/g, '$1').matchAll(/\*([^*]+)\*/g)].map((m) => norm(m[1]));
   return { text: norm(plain(md)), links, strong, em };
@@ -83,10 +85,19 @@ function expected(a, report, art) {
   // A link to a merged page goes straight to where it now 301s (relink).
   for (const [from, to] of Object.entries(a.relink || {})) src = src.split('](' + from + ')').join('](' + to + ')');
   // Contextual links the site adds (contextLinks): the phrase, linked, in Part 2.
-  for (const [phrase, href, within] of a.contextLinks || []) {
+  for (const [given, href, within] of a.contextLinks || []) {
     const cut = src.indexOf('## PART 3');
-    const find = within || phrase;
+    // The phrase as the page has it (typographic apostrophes) or as the brief
+    // types it (straight ones): it is matched the way the extractor matches it.
+    const typed = !src.slice(0, cut).includes(within || given);
+    const phrase = typed ? given.replace(/’/g, "'") : given;
+    const find = typed ? (within || given).replace(/’/g, "'") : within || given;
     src = src.slice(0, cut).replace(find, find.replace(phrase, '[' + phrase + '](' + href + ')')) + src.slice(cut);
+  }
+  // Citation markers (citations): each [n] links to its reference, #ref-n.
+  if (a.citations) {
+    const cut = src.indexOf('## PART 3');
+    src = src.slice(0, cut).replace(/\[(\d+)\](?!\()/g, '[[$1]](#ref-$1)') + src.slice(cut);
   }
   const blocks = blocksOf(splitParts(src, a.slug)['2'], a.slug);
   // The documented differences: resolved placeholders become their links,
@@ -292,6 +303,8 @@ async function checkArticle(browser, a) {
       faq: q('.art-sec--faq') ? q('.art-sec--faq').querySelectorAll('h3').length : 0,
       accordions: qa('main details, main summary').length,
       refs: refsSec ? refsSec.querySelectorAll('ol > li').length : 0,
+      refIds: refsSec ? [...refsSec.querySelectorAll('ol > li')].map((li) => li.id || null) : [],
+      cites: qa('article.art a.art-cite').map((x) => [x.getAttribute('href'), t(x)]),
       words: {
         headline: words(h1),
         deck: words(qa('p.art-deck')),
@@ -366,6 +379,12 @@ async function checkArticle(browser, a) {
   eq('accordions', s.accordions, 0);
   const refs = art.sections.find((x) => x.kind === 'references');
   eq('references', s.refs, refs ? refs.blocks[0].items.length : 0);
+  // Citation markers: each reference carries its id; every marker opens one.
+  if (a.citations) {
+    eq('reference ids', s.refIds, refs.blocks[0].items.map((it, j) => 'ref-' + (j + 1)));
+    const bad = s.cites.filter(([href, txt]) => !s.refIds.includes(href.slice(1)) || txt !== '[' + href.slice(5) + ']');
+    if (!s.cites.length || bad.length) err(slug, `citation markers: ${JSON.stringify(bad.length ? bad : 'none')}`);
+  } else eq('reference ids', s.refIds.filter(Boolean), []);
 
   // Head and structured data.
   eq('title', s.title, art.title);

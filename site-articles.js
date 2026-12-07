@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "what-should-i-do-with-my-life",
+  "url": "/what-should-i-do-with-my-life/",
+  "h1": "What Should I Do With My Life? When Thinking Harder Isn’t Helping",
+  "deck": "The paradox of progress for people who think for a living. Why trying to figure out what you want can make it harder to find direction, develop new interests and feel excited about your future again.",
+  "category": "Guide",
+  "published": "2026-12-07T12:00:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "24 min read",
+  "related": {
+    "label": "Anxiety & Overthinking",
+    "href": "/anxiety-overthinking/"
+  }
+}, {
   "id": "people-pleasing-in-men",
   "url": "/people-pleasing-in-men/",
   "h1": "People-Pleasing in Men: Signs, Causes and What Helps",
