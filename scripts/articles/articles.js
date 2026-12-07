@@ -465,7 +465,7 @@ const ARTICLES = [
     relink: { '/blog/high-functioning-burnout-pandemic/': '/high-functioning-burnout/' },
     // Europe/Dublin is on GMT (+00:00). The actual release: if the page goes
     // live at another time, change this and re-run the pipeline.
-    published: '2026-12-07T12:00:00+00:00',
+    published: '2026-12-07T15:46:00+00:00',
     modified: null,
     // "`dateModified`: the publication timestamp until a substantive update"
     schemaModified: 'published',

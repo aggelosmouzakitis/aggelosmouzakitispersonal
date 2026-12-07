@@ -13,7 +13,7 @@ window.SITE_ARTICLES = [{
   "h1": "What Should I Do With My Life? When Thinking Harder Isn’t Helping",
   "deck": "The paradox of progress for people who think for a living. Why trying to figure out what you want can make it harder to find direction, develop new interests and feel excited about your future again.",
   "category": "Guide",
-  "published": "2026-12-07T12:00:00+00:00",
+  "published": "2026-12-07T15:46:00+00:00",
   "publishedLabel": "December 2026",
   "readTime": "24 min read",
   "related": {

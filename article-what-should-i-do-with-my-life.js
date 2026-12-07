@@ -19,7 +19,7 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
   "deck": "The paradox of progress for people who think for a living. Why trying to figure out what you want can make it harder to find direction, develop new interests and feel excited about your future again.",
   "meta": {
     "category": "Guide",
-    "published": "2026-12-07T12:00:00+00:00",
+    "published": "2026-12-07T15:46:00+00:00",
     "publishedLabel": "December 2026",
     "readTime": "24 min read"
   },
