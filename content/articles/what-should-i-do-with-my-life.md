@@ -28,7 +28,7 @@ I recognise this pattern because I do it myself.
 
 After nearly two decades of working in product, growth and entrepreneurship, my instinct when confronted with a difficult question is to sit down and think about it. If I haven't found an answer, I assume I need more information, a different perspective or another hour of thinking.
 
-It took me a while to appreciate how counterproductive this can be when the question concerns something I want to feel.
+**It took me a while to appreciate how counterproductive this can be when the question concerns something I want to feel.**
 
 ## Why you can't figure out what to do with your life
 
@@ -36,7 +36,7 @@ There are perfectly legitimate reasons to be confused about your future. The ind
 
 All of these deserve practical consideration.
 
-What interests me as a psychotherapist is what happens when someone has already done a disproportionate amount of that practical thinking and remains just as confused.
+What interests me as a psychotherapist is what happens when someone **has already done a disproportionate amount of that practical thinking and remains just as confused**.
 
 Take someone trying to decide what business to start. He has researched the markets, looked at competitors, assessed his strengths and identified several opportunities that could plausibly work. Every few weeks, he finds a new one. There is rarely anything particularly wrong with the previous idea. He simply doesn't feel sufficiently convinced by it to commit.
 
@@ -48,7 +48,7 @@ The same applies to career changes. You can compare two professions in considera
 
 ### Different questions require different ways of answering them
 
-Some questions lend themselves to analysis. Others require us to experience something before we have sufficient information to answer them.
+Some questions lend themselves to analysis. **Others require us to experience something before we have sufficient information to answer them.**
 
 | The question | Where useful information comes from |
 |---|---|
@@ -66,7 +66,7 @@ There is nothing wrong with the research itself. I would be interested in whethe
 
 Overthinking gets discussed a lot as though it were an unpleasant habit that people simply cannot get rid of. That description misses something quite important about why we continue doing it.
 
-Overthinking can be satisfying.
+**Overthinking can be satisfying.**
 
 Imagine you have spent the past hour researching a potential business. You haven't contacted a customer or tested whether anyone would pay for the product, and you're still unsure whether you would enjoy building it. Nevertheless, closing the laptop brings a small feeling of accomplishment. You have done something about your situation.
 
@@ -76,7 +76,7 @@ The difference in how those two hours feel can tell us quite a lot.
 
 In psychology, there is an area of research concerned with *metacognitive beliefs*, essentially the beliefs we hold about our own thinking. Adrian Wells's work on worry examines, among other things, why people consider worrying useful. Someone might believe that thinking extensively about potential problems makes them better prepared or reduces the likelihood of something going wrong. [1]
 
-The belief can persist even when the thinking itself is generating considerable distress.
+**The belief can persist even when the thinking itself is generating considerable distress.**
 
 For a person who has spent years being rewarded for anticipating problems, this is particularly understandable. Thinking ahead probably has prevented mistakes at work. It may have made him a better engineer, manager or business owner. He has accumulated plenty of evidence that his analytical abilities are valuable.
 
@@ -84,7 +84,7 @@ It becomes difficult to recognise when that same behaviour has started serving a
 
 ### Intellectual procrastination
 
-I sometimes refer to this as intellectual procrastination. It describes the experience of occupying yourself with mentally demanding work around a problem while postponing the encounters that might help you understand or resolve it.
+I sometimes refer to this as intellectual procrastination. It describes the experience of **occupying yourself with mentally demanding work around a problem while postponing the encounters that might help you understand or resolve it**.
 
 You can spend three months working out what kind of freelance business would suit you and never have a conversation with a prospective client. You can read extensively about making friends as an adult without putting yourself in a situation where you might meet someone. Both activities can feel considerably more comfortable than their alternatives.
 
@@ -94,7 +94,7 @@ In psychotherapy, intellectualization describes a way of dealing with uncomforta
 
 Research by psychologist Edward Watkins also distinguishes between forms of repetitive thinking that are constructive and those that can become counterproductive. The context matters, as does whether the person is thinking in abstract, evaluative terms or attending to more concrete aspects of an experience. [2]
 
-I'm generally interested in what a person gets from continuing to think. If another hour of analysis will produce information needed for a decision, that is probably a worthwhile hour. If its main benefit is that he gets to spend another hour feeling that he is taking responsibility for his future, we have something else to look at.
+**I'm generally interested in what a person gets from continuing to think.** If another hour of analysis will produce information needed for a decision, that is probably a worthwhile hour. If its main benefit is that he gets to spend another hour feeling that he is taking responsibility for his future, we have something else to look at.
 
 ## What you're hoping the next chapter of your life will give you
 
@@ -102,7 +102,7 @@ When people tell me that they don't know what to do with their lives, I often fi
 
 There was usually a time when they felt differently. They remember starting their first business, learning something difficult, getting into an industry they were fascinated by or spending evenings working on projects they genuinely wanted to finish.
 
-They miss that version of themselves.
+**They miss that version of themselves.**
 
 Someone might remember being 25 and spending a Saturday night building a website because he couldn't wait to see whether his idea would work. Nobody was paying him. He had considerably fewer resources than he does today and probably a fraction of his current knowledge.
 
@@ -114,7 +114,7 @@ This is worth distinguishing because a commercially promising opportunity and an
 
 I've spoken to people who spend weeks researching an industry they have very little personal interest in. The margins are attractive, the competition is manageable, and they understand how they would acquire customers. The prospect of owning a successful business in that industry appeals to them. Spending an ordinary Tuesday doing the work involved appeals considerably less.
 
-It is easy to confuse wanting to do something with wanting to be the person who has done it.
+**It is easy to confuse wanting to do something with wanting to be the person who has done it.**
 
 ### Why you might feel less ambitious than you used to
 
@@ -130,7 +130,7 @@ A man can spend fifteen years building a career partly because he cannot tolerat
 
 Over time, his relationship with achievement may change. Financial security might become less urgent. His priorities may shift as he gets older. He may become exhausted by the amount of pressure he has been putting himself under.
 
-What he experiences as a loss of ambition could partly be a change in what motivates him.
+**What he experiences as a loss of ambition could partly be a change in what motivates him.**
 
 I've explored a version of this in a conversation about fear-driven ambition, particularly how difficult it can be to separate the enjoyment of building something from the insecurity that originally drove us to build it.
 
@@ -148,17 +148,17 @@ What I found interesting was that I was quite enjoying the unnecessary urgency. 
 
 The alternative was simply going to the supermarket.
 
-There is nothing particularly concerning about doing this occasionally. However, if you approach most of your waking hours in this manner, it becomes quite difficult to spend time doing something without evaluating whether you are doing it well enough.
+There is nothing particularly concerning about doing this occasionally. However, if you approach most of your waking hours in this manner, **it becomes quite difficult to spend time doing something without evaluating whether you are doing it well enough**.
 
 The same tendency can appear during leisure. A walk becomes an opportunity to listen to a business podcast. A hobby becomes a potential side hustle. A weekend away becomes a chance to work out whether you should move somewhere else.
 
-Even relaxing starts to require a justification.
+**Even relaxing starts to require a justification.**
 
 ### When leisure feels like wasted time
 
 In 2021, researchers published a particularly interesting series of four studies involving 1,310 participants. They examined how people's beliefs about leisure influenced their enjoyment of it.
 
-People who viewed leisure as wasteful tended to enjoy it less. The researchers also found that experimentally encouraging people to think of leisure as unproductive reduced their enjoyment of activities undertaken for pleasure. [4]
+**People who viewed leisure as wasteful tended to enjoy it less.** The researchers also found that experimentally encouraging people to think of leisure as unproductive reduced their enjoyment of activities undertaken for pleasure. [4]
 
 Consider someone who is trying to figure out why he doesn't enjoy anything anymore.
 
@@ -170,7 +170,7 @@ There may be perfectly good reasons why his enjoyment has diminished. What the r
 
 This is also why I am somewhat sceptical of productivity advice that sells rest on the basis that it will make you more productive. For someone who already evaluates most of his activities according to their usefulness, turning relaxation into a performance tool can preserve the very belief that makes relaxation difficult.
 
-An afternoon spent doing something enjoyable can be a perfectly adequate afternoon.
+**An afternoon spent doing something enjoyable can be a perfectly adequate afternoon.**
 
 It doesn't need to improve Monday's performance.
 
@@ -184,7 +184,7 @@ Falling asleep is something you can facilitate by changing the conditions around
 
 Psychologist Daniel Wegner's research on the ironic effects of mental control offers one explanation for why some attempts to control our mental states can backfire. Trying to produce a particular state can involve monitoring yourself for evidence that you haven't achieved it. Under certain conditions, that monitoring contributes to the difficulty. [5]
 
-Something resembling this can happen when we are trying to find our passion in life.
+**Something resembling this can happen when we are trying to find our passion in life.**
 
 You decide to try a new activity because you hope it will excite you. During the activity, part of your attention is occupied with evaluating how much you are enjoying it. Perhaps it could become a business. Perhaps you could get quite good at it. Perhaps this is finally the thing you've been searching for.
 
@@ -194,7 +194,7 @@ Research into the pursuit of happiness has demonstrated a related phenomenon. In
 
 The research concerned happiness rather than career direction, so the comparison has its limits. Nevertheless, it illustrates a difficulty with making a desired emotional experience the object of constant evaluation.
 
-A person who wants to feel excited again may have developed such high expectations of excitement that ordinary curiosity barely registers.
+**A person who wants to feel excited again may have developed such high expectations of excitement that ordinary curiosity barely registers.**
 
 ### You might not have developed your next passion yet
 
@@ -202,7 +202,7 @@ There is a common assumption behind the question of how to find your passion: so
 
 Psychologists Paul O'Keefe, Carol Dweck and Gregory Walton investigated this belief in a series of five studies published in 2018. They found that viewing interests as something fixed and waiting to be discovered could make people less receptive to unfamiliar subjects and less persistent when pursuing an interest became difficult. [7]
 
-Interest often develops gradually.
+**Interest often develops gradually.**
 
 You might spend an afternoon repairing something at home and find the process mildly satisfying. A few weeks later, you repair something else. As your understanding improves, you begin noticing problems that you previously wouldn't have paid attention to. Eventually, you are spending considerable amounts of time on it voluntarily.
 
@@ -234,7 +234,7 @@ Then there are questions about your relationship with the work. Whether you woul
 
 Trying to resolve all of these questions inside a single brainstorming session can produce an enormous amount of thinking without making the individual questions any easier to answer.
 
-Separate them. Where you need information, go and get it. Where you need experience, look for a way to acquire some without unnecessarily exposing yourself to financial or professional risk.
+Separate them. **Where you need information, go and get it. Where you need experience, look for a way to acquire some** without unnecessarily exposing yourself to financial or professional risk.
 
 You can spend a few hours helping someone with a problem before deciding to become a consultant. You can build something for a friend before deciding to start a software company. You can speak to someone who has changed careers without having to make the same decision yourself.
 
@@ -248,7 +248,7 @@ This assumes, of course, that there is no immediate financial or other practical
 
 You may notice anxiety. You may feel that you are wasting valuable time or falling behind. You might find yourself opening the same document, looking at another business idea or returning to a conversation with AI that you promised yourself you wouldn't revisit.
 
-Try to notice the feeling that appeared immediately before you returned to the thinking.
+**Try to notice the feeling that appeared immediately before you returned to the thinking.**
 
 It can be surprisingly revealing.
 
@@ -256,7 +256,7 @@ For some people, the prospect of leaving a question unanswered is so uncomfortab
 
 Learning to tolerate that discomfort can gradually make it easier to decide when thinking is useful and when you would rather spend your time elsewhere.
 
-You can take your future seriously without occupying every available moment with it.
+**You can take your future seriously without occupying every available moment with it.**
 
 ### 3. Start with things you are already mildly interested in
 
@@ -264,7 +264,7 @@ People often underestimate the significance of what they voluntarily spend time 
 
 Perhaps you are the person everyone calls when something needs fixing. Perhaps you frequently find yourself looking up the history of an obscure subject. You might enjoy explaining things to people, organising an event, writing music or building something that would have been considerably cheaper to buy.
 
-These activities are worth noticing, particularly when nobody expects you to do them.
+**These activities are worth noticing, particularly when nobody expects you to do them.**
 
 They can tell you something about how you like spending your time, which is information that career assessments and lists of your transferable skills may struggle to capture.
 
@@ -282,7 +282,7 @@ Rather than acquiring a complete understanding of who they want to become in adv
 
 This has considerable practical value for someone contemplating a change in direction.
 
-You may have spent months wondering whether you would enjoy teaching. Delivering a single workshop could tell you more about your response to the work than another month of imagining it.
+You may have spent months wondering whether you would enjoy teaching. **Delivering a single workshop could tell you more about your response to the work than another month of imagining it.**
 
 You might discover that you particularly enjoy explaining difficult subjects but dislike managing a group. That distinction opens up different possibilities that you couldn't necessarily have anticipated.
 
@@ -294,7 +294,7 @@ The aim is to learn something about yourself that you couldn't establish by sitt
 
 One phrase I find myself using quite often in conversations about self-discovery is *less noise, more play*.
 
-By play, I mean approaching something with sufficient curiosity that you are willing to engage with it before you know where it will lead.
+By play, I mean **approaching something with sufficient curiosity that you are willing to engage with it before you know where it will lead**.
 
 This could involve learning something difficult. It could involve building a technically complicated project. It can require considerable concentration and effort.
 
@@ -314,13 +314,13 @@ Everything I have described so far assumes that you have some capacity for curio
 
 That assumption is worth examining.
 
-There is a difference between being bored with your work and finding that very little in your life gives you pleasure. If the things you previously enjoyed have become flat, including time with people you care about, hobbies, food or activities you normally look forward to, there may be other explanations.
+**There is a difference between being bored with your work and finding that very little in your life gives you pleasure.** If the things you previously enjoyed have become flat, including time with people you care about, hobbies, food or activities you normally look forward to, there may be other explanations.
 
 Prolonged stress can leave you with very little energy for exploration. I have written separately about [high-functioning burnout](/blog/high-functioning-burnout-pandemic/), particularly the way professional functioning can continue even when someone is struggling considerably outside work.
 
 A persistent loss of interest or pleasure can also be associated with depression. Physical health conditions, sleep difficulties and medication can affect how much energy or enjoyment someone experiences.
 
-If this has been happening most days for more than two weeks, especially alongside changes in sleep, appetite, mood or concentration, I would recommend speaking with a GP or another qualified healthcare professional. The [NHS guidance on depression symptoms](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/) is a useful starting point.
+If this has been happening most days for more than two weeks, especially alongside changes in sleep, appetite, mood or concentration, **I would recommend speaking with a GP or another qualified healthcare professional**. The [NHS guidance on depression symptoms](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/) is a useful starting point.
 
 I would be cautious about interpreting a persistent inability to enjoy things as evidence that you have chosen the wrong career or need to find a bigger purpose.
 

@@ -27,19 +27,19 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
     {"t":"p","text":"A considerable number of the men I work with have some version of this problem. Many of them work in tech or have spent a large part of their professional lives solving problems. They are accustomed to dealing with uncertainty, gathering information and making decisions. Yet when it comes to deciding what they want to do with their own lives, those abilities seem considerably less useful."},
     {"t":"p","text":"I recognise this pattern because I do it myself."},
     {"t":"p","text":"After nearly two decades of working in product, growth and entrepreneurship, my instinct when confronted with a difficult question is to sit down and think about it. If I haven’t found an answer, I assume I need more information, a different perspective or another hour of thinking."},
-    {"t":"p","text":"It took me a while to appreciate how counterproductive this can be when the question concerns something I want to feel."}
+    {"t":"p","text":"**It took me a while to appreciate how counterproductive this can be when the question concerns something I want to feel.**"}
   ],
   "sections": [
     {"h2":"Why you can’t figure out what to do with your life","id":"why-you-cant-figure-out-what-to-do-with-your-life", "blocks": [
       {"t":"p","text":"There are perfectly legitimate reasons to be confused about your future. The industry you work in may have changed considerably. A career that once offered security may no longer offer it. You may have financial commitments that make changing direction difficult, or you may simply have outgrown the kind of work you have been doing."},
       {"t":"p","text":"All of these deserve practical consideration."},
-      {"t":"p","text":"What interests me as a psychotherapist is what happens when someone has already done a disproportionate amount of that practical thinking and remains just as confused."},
+      {"t":"p","text":"What interests me as a psychotherapist is what happens when someone **has already done a disproportionate amount of that practical thinking and remains just as confused**."},
       {"t":"p","text":"Take someone trying to decide what business to start. He has researched the markets, looked at competitors, assessed his strengths and identified several opportunities that could plausibly work. Every few weeks, he finds a new one. There is rarely anything particularly wrong with the previous idea. He simply doesn’t feel sufficiently convinced by it to commit."},
       {"t":"p","text":"From a business perspective, he may have enough information to begin testing one of those ideas. What he is waiting for is a different kind of information: some indication that this is something he would enjoy doing, perhaps enough excitement to make the prospect of spending the next five years on it appealing."},
       {"t":"p","text":"Unfortunately, there is a limit to what market research can tell him about that."},
       {"t":"p","text":"The same applies to [career changes](/career-change-anxiety/). You can compare two professions in considerable detail, understand their earning potential and speak to people working in both. Predicting how you would feel six months into either job is a much more difficult exercise."},
       {"t":"sub","h3":"Different questions require different ways of answering them", "blocks": [
-        {"t":"p","text":"Some questions lend themselves to analysis. Others require us to experience something before we have sufficient information to answer them."},
+        {"t":"p","text":"Some questions lend themselves to analysis. **Others require us to experience something before we have sufficient information to answer them.**"},
         {"t":"table","head":["The question","Where useful information comes from"],"rows":[["Can I afford to leave my job?","Financial planning and assessing risk"],["Is there demand for this business idea?","Customer research and market testing"],["Would I enjoy running this business?","Experiencing the work involved"],["Why do I feel so disappointed with my career?","Reflecting on expectations, circumstances and emotional experiences"],["What would make me excited about the future again?","Exploring interests, understanding what has changed and paying attention to how life feels"]],"caption":"Different questions require different ways of answering them","captionHidden":true,"narrow":"fit"},
         {"t":"p","text":"These questions often become entangled. Someone who has lost enthusiasm for his career might spend six months researching industries because that is the part of the problem he knows how to work on."},
         {"t":"p","text":"There is nothing wrong with the research itself. I would be interested in whether it is still producing useful information and what happens emotionally when he stops doing it."}
@@ -47,33 +47,33 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
     ]},
     {"h2":"When overthinking makes you feel productive","id":"when-overthinking-makes-you-feel-productive", "blocks": [
       {"t":"p","text":"Overthinking gets discussed a lot as though it were an unpleasant habit that people simply cannot get rid of. That description misses something quite important about why we continue doing it."},
-      {"t":"p","text":"Overthinking can be satisfying."},
+      {"t":"p","text":"**Overthinking can be satisfying.**"},
       {"t":"p","text":"Imagine you have spent the past hour researching a potential business. You haven’t contacted a customer or tested whether anyone would pay for the product, and you’re still unsure whether you would enjoy building it. Nevertheless, closing the laptop brings a small feeling of accomplishment. You have done something about your situation."},
       {"t":"p","text":"Compare that with spending the same hour sitting outside, reading a book or doing something entirely unrelated to your future. You may find yourself feeling uncomfortable because the question remains unanswered and you have made no apparent effort to resolve it."},
       {"t":"p","text":"The difference in how those two hours feel can tell us quite a lot."},
       {"t":"p","text":"In psychology, there is an area of research concerned with *metacognitive beliefs*, essentially the beliefs we hold about our own thinking. Adrian Wells’s work on worry examines, among other things, why people consider worrying useful. Someone might believe that thinking extensively about potential problems makes them better prepared or reduces the likelihood of something going wrong. [[1]](#ref-1)"},
-      {"t":"p","text":"The belief can persist even when the thinking itself is generating considerable distress."},
+      {"t":"p","text":"**The belief can persist even when the thinking itself is generating considerable distress.**"},
       {"t":"p","text":"For a person who has spent years being rewarded for anticipating problems, this is particularly understandable. Thinking ahead probably has prevented mistakes at work. It may have made him a better engineer, manager or business owner. He has accumulated plenty of evidence that his analytical abilities are valuable."},
       {"t":"p","text":"It becomes difficult to recognise when that same behaviour has started serving a different purpose."},
       {"t":"sub","h3":"Intellectual procrastination", "blocks": [
-        {"t":"p","text":"I sometimes refer to this as intellectual procrastination. It describes the experience of occupying yourself with mentally demanding work around a problem while postponing the encounters that might help you understand or resolve it."},
+        {"t":"p","text":"I sometimes refer to this as intellectual procrastination. It describes the experience of **occupying yourself with mentally demanding work around a problem while postponing the encounters that might help you understand or resolve it**."},
         {"t":"p","text":"You can spend three months working out what kind of freelance business would suit you and never have a conversation with a prospective client. You can read extensively about making friends as an adult without putting yourself in a situation where you might meet someone. Both activities can feel considerably more comfortable than their alternatives."},
         {"t":"p","text":"The distinction can be particularly difficult to make when the problem concerns your emotions."},
         {"t":"p","text":"In psychotherapy, intellectualization describes a way of dealing with uncomfortable experiences by approaching them primarily through abstract thought. Someone may be able to explain a painful experience in great detail, understand why it happened and even identify how it affected his subsequent behaviour, while struggling to remain with the feeling associated with it."},
         {"t":"p","text":"Research by psychologist Edward Watkins also distinguishes between forms of repetitive thinking that are constructive and those that can become counterproductive. The context matters, as does whether the person is thinking in abstract, evaluative terms or attending to more concrete aspects of an experience. [[2]](#ref-2)"},
-        {"t":"p","text":"I’m generally interested in what a person gets from continuing to think. If another hour of analysis will produce information needed for a decision, that is probably a worthwhile hour. If its main benefit is that he gets to spend another hour feeling that he is taking responsibility for his future, we have something else to look at."}
+        {"t":"p","text":"**I’m generally interested in what a person gets from continuing to think.** If another hour of analysis will produce information needed for a decision, that is probably a worthwhile hour. If its main benefit is that he gets to spend another hour feeling that he is taking responsibility for his future, we have something else to look at."}
       ]}
     ]},
     {"h2":"What you’re hoping the next chapter of your life will give you","id":"what-youre-hoping-the-next-chapter-of-your-life-will-give-you", "blocks": [
       {"t":"p","text":"When people tell me that they don’t know what to do with their lives, I often find myself interested in the period before this became a problem."},
       {"t":"p","text":"There was usually a time when they felt differently. They remember starting their first business, learning something difficult, getting into an industry they were fascinated by or spending evenings working on projects they genuinely wanted to finish."},
-      {"t":"p","text":"They miss that version of themselves."},
+      {"t":"p","text":"**They miss that version of themselves.**"},
       {"t":"p","text":"Someone might remember being 25 and spending a Saturday night building a website because he couldn’t wait to see whether his idea would work. Nobody was paying him. He had considerably fewer resources than he does today and probably a fraction of his current knowledge."},
       {"t":"p","text":"Ten or fifteen years later, he has the skills and financial resources to do much more. Yet finding something he wants to spend his Saturday night working on seems almost impossible."},
       {"t":"p","text":"When he asks himself what business he should start, part of what he may be searching for is that feeling."},
       {"t":"p","text":"This is worth distinguishing because a commercially promising opportunity and an opportunity that makes you excited about waking up tomorrow are two different assessments. They may overlap, but there is no particular reason why they always should."},
       {"t":"p","text":"I’ve spoken to people who spend weeks researching an industry they have very little personal interest in. The margins are attractive, the competition is manageable, and they understand how they would acquire customers. The prospect of owning a successful business in that industry appeals to them. Spending an ordinary Tuesday doing the work involved appeals considerably less."},
-      {"t":"p","text":"It is easy to confuse wanting to do something with wanting to be the person who has done it."},
+      {"t":"p","text":"**It is easy to confuse wanting to do something with wanting to be the person who has done it.**"},
       {"t":"sub","h3":"Why you might feel less ambitious than you used to", "blocks": [
         {"t":"p","text":"There is another possibility worth considering, particularly if you have spent a large part of your adult life being ambitious."},
         {"t":"p","text":"Psychologists Edward Deci and Richard Ryan developed self-determination theory, which, among other things, examines the different ways people become motivated to do things. [[3]](#ref-3)"},
@@ -81,7 +81,7 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
         {"t":"p","text":"One of these is called *introjected regulation*. It describes motivation that operates through internal pressure, including guilt and [the need to prove one’s worth](/achievement-self-worth/)."},
         {"t":"p","text":"A man can spend fifteen years building a career partly because he cannot tolerate the idea of falling behind his peers. That motivation can produce impressive results. He may also genuinely enjoy much of the work, which makes the two sources of motivation difficult to separate."},
         {"t":"p","text":"Over time, his relationship with achievement may change. Financial security might become less urgent. His priorities may shift as he gets older. He may become exhausted by the amount of pressure he has been putting himself under."},
-        {"t":"p","text":"What he experiences as a loss of ambition could partly be a change in what motivates him."},
+        {"t":"p","text":"**What he experiences as a loss of ambition could partly be a change in what motivates him.**"},
         {"t":"p","text":"I’ve explored a version of this in a conversation about fear-driven ambition, particularly how difficult it can be to separate the enjoyment of building something from the insecurity that originally drove us to build it."},
         {"t":"p","text":"If you have spent years motivating yourself through pressure, it can take time to learn what motivates you in its absence. Increasing the pressure again may produce a temporary burst of activity, without bringing back much of the enjoyment you remember."}
       ]}
@@ -92,18 +92,18 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
       {"t":"p","text":"Then I checked the time. The supermarket was about ten minutes away, I needed four things, and I had more than enough time."},
       {"t":"p","text":"What I found interesting was that I was quite enjoying the unnecessary urgency. For a moment, a completely ordinary task had become a little challenge. I could be efficient, accomplish something and experience a small sense of achievement."},
       {"t":"p","text":"The alternative was simply going to the supermarket."},
-      {"t":"p","text":"There is nothing particularly concerning about doing this occasionally. However, if you approach most of your waking hours in this manner, it becomes quite difficult to spend time doing something without evaluating whether you are doing it well enough."},
+      {"t":"p","text":"There is nothing particularly concerning about doing this occasionally. However, if you approach most of your waking hours in this manner, **it becomes quite difficult to spend time doing something without evaluating whether you are doing it well enough**."},
       {"t":"p","text":"The same tendency can appear during leisure. A walk becomes an opportunity to listen to a business podcast. A hobby becomes a potential side hustle. A weekend away becomes a chance to work out whether you should move somewhere else."},
-      {"t":"p","text":"Even relaxing starts to require a justification."},
+      {"t":"p","text":"**Even relaxing starts to require a justification.**"},
       {"t":"sub","h3":"When leisure feels like wasted time", "blocks": [
         {"t":"p","text":"In 2021, researchers published a particularly interesting series of four studies involving 1,310 participants. They examined how people’s beliefs about leisure influenced their enjoyment of it."},
-        {"t":"p","text":"People who viewed leisure as wasteful tended to enjoy it less. The researchers also found that experimentally encouraging people to think of leisure as unproductive reduced their enjoyment of activities undertaken for pleasure. [[4]](#ref-4)"},
+        {"t":"p","text":"**People who viewed leisure as wasteful tended to enjoy it less.** The researchers also found that experimentally encouraging people to think of leisure as unproductive reduced their enjoyment of activities undertaken for pleasure. [[4]](#ref-4)"},
         {"t":"p","text":"Consider someone who is trying to figure out why he doesn’t enjoy anything anymore."},
         {"t":"p","text":"On Saturday, he goes for a walk but spends much of it thinking about his future. He comes home, plays a video game for an hour and feels slightly guilty afterwards. He considers learning to play an instrument, then questions whether he has the time and whether there would be any point in starting at his age."},
         {"t":"p","text":"By Sunday evening, he has further evidence for his belief that nothing particularly excites him."},
         {"t":"p","text":"There may be perfectly good reasons why his enjoyment has diminished. What the research adds is the possibility that his beliefs about how he should spend his time are contributing to the experience."},
         {"t":"p","text":"This is also why I am somewhat sceptical of productivity advice that sells rest on the basis that it will make you more productive. For someone who already evaluates most of his activities according to their usefulness, turning relaxation into a performance tool can preserve the very belief that makes relaxation difficult."},
-        {"t":"p","text":"An afternoon spent doing something enjoyable can be a perfectly adequate afternoon."},
+        {"t":"p","text":"**An afternoon spent doing something enjoyable can be a perfectly adequate afternoon.**"},
         {"t":"p","text":"It doesn’t need to improve Monday’s performance."}
       ]}
     ]},
@@ -112,16 +112,16 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
       {"t":"p","text":"Twenty minutes later, you are still awake. Now you are also concerned about the fact that you are still awake."},
       {"t":"p","text":"Falling asleep is something you can facilitate by changing the conditions around it. Your ability to produce sleep through deliberate effort is considerably more limited."},
       {"t":"p","text":"Psychologist Daniel Wegner’s research on the ironic effects of mental control offers one explanation for why some attempts to control our mental states can backfire. Trying to produce a particular state can involve monitoring yourself for evidence that you haven’t achieved it. Under certain conditions, that monitoring contributes to the difficulty. [[5]](#ref-5)"},
-      {"t":"p","text":"Something resembling this can happen when we are trying to find our passion in life."},
+      {"t":"p","text":"**Something resembling this can happen when we are trying to find our passion in life.**"},
       {"t":"p","text":"You decide to try a new activity because you hope it will excite you. During the activity, part of your attention is occupied with evaluating how much you are enjoying it. Perhaps it could become a business. Perhaps you could get quite good at it. Perhaps this is finally the thing you’ve been searching for."},
       {"t":"p","text":"By the end, you are disappointed that you didn’t feel anything particularly special."},
       {"t":"p","text":"Research into the pursuit of happiness has demonstrated a related phenomenon. In one experiment, participants who were encouraged to place greater importance on happiness subsequently experienced more disappointment with their emotional response to a positive experience. [[6]](#ref-6)"},
       {"t":"p","text":"The research concerned happiness rather than career direction, so the comparison has its limits. Nevertheless, it illustrates a difficulty with making a desired emotional experience the object of constant evaluation."},
-      {"t":"p","text":"A person who wants to feel excited again may have developed such high expectations of excitement that ordinary curiosity barely registers."},
+      {"t":"p","text":"**A person who wants to feel excited again may have developed such high expectations of excitement that ordinary curiosity barely registers.**"},
       {"t":"sub","h3":"You might not have developed your next passion yet", "blocks": [
         {"t":"p","text":"There is a common assumption behind the question of how to find your passion: somewhere within you, there is something you would love doing if only you could identify it."},
         {"t":"p","text":"Psychologists Paul O’Keefe, Carol Dweck and Gregory Walton investigated this belief in a series of five studies published in 2018. They found that viewing interests as something fixed and waiting to be discovered could make people less receptive to unfamiliar subjects and less persistent when pursuing an interest became difficult. [[7]](#ref-7)"},
-        {"t":"p","text":"Interest often develops gradually."},
+        {"t":"p","text":"**Interest often develops gradually.**"},
         {"t":"p","text":"You might spend an afternoon repairing something at home and find the process mildly satisfying. A few weeks later, you repair something else. As your understanding improves, you begin noticing problems that you previously wouldn’t have paid attention to. Eventually, you are spending considerable amounts of time on it voluntarily."},
         {"t":"p","text":"At no particular moment did you discover your passion. You developed an interest through repeated contact with something that initially caught your attention."},
         {"t":"p","text":"This is consistent with the four-phase model of interest development proposed by researchers Suzanne Hidi and Ann Renninger. Their work describes how temporary, situational interest can gradually develop into a more enduring personal interest. [[8]](#ref-8)"},
@@ -139,7 +139,7 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
         {"t":"p","text":"There are questions that can be investigated immediately: whether there is demand, whether you have enough money to support yourself, and what it would take to deliver the product or service."},
         {"t":"p","text":"Then there are questions about your relationship with the work. Whether you would enjoy dealing with customers, whether you would find the problems interesting once the novelty wore off, or whether running the business would suit the kind of life you want."},
         {"t":"p","text":"Trying to resolve all of these questions inside a single brainstorming session can produce an enormous amount of thinking without making the individual questions any easier to answer."},
-        {"t":"p","text":"Separate them. Where you need information, go and get it. Where you need experience, look for a way to acquire some without unnecessarily exposing yourself to financial or professional risk."},
+        {"t":"p","text":"Separate them. **Where you need information, go and get it. Where you need experience, look for a way to acquire some** without unnecessarily exposing yourself to financial or professional risk."},
         {"t":"p","text":"You can spend a few hours helping someone with a problem before deciding to become a consultant. You can build something for a friend before deciding to start a software company. You can speak to someone who has changed careers without having to make the same decision yourself."},
         {"t":"p","text":"Pay attention to how much you learn from those experiences compared with what you learned during your previous month of research."}
       ]},
@@ -147,16 +147,16 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
         {"t":"p","text":"If you have been trying to figure out what to do with your life for quite some time, I would be curious about what happens if you deliberately set the question aside for a week."},
         {"t":"p","text":"This assumes, of course, that there is no immediate financial or other practical reason requiring a decision."},
         {"t":"p","text":"You may notice anxiety. You may feel that you are wasting valuable time or falling behind. You might find yourself opening the same document, looking at another business idea or returning to a conversation with AI that you promised yourself you wouldn’t revisit."},
-        {"t":"p","text":"Try to notice the feeling that appeared immediately before you returned to the thinking."},
+        {"t":"p","text":"**Try to notice the feeling that appeared immediately before you returned to the thinking.**"},
         {"t":"p","text":"It can be surprisingly revealing."},
         {"t":"p","text":"For some people, the prospect of leaving a question unanswered is so uncomfortable that they will happily spend hours working on it even when there is very little prospect of discovering anything new."},
         {"t":"p","text":"Learning to tolerate that discomfort can gradually make it easier to decide when thinking is useful and when you would rather spend your time elsewhere."},
-        {"t":"p","text":"You can take your future seriously without occupying every available moment with it."}
+        {"t":"p","text":"**You can take your future seriously without occupying every available moment with it.**"}
       ]},
       {"t":"sub","h3":"3. Start with things you are already mildly interested in", "blocks": [
         {"t":"p","text":"People often underestimate the significance of what they voluntarily spend time doing."},
         {"t":"p","text":"Perhaps you are the person everyone calls when something needs fixing. Perhaps you frequently find yourself looking up the history of an obscure subject. You might enjoy explaining things to people, organising an event, writing music or building something that would have been considerably cheaper to buy."},
-        {"t":"p","text":"These activities are worth noticing, particularly when nobody expects you to do them."},
+        {"t":"p","text":"**These activities are worth noticing, particularly when nobody expects you to do them.**"},
         {"t":"p","text":"They can tell you something about how you like spending your time, which is information that career assessments and lists of your transferable skills may struggle to capture."},
         {"t":"p","text":"I would resist the temptation to immediately determine whether any of these interests could become a career."},
         {"t":"p","text":"If you enjoy fixing things, fix a few more things. If you like writing, write something you have no intention of publishing. If you are interested in working outdoors, find a way to experience more of it before deciding whether you need an entirely different profession."},
@@ -166,14 +166,14 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
         {"t":"p","text":"Organisational psychologist Herminia Ibarra’s research on professional identity describes how people adapt to new roles by trying out possible versions of themselves. [[9]](#ref-9)"},
         {"t":"p","text":"Rather than acquiring a complete understanding of who they want to become in advance, people can develop that understanding by experimenting, observing others and evaluating their experiences."},
         {"t":"p","text":"This has considerable practical value for someone contemplating a change in direction."},
-        {"t":"p","text":"You may have spent months wondering whether you would enjoy teaching. Delivering a single workshop could tell you more about your response to the work than another month of imagining it."},
+        {"t":"p","text":"You may have spent months wondering whether you would enjoy teaching. **Delivering a single workshop could tell you more about your response to the work than another month of imagining it.**"},
         {"t":"p","text":"You might discover that you particularly enjoy explaining difficult subjects but dislike managing a group. That distinction opens up different possibilities that you couldn’t necessarily have anticipated."},
         {"t":"p","text":"Small experiments also make it possible to discover that you don’t like something without having to explain away a major commitment. You can change your mind at relatively little cost."},
         {"t":"p","text":"The aim is to learn something about yourself that you couldn’t establish by sitting in front of your laptop."}
       ]},
       {"t":"sub","h3":"5. Leave some room for play", "blocks": [
         {"t":"p","text":"One phrase I find myself using quite often in conversations about self-discovery is *less noise, more play*."},
-        {"t":"p","text":"By play, I mean approaching something with sufficient curiosity that you are willing to engage with it before you know where it will lead."},
+        {"t":"p","text":"By play, I mean **approaching something with sufficient curiosity that you are willing to engage with it before you know where it will lead**."},
         {"t":"p","text":"This could involve learning something difficult. It could involve building a technically complicated project. It can require considerable concentration and effort."},
         {"t":"p","text":"What changes is the relationship with the activity. You become interested in what you are doing, rather than spending the entire time concerned with what doing it will achieve."},
         {"t":"p","text":"For people who think for a living, this distinction is particularly important. There is no need to abandon intellectual activities to rediscover enjoyment. Thinking itself can be immensely pleasurable when it is driven by curiosity."},
@@ -185,10 +185,10 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
     {"h2":"What if nothing interests you anymore?","id":"what-if-nothing-interests-you-anymore", "blocks": [
       {"t":"p","text":"Everything I have described so far assumes that you have some capacity for curiosity and enjoyment, even if it is difficult to access at the moment."},
       {"t":"p","text":"That assumption is worth examining."},
-      {"t":"p","text":"There is a difference between being bored with your work and finding that very little in your life gives you pleasure. If the things you previously enjoyed have become flat, including time with people you care about, hobbies, food or activities you normally look forward to, there may be other explanations."},
+      {"t":"p","text":"**There is a difference between being bored with your work and finding that very little in your life gives you pleasure.** If the things you previously enjoyed have become flat, including time with people you care about, hobbies, food or activities you normally look forward to, there may be other explanations."},
       {"t":"p","text":"Prolonged stress can leave you with very little energy for exploration. I have written separately about [high-functioning burnout](/high-functioning-burnout/), particularly the way professional functioning can continue even when someone is struggling considerably outside work."},
       {"t":"p","text":"[A persistent loss of interest or pleasure can also be associated with depression](/burnout-vs-stress-depression/). Physical health conditions, sleep difficulties and medication can affect how much energy or enjoyment someone experiences."},
-      {"t":"p","text":"If this has been happening most days for more than two weeks, especially alongside changes in sleep, appetite, mood or concentration, I would recommend speaking with a GP or another qualified healthcare professional. The [NHS guidance on depression symptoms](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/) is a useful starting point."},
+      {"t":"p","text":"If this has been happening most days for more than two weeks, especially alongside changes in sleep, appetite, mood or concentration, **I would recommend speaking with a GP or another qualified healthcare professional**. The [NHS guidance on depression symptoms](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/) is a useful starting point."},
       {"t":"p","text":"I would be cautious about interpreting a persistent inability to enjoy things as evidence that you have chosen the wrong career or need to find a bigger purpose."},
       {"t":"p","text":"Sometimes the person considering a complete reinvention of his life is making that assessment from a state of considerable exhaustion."},
       {"t":"p","text":"There will be opportunities to make those decisions when he is feeling better."}
