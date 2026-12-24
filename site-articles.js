@@ -13,7 +13,7 @@ window.SITE_ARTICLES = [{
   "h1": "What if therapy makes me less ambitious?",
   "deck": "For years, the anxiety that kept you awake at night helped you get things done. Lately, it’s mostly keeping you awake.",
   "category": "Guide",
-  "published": "2026-12-24T19:46:00+00:00",
+  "published": "2026-12-24T19:59:00+00:00",
   "publishedLabel": "December 2026",
   "readTime": "9 min read",
   "related": {

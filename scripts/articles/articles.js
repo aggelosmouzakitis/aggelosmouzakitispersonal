@@ -491,9 +491,9 @@ const ARTICLES = [
   {
     slug: 'what-if-therapy-makes-me-less-ambitious',
     brief: 'content/articles/what-if-therapy-makes-me-less-ambitious.md',
-    // Europe/Dublin is on GMT (+00:00). The build time, provisionally: at
-    // release, change this to the actual time and re-run the pipeline.
-    published: '2026-12-24T19:46:00+00:00',
+    // Europe/Dublin is on GMT (+00:00). The actual release: if the page goes
+    // live at another time, change this and re-run the pipeline.
+    published: '2026-12-24T19:59:00+00:00',
     // "Leave `dateModified` unset for this first publication": no
     // schemaModified either.
     modified: null,

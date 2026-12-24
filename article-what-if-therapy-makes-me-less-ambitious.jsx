@@ -17,7 +17,7 @@ window.SITE_ARTICLE_PAGES["what-if-therapy-makes-me-less-ambitious"] = {
   "description": "Afraid therapy will cost you your ambition? Why the pressure that used to get you moving can stop working, and how therapy and coaching can help.",
   "h1": "What if therapy makes me less ambitious?",
   "deck": "For years, the anxiety that kept you awake at night helped you get things done. Lately, it’s mostly keeping you awake.",
-  "meta": {"category":"Guide","published":"2026-12-24T19:46:00+00:00","publishedLabel":"December 2026","readTime":"9 min read"},
+  "meta": {"category":"Guide","published":"2026-12-24T19:59:00+00:00","publishedLabel":"December 2026","readTime":"9 min read"},
   "author": {"name":"Aggelos Mouzakitis","href":"/about/","image":"/img/aggelos-about.webp","width":840,"height":1050,"alt":"Aggelos Mouzakitis, psychotherapist and author","credential":"BACP-registered psychotherapist · MSc Integrative Counselling & Psychotherapy","background":"18+ years in tech, product and growth"},
   "toc": {"label":"On this page","items":[{"label":"I just want my old self back","id":"i-want-my-old-self-back"},{"label":"Why feeling better can sound like a bad deal","id":"fear-of-therapy"},{"label":"How much credit does the anxiety deserve?","id":"ambition-and-pressure"},{"label":"Why coaching can feel like the safer option","id":"why-coaching-appeals"},{"label":"What I’d want us to work on in therapy","id":"working-on-it"},{"label":"What gets you moving without the fear?","id":"what-keeps-you-going"},{"label":"Frequently asked questions","id":"frequently-asked-questions"},{"label":"References","id":"references"}]},
   "intro": [
