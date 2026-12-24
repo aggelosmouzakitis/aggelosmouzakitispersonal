@@ -105,7 +105,7 @@
 const ARTICLES = [
   {
     slug: 'work-anxiety',
-    contextLinks: [['Fear of being exposed as inadequate', '/imposter-syndrome-at-work/'], ['perfectionism develops around preventing criticism or embarrassment', '/perfectionism-at-work/']],
+    contextLinks: [['Fear of being exposed as inadequate', '/imposter-syndrome-at-work/'], ['perfectionism develops around preventing criticism or embarrassment', '/perfectionism-at-work/'], ['assuming that ambition itself is the problem', '/what-if-therapy-makes-me-less-ambitious/']],
     brief: 'content/articles/work-anxiety.md',
     published: '2026-10-01T22:04:00+01:00',
     modified: null,
@@ -339,7 +339,7 @@ const ARTICLES = [
   },
   {
     slug: 'perfectionism-at-work',
-    contextLinks: [['keep delivering while feeling progressively more exhausted and resentful', '/high-functioning-burnout/'], ['A senior engineer', '/therapy-for-software-engineers/']],
+    contextLinks: [['keep delivering while feeling progressively more exhausted and resentful', '/high-functioning-burnout/'], ['A senior engineer', '/therapy-for-software-engineers/'], ['abandon ambition', '/what-if-therapy-makes-me-less-ambitious/']],
     brief: 'content/articles/perfectionism-at-work.md',
     published: '2026-10-02T06:53:00+01:00',
     modified: null,
@@ -458,6 +458,7 @@ const ARTICLES = [
       ['problems associated with your working conditions', '/burnout-at-work/'],
       ['particularly when you have invested considerably in it', '/career-change-at-40/'],
       ['Therapy can be useful', '/considering-therapy/'],
+      ['motivating yourself through pressure', '/what-if-therapy-makes-me-less-ambitious/'],
     ],
     brief: 'content/articles/what-should-i-do-with-my-life.md',
     // The essay the manuscript links to was replaced by the guide its URL
@@ -484,6 +485,29 @@ const ARTICLES = [
     // body including the FAQ)"
     wordCount: ['headline', 'deck', 'body'],
     // "with the approved portrait as the author's image"
+    schemaImage: 'author',
+    links: {},
+  },
+  {
+    slug: 'what-if-therapy-makes-me-less-ambitious',
+    brief: 'content/articles/what-if-therapy-makes-me-less-ambitious.md',
+    // Europe/Dublin is on GMT (+00:00). The build time, provisionally: at
+    // release, change this to the actual time and re-run the pipeline.
+    published: '2026-12-24T19:46:00+00:00',
+    // "Leave `dateModified` unset for this first publication": no
+    // schemaModified either.
+    modified: null,
+    category: 'Guide',
+    readTime: '9 min read',
+    authorImage: '/img/aggelos-about.webp',
+    authorImageSize: [840, 1050],
+    related: { label: 'Achievement & Self-Worth', href: '/achievement-self-worth/' },
+    // Ordinary paragraphs only: no table, callout or notice.
+    callout: null,
+    // "the headline, deck and body including FAQ … the references and
+    // booking block out of that count"
+    wordCount: ['headline', 'deck', 'body'],
+    // "the author's portrait on the author node"
     schemaImage: 'author',
     links: {},
   },

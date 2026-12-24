@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "what-if-therapy-makes-me-less-ambitious",
+  "url": "/what-if-therapy-makes-me-less-ambitious/",
+  "h1": "What if therapy makes me less ambitious?",
+  "deck": "For years, the anxiety that kept you awake at night helped you get things done. Lately, it’s mostly keeping you awake.",
+  "category": "Guide",
+  "published": "2026-12-24T19:46:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "9 min read",
+  "related": {
+    "label": "Achievement & Self-Worth",
+    "href": "/achievement-self-worth/"
+  }
+}, {
   "id": "what-should-i-do-with-my-life",
   "url": "/what-should-i-do-with-my-life/",
   "h1": "What Should I Do With My Life? When Thinking Harder Isn’t Helping",

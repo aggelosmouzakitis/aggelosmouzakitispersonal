@@ -83,7 +83,7 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
         {"t":"p","text":"Over time, his relationship with achievement may change. Financial security might become less urgent. His priorities may shift as he gets older. He may become exhausted by the amount of pressure he has been putting himself under."},
         {"t":"p","text":"**What he experiences as a loss of ambition could partly be a change in what motivates him.**"},
         {"t":"p","text":"I’ve explored a version of this in a conversation about fear-driven ambition, particularly how difficult it can be to separate the enjoyment of building something from the insecurity that originally drove us to build it."},
-        {"t":"p","text":"If you have spent years motivating yourself through pressure, it can take time to learn what motivates you in its absence. Increasing the pressure again may produce a temporary burst of activity, without bringing back much of the enjoyment you remember."}
+        {"t":"p","text":"If you have spent years [motivating yourself through pressure](/what-if-therapy-makes-me-less-ambitious/), it can take time to learn what motivates you in its absence. Increasing the pressure again may produce a temporary burst of activity, without bringing back much of the enjoyment you remember."}
       ]}
     ]},
     {"h2":"Why doing nothing feels irresponsible","id":"why-doing-nothing-feels-irresponsible", "blocks": [

@@ -276,7 +276,7 @@ window.SITE_ARTICLE_PAGES["perfectionism-at-work"] = {
       "h3": "Is perfectionism always bad for your work?",
       "blocks": [{
         "t": "p",
-        "text": "Its effects vary. Research distinguishes striving for demanding standards from concerns about mistakes and judgement, and the two can occur together. Evaluate the actual consequences: whether the work meets its purpose, whether extra effort improves it and whether the approach is sustainable. A careful method can remain useful even while repeated revisions, delayed feedback or difficulty recovering need attention. There is no requirement to abandon ambition to investigate those costs."
+        "text": "Its effects vary. Research distinguishes striving for demanding standards from concerns about mistakes and judgement, and the two can occur together. Evaluate the actual consequences: whether the work meets its purpose, whether extra effort improves it and whether the approach is sustainable. A careful method can remain useful even while repeated revisions, delayed feedback or difficulty recovering need attention. There is no requirement to [abandon ambition](/what-if-therapy-makes-me-less-ambitious/) to investigate those costs."
       }]
     }, {
       "t": "sub",
