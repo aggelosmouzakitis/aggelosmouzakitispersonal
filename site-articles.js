@@ -13,7 +13,7 @@ window.SITE_ARTICLES = [{
   "h1": "Why it feels irresponsible to stop worrying about the future",
   "deck": "An hour of watching predictions about AI leaves you more worried about your job. Somehow, you also feel a little better for having spent the hour doing something about it.",
   "category": "Guide",
-  "published": "2026-12-25T13:11:00+00:00",
+  "published": "2026-12-25T13:16:00+00:00",
   "publishedLabel": "December 2026",
   "readTime": "13 min read",
   "related": {
