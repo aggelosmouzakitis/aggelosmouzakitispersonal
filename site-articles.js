@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "worrying-about-the-future",
+  "url": "/worrying-about-the-future/",
+  "h1": "Why it feels irresponsible to stop worrying about the future",
+  "deck": "An hour of watching predictions about AI leaves you more worried about your job. Somehow, you also feel a little better for having spent the hour doing something about it.",
+  "category": "Guide",
+  "published": "2026-12-25T13:11:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "13 min read",
+  "related": {
+    "label": "Anxiety & Overthinking",
+    "href": "/anxiety-overthinking/"
+  }
+}, {
   "id": "what-if-therapy-makes-me-less-ambitious",
   "url": "/what-if-therapy-makes-me-less-ambitious/",
   "h1": "What if therapy makes me less ambitious?",

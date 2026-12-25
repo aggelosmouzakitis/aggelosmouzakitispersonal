@@ -229,7 +229,7 @@ window.SITE_ARTICLE_PAGES["work-anxiety"] = {
         "text": "For a Monday-to-Friday worker, Sunday brings the next working day close enough to anticipate. A difficult meeting, unfinished task or return to a hostile environment may begin occupying attention before anything has happened. The same pattern can occur before a shift or after annual leave; the calendar day is incidental."
       }, {
         "t": "p",
-        "text": "Checking the inbox may feel like preparation. Sometimes it is. If it produces another hour of imagined conversations without changing Monday’s plan, it has also extended work into the weekend. Notice whether a short preparation period leaves you able to stop, or becomes an attempt to remove every uncertainty about the week."
+        "text": "Checking the inbox may feel like preparation. Sometimes it is. If it produces another hour of imagined conversations without changing Monday’s plan, it has also extended work into the weekend. Notice whether a short preparation period leaves you able to stop, or becomes [an attempt to remove every uncertainty about the week](/worrying-about-the-future/)."
       }]
     }]
   }, {

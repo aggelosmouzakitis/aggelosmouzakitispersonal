@@ -200,7 +200,7 @@ window.SITE_ARTICLE_PAGES["career-change-anxiety"] = {
       "text": "**If the plan cannot cover essential costs without relying on an untested best-case outcome, it needs changing.** Saving first, using existing skills in an adjacent role or postponing expensive training may be sensible conclusions."
     }, {
       "t": "p",
-      "text": "Other fears demand an impossible guarantee: that you will never miss the old career or feel embarrassed while learning. Test what can be tested, then identify the uncertainty that remains. You can still decide against the move because its trade-offs exceed what you are willing to accept."
+      "text": "Other fears demand [an impossible guarantee](/worrying-about-the-future/): that you will never miss the old career or feel embarrassed while learning. Test what can be tested, then identify the uncertainty that remains. You can still decide against the move because its trade-offs exceed what you are willing to accept."
     }, {
       "t": "p",
       "text": "In [a Reddit discussion about accepting lower pay](https://www.reddit.com/r/careerguidance/comments/1jvligx/have_you_ever_taken_a_big_pay_cut_for_better/), contributors described both improved working lives and increased financial strain. These are individual accounts, not representative outcome data. They illustrate why “take the pay cut for your wellbeing” cannot be universal advice."

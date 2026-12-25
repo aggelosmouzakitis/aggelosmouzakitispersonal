@@ -105,7 +105,7 @@
 const ARTICLES = [
   {
     slug: 'work-anxiety',
-    contextLinks: [['Fear of being exposed as inadequate', '/imposter-syndrome-at-work/'], ['perfectionism develops around preventing criticism or embarrassment', '/perfectionism-at-work/'], ['assuming that ambition itself is the problem', '/what-if-therapy-makes-me-less-ambitious/']],
+    contextLinks: [['Fear of being exposed as inadequate', '/imposter-syndrome-at-work/'], ['perfectionism develops around preventing criticism or embarrassment', '/perfectionism-at-work/'], ['assuming that ambition itself is the problem', '/what-if-therapy-makes-me-less-ambitious/'], ['an attempt to remove every uncertainty about the week', '/worrying-about-the-future/']],
     brief: 'content/articles/work-anxiety.md',
     published: '2026-10-01T22:04:00+01:00',
     modified: null,
@@ -195,7 +195,7 @@ const ARTICLES = [
   },
   {
     slug: 'cant-switch-off-from-work',
-    contextLinks: [['Therapy can help when checking and rumination repeatedly affect sleep or relationships', '/executive-burnout-therapy/'], ['Founders', '/therapy-for-founders/'], ['on-call work', '/therapy-for-software-engineers/']],
+    contextLinks: [['Therapy can help when checking and rumination repeatedly affect sleep or relationships', '/executive-burnout-therapy/'], ['Founders', '/therapy-for-founders/'], ['on-call work', '/therapy-for-software-engineers/'], ['your response to uncertainty', '/worrying-about-the-future/']],
     brief: 'content/articles/cant-switch-off-from-work.md',
     published: '2026-10-01T22:57:00+01:00',
     modified: null,
@@ -253,7 +253,8 @@ const ARTICLES = [
   {
     slug: 'career-change-anxiety',
     contextLinks: [['An adjacent move may preserve more experience than retraining for a completely different occupation', '/career-change-at-40/'],
-      ['asking the figures to guarantee that you will enjoy the new work', '/what-should-i-do-with-my-life/']],
+      ['asking the figures to guarantee that you will enjoy the new work', '/what-should-i-do-with-my-life/'],
+      ['an impossible guarantee', '/worrying-about-the-future/']],
     brief: 'content/articles/career-change-anxiety.md',
     published: '2026-10-01T23:20:00+01:00',
     modified: null,
@@ -459,6 +460,7 @@ const ARTICLES = [
       ['particularly when you have invested considerably in it', '/career-change-at-40/'],
       ['Therapy can be useful', '/considering-therapy/'],
       ['motivating yourself through pressure', '/what-if-therapy-makes-me-less-ambitious/'],
+      ['feeling that he is taking responsibility for his future', '/worrying-about-the-future/'],
     ],
     brief: 'content/articles/what-should-i-do-with-my-life.md',
     // The essay the manuscript links to was replaced by the guide its URL
@@ -508,6 +510,28 @@ const ARTICLES = [
     // booking block out of that count"
     wordCount: ['headline', 'deck', 'body'],
     // "the author's portrait on the author node"
+    schemaImage: 'author',
+    links: {},
+  },
+  {
+    slug: 'worrying-about-the-future',
+    brief: 'content/articles/worrying-about-the-future.md',
+    // Europe/Dublin is on GMT (+00:00). The build time, provisionally: at
+    // release, change this to the actual time and re-run the pipeline.
+    published: '2026-12-25T13:11:00+00:00',
+    // "Omit dateModified … on first publication": no schemaModified either.
+    modified: null,
+    category: 'Guide',
+    readTime: '13 min read',
+    authorImage: '/img/aggelos-about.webp',
+    authorImageSize: [840, 1050],
+    related: { label: 'Anxiety & Overthinking', href: '/anxiety-overthinking/' },
+    // Ordinary paragraphs only: no table, callout or notice.
+    callout: null,
+    // "Count the headline, deck and body including FAQ. Exclude the
+    // contents, references and invitation."
+    wordCount: ['headline', 'deck', 'body'],
+    // "Keep the author portrait on the Person node"
     schemaImage: 'author',
     links: {},
   },

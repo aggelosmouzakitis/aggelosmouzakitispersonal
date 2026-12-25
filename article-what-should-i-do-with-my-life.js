@@ -178,7 +178,7 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
         "text": "Research by psychologist Edward Watkins also distinguishes between forms of repetitive thinking that are constructive and those that can become counterproductive. The context matters, as does whether the person is thinking in abstract, evaluative terms or attending to more concrete aspects of an experience. [[2]](#ref-2)"
       }, {
         "t": "p",
-        "text": "**I’m generally interested in what a person gets from continuing to think.** If another hour of analysis will produce information needed for a decision, that is probably a worthwhile hour. If its main benefit is that he gets to spend another hour feeling that he is taking responsibility for his future, we have something else to look at."
+        "text": "**I’m generally interested in what a person gets from continuing to think.** If another hour of analysis will produce information needed for a decision, that is probably a worthwhile hour. If its main benefit is that he gets to spend another hour [feeling that he is taking responsibility for his future](/worrying-about-the-future/), we have something else to look at."
       }]
     }]
   }, {

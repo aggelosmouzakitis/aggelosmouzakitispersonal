@@ -141,7 +141,7 @@ window.SITE_ARTICLE_PAGES["cant-switch-off-from-work"] = {
       "text": "[Research reported by Lehigh University](https://news.lehigh.edu/the-negative-impact-of-after-hours-work-email) linked organisational expectations about after-hours email with difficulty detaching, beyond the time people actually spent emailing. Availability can occupy your attention even while the phone stays silent."
     }, {
       "t": "p",
-      "text": "Look at what happens after you check. Did you find something actionable? Or did you feel briefly calmer, then need to check again? The second pattern suggests checking may be providing reassurance rather than resolving work. Boundaries remain useful, but agreement about availability and your response to uncertainty may need attention alongside them."
+      "text": "Look at what happens after you check. Did you find something actionable? Or did you feel briefly calmer, then need to check again? The second pattern suggests checking may be providing reassurance rather than resolving work. Boundaries remain useful, but agreement about availability and [your response to uncertainty](/worrying-about-the-future/) may need attention alongside them."
     }]
   }, {
     "h2": "Responsibility makes switching off harder",
