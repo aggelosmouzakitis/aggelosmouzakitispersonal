@@ -13,7 +13,7 @@ window.SITE_ARTICLES = [{
   "h1": "Why do I get the Sunday scaries when Monday usually goes fine?",
   "deck": "At five on Sunday afternoon you’d happily take a pay cut to have tomorrow off. By ten on Monday morning you’re having a coffee with a colleague, wondering what on earth was wrong with you yesterday.",
   "category": "Guide",
-  "published": "2026-12-26T20:22:00+00:00",
+  "published": "2026-12-26T20:26:00+00:00",
   "publishedLabel": "December 2026",
   "readTime": "13 min read",
   "related": {

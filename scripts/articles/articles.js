@@ -560,9 +560,9 @@ const ARTICLES = [
   {
     slug: 'sunday-scaries',
     brief: 'content/articles/sunday-scaries.md',
-    // Europe/Dublin is on GMT (+00:00). The build time, provisionally: at
-    // release, change this to the actual time and re-run the pipeline.
-    published: '2026-12-26T20:22:00+00:00',
+    // Europe/Dublin is on GMT (+00:00). The actual release: if the page goes
+    // live at another time, change this and re-run the pipeline.
+    published: '2026-12-26T20:26:00+00:00',
     // "Omit `dateModified` on first publication": no schemaModified either.
     modified: null,
     category: 'Guide',

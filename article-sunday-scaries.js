@@ -19,7 +19,7 @@ window.SITE_ARTICLE_PAGES["sunday-scaries"] = {
   "deck": "At five on Sunday afternoon you’d happily take a pay cut to have tomorrow off. By ten on Monday morning you’re having a coffee with a colleague, wondering what on earth was wrong with you yesterday.",
   "meta": {
     "category": "Guide",
-    "published": "2026-12-26T20:22:00+00:00",
+    "published": "2026-12-26T20:26:00+00:00",
     "publishedLabel": "December 2026",
     "readTime": "13 min read"
   },
