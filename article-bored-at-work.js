@@ -19,7 +19,7 @@ window.SITE_ARTICLE_PAGES["bored-at-work"] = {
   "deck": "For two years you kept telling your boss you needed another two people. You got them. Between them they’ve taken about half the work off your hands, including most of the bits you liked.",
   "meta": {
     "category": "Article",
-    "published": "2026-12-26T21:21:00+00:00",
+    "published": "2026-12-26T21:26:00+00:00",
     "publishedLabel": "December 2026",
     "readTime": "13 min read"
   },
