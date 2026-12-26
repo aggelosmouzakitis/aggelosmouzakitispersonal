@@ -4,7 +4,7 @@ URL: `/i-hate-my-job-but-it-pays-well/`
 
 Title tag: `I hate my job but it pays well. Is leaving worth it?`
 
-Meta description: `A therapist walks through a £400 monthly pay cut, when to wait for shares to vest and how to check if a new job will give you your weekends back.`
+Meta description: `Would you take home £600 less a month to get your weekends back? See how travel costs, share vesting and childcare change what leaving is worth.`
 
 H1: `I hate my job but it pays well. What would make leaving worth it?`
 
@@ -283,6 +283,10 @@ Use the hidden accessible caption `Dan’s monthly budget under each job offer`.
 - Copy: `If you’ve done the sums and you still find yourself going round in circles, we can spend 30 minutes talking through the decision and see whether I can help.`
 - Button label: `Book a free chat`.
 - Destination: `/contact/`.
+
+### December 2026 revision
+
+December 2026 SEO pass (approved targeted copy change): the Part 1 meta description now matches the worked example (£600 less take-home pay, travel costs, share vesting and childcare). The article itself is unchanged.
 
 ## PART 4 — QA
 

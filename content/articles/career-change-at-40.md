@@ -7,7 +7,7 @@ H1: `Career Change at 40: What Makes Starting Again So Difficult`
 Primary query: `career change at 40`  
 Search intent: Assess whether changing careers in your 40s is feasible and desirable; understand financial commitments, loss of seniority and identity, transferable experience, retraining and alternatives to a complete restart.  
 Article type: Research-informed evergreen midlife career decision guide.  
-Estimated reading time: 14 minutes.
+Estimated reading time: 16 minutes.
 
 ## PART 2 — ARTICLE
 
@@ -63,6 +63,18 @@ You remember the exams, the difficult first job and the years before anyone took
 
 Distinguish time already spent from assets you still possess. Years cannot be recovered by staying. A qualification, established client base or credible route to a better role may still have future value. Compare the options using what each could provide from this point onwards.
 
+That comparison is easier with a particular person in mind. Imagine you're 42 and head of engineering at a payments company. You still like the work: you can look at one diagram and tell which part of the system will fall over during the Christmas peak. What you dislike is the role the work now comes in. Most of the day goes on meetings, the annual budget round takes a month and you're the escalation point whenever two teams disagree. When you picture leaving, you picture leaving all of it, the twenty years included.
+
+Those years can tell you which parts of the work you still want. They don't oblige you to keep the role. Three options deserve a proper comparison, and each can be tested in a way you can undo.
+
+**A lateral move** keeps your level and changes the shape of the job: a principal engineer track instead of management, or a similar role at a company where it is more clearly defined. Before resigning, ask two people who hold the target role to describe their last week in detail, and ask your employer whether an internal route exists. If it does, agree a fixed trial period with a way back. If the new role's week contains the same meetings under a different title, the problem is the level of responsibility rather than the employer, and moving sideways won't solve it.
+
+**A smaller remit** keeps the employer and gives up part of the role. You might hand one team to another manager, step out of the budget process or move from head of engineering to leading a single team. Agree the reduction for three months, with a named person taking on what you give up and a date to review it. If the remaining work feels like the job you used to enjoy, the change you need may be scope rather than profession. If you still dread Monday with half the meetings gone, the problem is more likely to be the work itself, or something outside work.
+
+**A different profession** changes the work as well as the role. Suppose it's teaching, which you've thought about since your twenties. Shadow a teacher for a few days, help run a coding club or take a short course before a long one, as described in [testing the identity before buying the new life](#test-the-new-career). If the ordinary week, marking included, still appeals once you've seen it, the case for retraining is much stronger than a prospectus can make it. If what you missed most that week was the technical problem, you've learnt that for the price of a few days' leave.
+
+Run the trials roughly in order of cost, and decide beforehand which result would make you stop. The years you've already spent then become evidence about what you want next, rather than a debt you have to keep servicing.
+
 You can recognise that the earlier path was worthwhile and still question its next stage. That recognition may take longer than completing the practical comparison. The guide to [career change anxiety](/career-change-anxiety/) explores how fear of regret and uncertainty can keep a decision open after the useful research has been done.
 
 ## Watching younger people become more advanced than you
@@ -112,19 +124,17 @@ Try something that brings you into contact with the work and the people doing it
 
 An operations manager might investigate implementation work in a business serving the industry they already know. A technical specialist could explore a different sector before abandoning technical work. Such moves may change important parts of the working day while keeping experience relevant.
 
-Assess the bridge against the problem you want to solve. Which tasks and conditions would change? Which demands would remain? A move into consulting could use your expertise while introducing sales pressure and uncertain income. A different title can leave the same expectation of permanent availability intact.
-
-Test the proposal with people who hire for that role. Establish where your experience would support entry, what evidence is missing and whether the working conditions fit. [Professional coaching](/professional-coaching/) can help structure this comparison; a mentor in the target field can provide a practical view of the work.
+Assess the bridge against the problem you want to solve, as with [the lateral move described earlier](#years-spent-building-a-career). Which tasks and conditions would change? Which demands would remain? A move into consulting could use your expertise while introducing sales pressure and uncertain income. A different title can leave the same expectation of permanent availability intact. [Professional coaching](/professional-coaching/) can help structure this comparison; a mentor in the target field can provide a practical view of the work.
 
 Sometimes the desired profession requires substantial training and an entry-level period. A bridge is useful when it offers something you want and reduces a meaningful risk. Its familiarity alone cannot make it the right destination. Set a review point if you intend it as a step towards something else.
 
 ## When staying and redesigning your existing career makes more sense
 
-You still enjoy solving the technical problem, but your promotion has filled the week with staffing disputes. Or you like the work until another evening disappears into an avoidable emergency. Investigate whether different responsibilities or a better-run employer could provide enough of the change you need.
+Sometimes the trial that changes the decision is the smallest one. A [smaller remit](#years-spent-building-a-career) gives you back the part of the job you enjoyed, or you find you like the work until another evening disappears into an avoidable emergency. Investigate whether different responsibilities or a better-run employer could provide enough of the change you need.
 
 In a [Reddit discussion about changing careers at 40](https://www.reddit.com/r/careerchange/comments/1w31cof/has_anyone_changed_careers_at_40/), an operations manager described working around 70 hours despite a role paid on a 40-hour basis. Later, they said they wanted their evenings back. This is one person's account, not representative evidence. It illustrates how “another career” can initially stand in for a more specific need.
 
-Consider an internal move, returning to specialist work, reducing scope or changing employers. Make the proposed improvement observable: who owns the work removed from your role, what becomes the priority and how availability changes. Persistent [difficulty switching off](/cant-switch-off-from-work/) may need both clearer responsibility and examination of your own checking habits.
+Whichever version you try, make the proposed improvement observable: who owns the work removed from your role, what becomes the priority and how availability changes. Persistent [difficulty switching off](/cant-switch-off-from-work/) may need both clearer responsibility and examination of your own checking habits.
 
 Redesign has limits when management refuses meaningful changes or the profession's core demands remain unsuitable. The guide to [whether to quit a job that causes anxiety](/my-job-gives-me-anxiety-should-i-quit/) considers testing improvements and planning an exit. Staying makes more sense when it produces an acceptable working life, rather than continually renewing a promise of improvement.
 
@@ -179,7 +189,7 @@ I work with people whose career decisions have become difficult to separate from
 ### Article header
 
 - Category: `Guide`. Display the site's established article date treatment using the actual publication date. Add an updated date only after a substantive editorial update.
-- Display `14 min read`. Recalculate from visible editorial copy if that copy is subsequently revised; exclude implementation notes, QA and interface labels.
+- Display `16 min read` (recalculated after the December 2026 revision). Recalculate from visible editorial copy if that copy is subsequently revised; exclude implementation notes, QA and interface labels.
 - Use the title tag, meta description, H1 and canonical path from Part 1. Absolute canonical: `https://aggelosmouzakitis.com/career-change-at-40/`.
 - The deck is the first paragraph after the H1, beginning “Changing careers in your 40s can mean giving up things you genuinely value.” Treat it as the standfirst, rather than a second heading.
 - Insert the author block and TOC after the deck and before the opening paragraph beginning “You find a course that could lead somewhere different.” Keep the introduction immediately accessible after these elements.
@@ -226,7 +236,7 @@ Keep the TOC in normal document flow and expanded on mobile. Allow anchor target
 - The £10,000 reserve is excluded before subtracting the £5,000 upfront costs. The remaining £15,000 covers a £1,000 monthly shortfall for 15 months, or a £2,000 shortfall for 7.5 months. These are illustrative calculations, not a recommended reserve or recovery timetable. Do not turn them into a financial calculator or promise.
 - Keep the Reddit example in its ordinary paragraph, including the statement that it is one person's account. Do not style it as a testimonial, representative statistic or clinical evidence.
 - Keep the midlife research and Ibarra study limitations in their respective paragraphs. The article contains no diagnostic quiz, invented burnout physiology or claim that retraining guarantees employment.
-- Preserve the two bold decision statements in the body. Avoid adding bold to every paragraph or converting ordinary prose into cards, pull quotes or coloured callouts.
+- Preserve the two bold decision statements in the body and the three bold option names (lateral move, smaller remit, different profession) in the years-spent section. Avoid adding bold to every paragraph or converting ordinary prose into cards, pull quotes or coloured callouts.
 - Keep the GP guidance as ordinary article text with its NHS link; do not add an unrelated safety banner.
 - Use the established long-form reading column, typography and heading spacing. The brief requires 11 substantive H2 sections, so do not merge them to meet a generic section-length preference.
 - Resolve every internal link before release. Companion article links use the exact approved paths from the content series: `/burnout-at-work/`, `/career-change-anxiety/`, `/cant-switch-off-from-work/` and `/my-job-gives-me-anxiety-should-i-quit/`. Coordinate their publication if needed. Preserve their contextual anchor wording rather than silently replacing them with unrelated services.
@@ -270,7 +280,9 @@ Do not add `FAQPage` solely for Google rich results. Google's [Search documentat
 
 ### Fidelity instruction
 
-The article Markdown is the editorial source of truth. Claude Code must preserve wording, paragraph boundaries, heading hierarchy, bold emphasis, links, lists, the financial table, FAQ wording, reference content and CTA wording. Claude Code handles implementation and styling, not editorial rewriting. Add only the header, author block, TOC and technical behaviour specified here and in Long-form styling direction.
+The article Markdown is the editorial source of truth. Claude Code must preserve wording, paragraph boundaries, heading hierarchy, bold emphasis, links, lists, the financial table, FAQ wording, reference content and CTA wording. December 2026 revision (approved targeted copy change): the years-spent section now follows one hypothetical senior employee through three options, each with a reversible trial and the result that would change the decision; the bridge and redesign sections were shortened to avoid repeating that advice. Anchors are unchanged.
+
+Claude Code handles implementation and styling, not editorial rewriting. Add only the header, author block, TOC and technical behaviour specified here and in Long-form styling direction.
 
 ## PART 4 — IMPLEMENTATION QA
 

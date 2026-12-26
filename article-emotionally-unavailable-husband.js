@@ -270,7 +270,7 @@ window.SITE_ARTICLE_PAGES["emotionally-unavailable-husband"] = {
       "text": "Several explanations may fit:"
     }, {
       "t": "ul",
-      "items": ["**Help threatens his sense of competence.** He believes he should manage the problem himself, especially if others depend on him.", "**The language misses his experience.** He recognises “I hate my job” more readily than “I need emotional support”.", "**Therapy sounds like another performance demand.** If he imagines being repeatedly asked to name feelings he cannot identify, another appointment may sound exhausting.", "**The process is unclear.** He wants to know what happens, what it costs and how usefulness will be reviewed.", "**Previous therapy was a poor fit.** It may have felt passive, culturally mismatched or inattentive to the problem he brought."]
+      "items": ["**Help threatens his sense of competence.** He believes he should manage the problem himself, especially if others depend on him.", "**The language misses his experience.** He recognises “I hate my job” more readily than “I need emotional support”.", "**Therapy sounds like another performance demand.** If he imagines being repeatedly asked to name feelings he cannot identify, another appointment may sound exhausting.", "**The process is unclear.** He wants to know what happens, what it costs and how usefulness will be reviewed.", "**Previous therapy was a poor fit.** [It may have felt passive, culturally mismatched or inattentive to the problem he brought](/therapy-not-working/)."]
     }, {
       "t": "p",
       "text": "Cost, privacy and available time also matter. Asking what puts him off is more informative than deciding that refusal proves shame or unwillingness to care."

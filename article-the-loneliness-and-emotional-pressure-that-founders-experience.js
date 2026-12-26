@@ -66,7 +66,7 @@ window.SITE_ARTICLE_PAGES["the-loneliness-and-emotional-pressure-that-founders-e
       "text": "Friends are similar. They care, they want to be supportive, but their advice comes from a fundamentally different context. They don’t understand why the founder can’t just “set better boundaries” or “learn to say no” or “not take things so personally.” They’re trying to help, but the help is based on a misunderstanding of what the problem actually is."
     }, {
       "t": "p",
-      "text": "Even psychologists often miss this. Many founders are highly intellectual people who’ve already read the mainstream psychology literature, who understand cognitive behavioral techniques and stress management frameworks, who know the theory but need something else entirely."
+      "text": "Even psychologists often miss this. Many founders are highly intellectual people who’ve already read the mainstream psychology literature, who understand cognitive behavioral techniques and stress management frameworks, who [know the theory but need something else entirely](/too-self-aware-for-therapy/)."
     }, {
       "t": "p",
       "text": "What they need is someone who understands the specific constraints of their situation. Someone who gets that the problem isn’t that they have poor coping skills or need better self-regulation, but that they’re operating in a fundamentally different kind of environment than most people, one where normal advice doesn’t apply because the structural conditions are different."

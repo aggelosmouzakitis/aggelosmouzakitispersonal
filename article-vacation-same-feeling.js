@@ -36,7 +36,7 @@ window.SITE_ARTICLE_PAGES["vacation-same-feeling"] = {
   "toc": null,
   "intro": [{
     "t": "p",
-    "text": "The standard advice is to rest. Take time off. Disconnect. Get some perspective. You probably followed it. Maybe you even took a real holiday — no laptop, limited phone, the whole thing. And within two weeks of being back, the same weight returned. The same flatness. The same low-grade dread when Sunday evening arrives."
+    "text": "The standard advice is to rest. Take time off. Disconnect. Get some perspective. You probably followed it. Maybe you even took a real holiday — no laptop, limited phone, the whole thing. And within two weeks of being back, the same weight returned. The same flatness. The same [low-grade dread when Sunday evening arrives](/sunday-scaries/)."
   }, {
     "t": "p",
     "text": "This is the part no one really explains: that’s not a sign you didn’t rest enough. It’s a sign the problem isn’t the workload."

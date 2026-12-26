@@ -120,7 +120,7 @@ window.SITE_ARTICLE_PAGES["career-change-anxiety"] = {
     "id": "do-you-hate-your-job-your-company-or-your-actual-career",
     "blocks": [{
       "t": "p",
-      "text": "A manager who humiliates people can make an entire profession feel intolerable. So can a promotion that replaces work you enjoyed with work you dislike. Before funding a new qualification, identify which part of your working week you are trying to change."
+      "text": "A manager who humiliates people can make an entire profession feel intolerable. So can [a promotion that replaces work you enjoyed with work you dislike](/bored-at-work/). Before funding a new qualification, identify which part of your working week you are trying to change."
     }, {
       "t": "table",
       "head": ["Possible source of dissatisfaction", "What it might look like", "What would help you investigate it?"],
@@ -203,7 +203,7 @@ window.SITE_ARTICLE_PAGES["career-change-anxiety"] = {
       "text": "Other fears demand [an impossible guarantee](/worrying-about-the-future/): that you will never miss the old career or feel embarrassed while learning. Test what can be tested, then identify the uncertainty that remains. You can still decide against the move because its trade-offs exceed what you are willing to accept."
     }, {
       "t": "p",
-      "text": "In [a Reddit discussion about accepting lower pay](https://www.reddit.com/r/careerguidance/comments/1jvligx/have_you_ever_taken_a_big_pay_cut_for_better/), contributors described both improved working lives and increased financial strain. These are individual accounts, not representative outcome data. They illustrate why “take the pay cut for your wellbeing” cannot be universal advice."
+      "text": "In [a Reddit discussion about accepting lower pay](https://www.reddit.com/r/careerguidance/comments/1jvligx/have_you_ever_taken_a_big_pay_cut_for_better/), contributors described both improved working lives and increased financial strain. These are individual accounts, not representative outcome data. They illustrate why “[take the pay cut for your wellbeing](/i-hate-my-job-but-it-pays-well/)” cannot be universal advice."
     }]
   }, {
     "h2": "Test the new career before making the irreversible move",

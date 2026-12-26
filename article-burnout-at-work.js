@@ -21,7 +21,9 @@ window.SITE_ARTICLE_PAGES["burnout-at-work"] = {
     "category": "Guide",
     "published": "2026-10-01T22:26:00+01:00",
     "publishedLabel": "October 2026",
-    "readTime": "15 min read"
+    "readTime": "19 min read",
+    "modified": "2026-12-26T23:00:00+00:00",
+    "modifiedLabel": "December 2026"
   },
   "author": {
     "name": "Aggelos Mouzakitis",
@@ -60,7 +62,7 @@ window.SITE_ARTICLE_PAGES["burnout-at-work"] = {
       "label": "What burnout recovery actually involves",
       "id": "what-burnout-recovery-involves"
     }, {
-      "label": "How long does burnout recovery take?",
+      "label": "How long does it take to recover from burnout?",
       "id": "how-long-burnout-recovery-takes"
     }, {
       "label": "Burnout, anxiety and depression can overlap",
@@ -134,7 +136,7 @@ window.SITE_ARTICLE_PAGES["burnout-at-work"] = {
       "h3": "Concentration, sleep and irritability",
       "blocks": [{
         "t": "p",
-        "text": "Rereading the same paragraph, lying awake over tomorrow’s work or answering your partner impatiently can accompany burnout. The [Society of Occupational Medicine’s guidance](https://www.som.org.uk/sites/som.org.uk/files/Burnout_in_healthcare_risk_factors_and_solutions_July2023.pdf) describes cognitive and behavioural changes alongside exhaustion. These symptoms are not specific to burnout, and there is no dependable order in which they must appear."
+        "text": "Rereading the same paragraph, lying awake over tomorrow’s work or [answering your partner impatiently](/why-do-i-snap-at-my-partner/) can accompany burnout. The [Society of Occupational Medicine’s guidance](https://www.som.org.uk/sites/som.org.uk/files/Burnout_in_healthcare_risk_factors_and_solutions_July2023.pdf) describes cognitive and behavioural changes alongside exhaustion. These symptoms are not specific to burnout, and there is no dependable order in which they must appear."
       }, {
         "t": "p",
         "text": "When [work is affecting your relationship](/work-affecting-relationship/), the effects at home deserve attention even if your manager has noticed nothing."
@@ -308,24 +310,76 @@ window.SITE_ARTICLE_PAGES["burnout-at-work"] = {
       "h3": "Plan re-entry where appropriate",
       "blocks": [{
         "t": "p",
-        "text": "After absence, agree duties as well as hours. [Acas guidance on phased returns](https://www.acas.org.uk/returning-to-work-after-absence/phased-return-to-work) includes lighter workloads and different work, with regular review."
-      }, {
-        "t": "p",
-        "text": "Burnout-specific return-to-work research remains limited. A [2023 systematic review](https://pubmed.ncbi.nlm.nih.gov/37500536/) found only eight eligible studies and could not draw firm conclusions about effectiveness. Plan with relevant professionals and your employer where possible, and review how the arrangement affects functioning. One better day is insufficient evidence that the previous workload is manageable again."
+        "text": "After absence, agree duties as well as hours, and decide in advance how you will judge whether the arrangement is working. Plan with relevant professionals and your employer where possible. The next section [follows one return to work through each stage](#how-long-burnout-recovery-takes), including what the research on return-to-work support can and cannot tell you. One better day is insufficient evidence that the previous workload is manageable again."
       }]
     }]
   }, {
-    "h2": "How long does burnout recovery take?",
+    "h2": "How long does it take to recover from burnout?",
     "id": "how-long-burnout-recovery-takes",
     "blocks": [{
       "t": "p",
-      "text": "There is no reliable timetable that can be assigned from an online symptom list. Severity matters, as do ongoing demands, sleep, other health conditions and whether anything changes at work. Studies also differ in what they call recovery: lower questionnaire scores, returning to work and feeling well enough for ordinary life are different outcomes."
+      "text": "Usually longer than a fortnight’s holiday, and rarely on a date anyone can honestly promise in advance. Some people notice real improvement within weeks of the pressure easing. Others, particularly after months of severe exhaustion or with depression alongside it, take many months to feel like themselves again. A fixed timeline is unreliable because recovery depends less on the calendar than on what changes: how depleted you became, whether sleep and other health problems improve, and whether the job you go back to is the one that wore you down."
     }, {
       "t": "p",
-      "text": "Assess progress against concrete changes. You may be sleeping more consistently or completing routine work without an evening of catching up. Notice whether you have more capacity outside work, too."
+      "text": "Studies also measure different things. Lower questionnaire scores, returning to work and feeling well enough for ordinary life are different outcomes, and they don’t always arrive together. A [2023 systematic review of return-to-work support for people signed off with burnout](https://pubmed.ncbi.nlm.nih.gov/37500536/) found only eight eligible studies. In the one study that changed the workplace rather than only supporting the individual, 89% of people had returned to work 18 months later, compared with 73% of those who received the usual support. The authors could not draw firm conclusions, because the studies were few, varied and at moderate to high risk of bias. I’d read that as a reminder that a return is often measured in months and that what changes at work may matter, rather than as a timetable."
     }, {
       "t": "p",
-      "text": "A difficult day does not erase improvement. Persistently worsening symptoms, however, warrant reassessing the explanation and the plan. Increasing rest indefinitely while leaving the source of the problem in place may achieve little; ongoing exhaustion despite changed conditions deserves medical review."
+      "text": "It is more useful to ask what you would expect to see at each stage, and what you would decide if you saw it. Imagine you lead a team of engineers and your GP has signed you off for a month."
+    }, {
+      "t": "sub",
+      "h3": "Away from work: is the improvement real?",
+      "blocks": [{
+        "t": "p",
+        "text": "By the third week you’re sleeping through most nights. You can cook dinner without it feeling like another deliverable, and you replied to a friend’s message on the day it arrived. Then someone mentions the quarterly planning cycle and your stomach drops."
+      }, {
+        "t": "p",
+        "text": "Both observations matter. Better sleep and more energy at home suggest that some capacity returns when the load is removed. The dread tells you something about what you would be returning to. It isn’t proof that you aren’t ready, and it isn’t something to push through so you can be back by the first of the month."
+      }, {
+        "t": "p",
+        "text": "The sign to look for is ordinary days at home becoming manageable without a long recovery afterwards. If that’s happening, talk to your GP, and occupational health if your employer has it, about a phased return, and turn the dread into a list of what needs to be different. If you aren’t improving even with work removed, or you feel worse, that calls for medical review rather than another week of rest on the same plan."
+      }]
+    }, {
+      "t": "sub",
+      "h3": "During a phased return: is the capacity there?",
+      "blocks": [{
+        "t": "p",
+        "text": "A phased return should describe duties as well as hours. [Acas guidance on phased returns](https://www.acas.org.uk/returning-to-work-after-absence/phased-return-to-work) gives reduced hours, different work and a lighter workload as examples. It says the length should be agreed between you and your employer, often with advice from a fit note, reviewed regularly and extended if necessary. This is guidance for Great Britain; arrangements elsewhere vary."
+      }, {
+        "t": "p",
+        "text": "Suppose you agree three days a week for the first month, with no on-call shifts and somebody else running the planning meetings. The sign to look for is whether you can do the agreed work within the agreed hours. If you finish at three on paper and catch up until nine at home, the arrangement contains a different workload from the one you agreed."
+      }, {
+        "t": "p",
+        "text": "At each review, the decision is to step up, stay where you are or ease off. \"I feel fine\" after one good week is weaker evidence than two or three weeks in which you’ve slept, managed the agreed work and had something left for the evening."
+      }]
+    }, {
+      "t": "sub",
+      "h3": "When demands rise again: does the return hold?",
+      "blocks": [{
+        "t": "p",
+        "text": "The real test often arrives a few weeks after you’re back on full hours. A deadline moves, a colleague goes off sick and the planning meetings find their way back into your diary."
+      }, {
+        "t": "p",
+        "text": "The sign to look for is how you come out of that week. Does your sleep hold? Do you recover over the weekend? Are the tasks that were taken off you still with someone else? A difficult week does not erase improvement. If the old pattern returns each time pressure rises, though, recovery is probably not the only thing that needs attention, and [the job itself may have to change](#when-the-job-has-to-change)."
+      }, {
+        "t": "p",
+        "text": "If the return holds, keep the changes that made it possible rather than celebrating by undoing them. If it doesn’t, go back to your GP or occupational health, and look again at what came back, whether the role can be redesigned and whether leaving has become the healthier option. Persistently worsening symptoms warrant reassessing the explanation as well as the plan, and ongoing exhaustion despite changed conditions deserves medical review."
+      }]
+    }, {
+      "t": "sub",
+      "h3": "If you’re recovering while still working",
+      "blocks": [{
+        "t": "p",
+        "text": "Plenty of people can’t take time off, or would rather not. Recovery is still possible, but only if something actually leaves your workload. Doing the same work in fewer hours, with more guilt, doesn’t count."
+      }, {
+        "t": "p",
+        "text": "Be specific about three things:"
+      }, {
+        "t": "ul",
+        "items": ["**What stops.** Name the work, not the effort. \"I’ll stop covering the out-of-hours rota and step back from the supplier review until March\" is a reduction. \"I’ll try to switch off more\" is a hope.", "**Who takes it over.** A named person, with the authority to make the decisions that come with it. If nobody takes it over, it tends to find its way back to you by Thursday.", "**When you’ll review it.** Put a date in the diary a few weeks away. Check your sleep, your evenings and whether the work you handed over has stayed handed over."]
+      }, {
+        "t": "p",
+        "text": "If the changes are refused, or your health deteriorates while you keep going, discuss absence or another role with a GP or occupational health professional."
+      }]
     }]
   }, {
     "h2": "Burnout, anxiety and depression can overlap",
@@ -368,7 +422,7 @@ window.SITE_ARTICLE_PAGES["burnout-at-work"] = {
       "h3": "Can I recover from burnout without leaving my job?",
       "blocks": [{
         "t": "p",
-        "text": "Sometimes, if enough can change while you remain there. That may involve reducing duties, obtaining cover or addressing a pattern of volunteering beyond the agreed role. Staying in employment and continuing the identical workload are different arrangements. If changes are refused or your health deteriorates, discuss the available options with a GP or occupational health professional, including whether absence or another role is needed."
+        "text": "Sometimes, if enough can change while you remain there. That may involve reducing duties, obtaining cover or addressing a pattern of volunteering beyond the agreed role. Staying in employment and continuing the identical workload are different arrangements: something has to stop, someone has to take it over and you need a date to check that it has stayed stopped. [Recovering while you’re still working](#how-long-burnout-recovery-takes) sets that out in more detail. If changes are refused or your health deteriorates, discuss the available options with a GP or occupational health professional, including whether absence or another role is needed."
       }]
     }, {
       "t": "sub",
@@ -411,5 +465,5 @@ window.SITE_ARTICLE_PAGES["burnout-at-work"] = {
       "href": "/contact/"
     }
   },
-  "wordCount": 3121
+  "wordCount": 3994
 };

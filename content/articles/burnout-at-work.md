@@ -7,7 +7,7 @@ H1: `Burnout at Work: Signs, Causes and What Recovery Actually Requires`
 Primary query: `burnout at work` (closely related variant: `work burnout`)  
 Search intent: Understand whether persistent exhaustion and changes in attitude towards work could be burnout, identify its causes and assess recovery options without being pushed towards therapy or resignation.  
 Article type: Evergreen, research-informed occupational health and psychotherapy guide.  
-Estimated reading time: 15 minutes.
+Estimated reading time: 19 minutes.
 
 ## PART 2 — ARTICLE
 
@@ -163,17 +163,51 @@ Change can involve delegating a suitable task without repeatedly intervening, ag
 
 ### Plan re-entry where appropriate
 
-After absence, agree duties as well as hours. [Acas guidance on phased returns](https://www.acas.org.uk/returning-to-work-after-absence/phased-return-to-work) includes lighter workloads and different work, with regular review.
+After absence, agree duties as well as hours, and decide in advance how you will judge whether the arrangement is working. Plan with relevant professionals and your employer where possible. The next section [follows one return to work through each stage](#how-long-burnout-recovery-takes), including what the research on return-to-work support can and cannot tell you. One better day is insufficient evidence that the previous workload is manageable again.
 
-Burnout-specific return-to-work research remains limited. A [2023 systematic review](https://pubmed.ncbi.nlm.nih.gov/37500536/) found only eight eligible studies and could not draw firm conclusions about effectiveness. Plan with relevant professionals and your employer where possible, and review how the arrangement affects functioning. One better day is insufficient evidence that the previous workload is manageable again.
+## How long does it take to recover from burnout?
 
-## How long does burnout recovery take?
+Usually longer than a fortnight's holiday, and rarely on a date anyone can honestly promise in advance. Some people notice real improvement within weeks of the pressure easing. Others, particularly after months of severe exhaustion or with depression alongside it, take many months to feel like themselves again. A fixed timeline is unreliable because recovery depends less on the calendar than on what changes: how depleted you became, whether sleep and other health problems improve, and whether the job you go back to is the one that wore you down.
 
-There is no reliable timetable that can be assigned from an online symptom list. Severity matters, as do ongoing demands, sleep, other health conditions and whether anything changes at work. Studies also differ in what they call recovery: lower questionnaire scores, returning to work and feeling well enough for ordinary life are different outcomes.
+Studies also measure different things. Lower questionnaire scores, returning to work and feeling well enough for ordinary life are different outcomes, and they don't always arrive together. A [2023 systematic review of return-to-work support for people signed off with burnout](https://pubmed.ncbi.nlm.nih.gov/37500536/) found only eight eligible studies. In the one study that changed the workplace rather than only supporting the individual, 89% of people had returned to work 18 months later, compared with 73% of those who received the usual support. The authors could not draw firm conclusions, because the studies were few, varied and at moderate to high risk of bias. I'd read that as a reminder that a return is often measured in months and that what changes at work may matter, rather than as a timetable.
 
-Assess progress against concrete changes. You may be sleeping more consistently or completing routine work without an evening of catching up. Notice whether you have more capacity outside work, too.
+It is more useful to ask what you would expect to see at each stage, and what you would decide if you saw it. Imagine you lead a team of engineers and your GP has signed you off for a month.
 
-A difficult day does not erase improvement. Persistently worsening symptoms, however, warrant reassessing the explanation and the plan. Increasing rest indefinitely while leaving the source of the problem in place may achieve little; ongoing exhaustion despite changed conditions deserves medical review.
+### Away from work: is the improvement real?
+
+By the third week you're sleeping through most nights. You can cook dinner without it feeling like another deliverable, and you replied to a friend's message on the day it arrived. Then someone mentions the quarterly planning cycle and your stomach drops.
+
+Both observations matter. Better sleep and more energy at home suggest that some capacity returns when the load is removed. The dread tells you something about what you would be returning to. It isn't proof that you aren't ready, and it isn't something to push through so you can be back by the first of the month.
+
+The sign to look for is ordinary days at home becoming manageable without a long recovery afterwards. If that's happening, talk to your GP, and occupational health if your employer has it, about a phased return, and turn the dread into a list of what needs to be different. If you aren't improving even with work removed, or you feel worse, that calls for medical review rather than another week of rest on the same plan.
+
+### During a phased return: is the capacity there?
+
+A phased return should describe duties as well as hours. [Acas guidance on phased returns](https://www.acas.org.uk/returning-to-work-after-absence/phased-return-to-work) gives reduced hours, different work and a lighter workload as examples. It says the length should be agreed between you and your employer, often with advice from a fit note, reviewed regularly and extended if necessary. This is guidance for Great Britain; arrangements elsewhere vary.
+
+Suppose you agree three days a week for the first month, with no on-call shifts and somebody else running the planning meetings. The sign to look for is whether you can do the agreed work within the agreed hours. If you finish at three on paper and catch up until nine at home, the arrangement contains a different workload from the one you agreed.
+
+At each review, the decision is to step up, stay where you are or ease off. "I feel fine" after one good week is weaker evidence than two or three weeks in which you've slept, managed the agreed work and had something left for the evening.
+
+### When demands rise again: does the return hold?
+
+The real test often arrives a few weeks after you're back on full hours. A deadline moves, a colleague goes off sick and the planning meetings find their way back into your diary.
+
+The sign to look for is how you come out of that week. Does your sleep hold? Do you recover over the weekend? Are the tasks that were taken off you still with someone else? A difficult week does not erase improvement. If the old pattern returns each time pressure rises, though, recovery is probably not the only thing that needs attention, and [the job itself may have to change](#when-the-job-has-to-change).
+
+If the return holds, keep the changes that made it possible rather than celebrating by undoing them. If it doesn't, go back to your GP or occupational health, and look again at what came back, whether the role can be redesigned and whether leaving has become the healthier option. Persistently worsening symptoms warrant reassessing the explanation as well as the plan, and ongoing exhaustion despite changed conditions deserves medical review.
+
+### If you're recovering while still working
+
+Plenty of people can't take time off, or would rather not. Recovery is still possible, but only if something actually leaves your workload. Doing the same work in fewer hours, with more guilt, doesn't count.
+
+Be specific about three things:
+
+- **What stops.** Name the work, not the effort. "I'll stop covering the out-of-hours rota and step back from the supplier review until March" is a reduction. "I'll try to switch off more" is a hope.
+- **Who takes it over.** A named person, with the authority to make the decisions that come with it. If nobody takes it over, it tends to find its way back to you by Thursday.
+- **When you'll review it.** Put a date in the diary a few weeks away. Check your sleep, your evenings and whether the work you handed over has stayed handed over.
+
+If the changes are refused, or your health deteriorates while you keep going, discuss absence or another role with a GP or occupational health professional.
 
 ## Burnout, anxiety and depression can overlap
 
@@ -201,7 +235,7 @@ Therapy may help when repeated overcommitment or difficulty stopping is contribu
 
 ### Can I recover from burnout without leaving my job?
 
-Sometimes, if enough can change while you remain there. That may involve reducing duties, obtaining cover or addressing a pattern of volunteering beyond the agreed role. Staying in employment and continuing the identical workload are different arrangements. If changes are refused or your health deteriorates, discuss the available options with a GP or occupational health professional, including whether absence or another role is needed.
+Sometimes, if enough can change while you remain there. That may involve reducing duties, obtaining cover or addressing a pattern of volunteering beyond the agreed role. Staying in employment and continuing the identical workload are different arrangements: something has to stop, someone has to take it over and you need a date to check that it has stayed stopped. [Recovering while you're still working](#how-long-burnout-recovery-takes) sets that out in more detail. If changes are refused or your health deteriorates, discuss the available options with a GP or occupational health professional, including whether absence or another role is needed.
 
 ### Should I tell my manager I think I have burnout?
 
@@ -248,7 +282,7 @@ I work with people whose working lives have become difficult to sustain. In a fr
 
 - Canonical URL: `https://aggelosmouzakitis.com/burnout-at-work/`.
 - Use the exact title tag, meta description and H1 from Part 1. The supplied title is intentionally longer than a typical search display width; preserve it and accept possible truncation.
-- Category: `Guide`. Reading-time label: `15 min read`.
+- Category: `Guide`. Reading-time label: `19 min read` (recalculated after the December 2026 revision).
 - Display the actual publication month and year. Use `October 2026` only if published that month. Do not present the drafting date as a clinical review date or invent a medical reviewer.
 - Sequence: category/date/read time, H1, deck, author block, linked contents, two opening paragraphs, main article, FAQ, References, final CTA.
 - The deck is the paragraph beginning “Recognising burnout is only part of the problem.” The body opening begins “You get through the meeting”. Keep these distinct.
@@ -280,7 +314,7 @@ Label: `On this page`. Keep the contents expanded and in normal document flow on
 | Why a weekend or holiday often doesn't solve burnout | `#why-a-holiday-doesnt-solve-burnout` |
 | When the job itself has to change | `#when-the-job-has-to-change` |
 | What burnout recovery actually involves | `#what-burnout-recovery-involves` |
-| How long does burnout recovery take? | `#how-long-burnout-recovery-takes` |
+| How long does it take to recover from burnout? | `#how-long-burnout-recovery-takes` |
 | Burnout, anxiety and depression can overlap | `#burnout-anxiety-and-depression` |
 | When to speak to a GP or therapist | `#when-to-speak-to-a-gp-or-therapist` |
 | Frequently asked questions | `#frequently-asked-questions` |
@@ -292,7 +326,7 @@ Assign these explicit IDs rather than relying on automatic slug generation. Give
 
 - Render the stress comparison as one semantic table with three columns and three body rows. Associate column headers correctly. Use the site's editorial table treatment, with wrapping at mobile sizes; avoid page-wide horizontal overflow or shrinking the copy to fit.
 - Keep the sentence “This is an orientation, not a diagnostic test.” directly below the table. Do not turn the table into a symptom scorer.
-- Preserve the four H3s in the signs section, the two H3s in the causes section and the six H3s in the recovery section. Recovery is an editorial sequence with its stated limitation; do not present it as a clinically validated protocol or interactive checklist.
+- Preserve the four H3s in the signs section, the two H3s in the causes section, the six H3s in the recovery section and the four H3s in the recovery-time section. Recovery is an editorial sequence with its stated limitation; do not present it as a clinically validated protocol or interactive checklist. The recovery-time section follows one hypothetical return; its three-item list (what stops, who takes it over, when to review) is a normal editorial list.
 - Preserve the seven-item working-conditions list as a normal editorial list. Its selective bolding is intentional.
 - Render the urgent-help paragraph as normal readable text with its existing bold lead-in. It belongs at the end of the GP/therapist section, not in the final CTA. Do not add an interruptive alert, screening tool or crisis-service claim for the practice.
 - The two Reddit links illustrate individual experiences and are explicitly qualified in the prose. Keep them separate from claims supported by research. Do not add them to the scientific reference list or turn them into testimonials.
@@ -341,15 +375,17 @@ Omit `FAQPage` markup for this page. Google has [retired FAQ rich results](https
 
 The article Markdown is the editorial source of truth. Claude Code must preserve wording, paragraph boundaries, heading hierarchy, bold emphasis, links, lists, tables, FAQ wording, reference content and CTA wording. The only planned content substitution is resolving the three explicitly marked internal-link destinations using confirmed URLs.
 
+December 2026 revision (approved targeted copy change): the recovery-time section was expanded in place to answer how long recovery takes, follow one hypothetical return through three stages and set out recovery while still working; the re-entry H3 and the first FAQ answer were shortened to point to it. Its anchor `#how-long-burnout-recovery-takes` is unchanged.
+
 Claude Code handles implementation and styling, not editorial rewriting. Do not add summaries, merge paragraphs, change the sequence, manufacture a medical review or turn the recovery section into a programme with promised outcomes.
 
 ## PART 4 — IMPLEMENTATION QA
 
 - [ ] Exact title tag and meta description; self-referencing `/burnout-at-work/` canonical; no redirect to the burnout service page.
-- [ ] One H1; correct deck and two opening paragraphs; `Guide`, genuine date and `15 min read` metadata.
+- [ ] One H1; correct deck and two opening paragraphs; `Guide`, genuine date, `Updated December 2026` and `19 min read` metadata.
 - [ ] Approved author photograph with exact alt text, name and two background/credential lines, placed between deck and contents.
 - [ ] All 13 TOC links reach the explicit IDs; header offset, keyboard focus and reduced-motion behaviour work.
-- [ ] All 11 required H2 sections appear in the specified order; four signs H3s, two causes H3s and six recovery H3s remain intact.
+- [ ] All 11 required H2 sections appear in the specified order; four signs H3s, two causes H3s, six recovery H3s and four recovery-time H3s remain intact.
 - [ ] Contextual internal and evidence links are crawlable and correct; all three missing-link markers are resolved before release.
 - [ ] One three-column stress table with three body rows, accessible headers and the explanatory paragraph immediately below it.
 - [ ] Urgent-help paragraph remains in the GP/therapist section; community accounts retain their qualifications.

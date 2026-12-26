@@ -178,7 +178,7 @@ Worry about work can keep you awake. It’s also worth checking what time you go
 
 ### Are the Sunday scaries a sign of burnout?
 
-Sunday dread alone tells you very little about burnout. The [World Health Organization](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon) describes exhaustion, growing mental distance or cynicism about work and reduced professional effectiveness in the context of chronic workplace stress. If you’re wondering about [burnout at work](/burnout-at-work/), I’d want to know how you feel across the rest of the week and how much you recover when you take time off.
+Sunday dread alone tells you very little about burnout. The [World Health Organization](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon) describes exhaustion, growing mental distance or cynicism about work and reduced professional effectiveness in the context of chronic workplace stress. If you’re wondering about [burnout at work](/burnout-at-work/), I’d want to know how you feel across the rest of the week and how much you recover when you take time off. The [free burnout check-in](/free-tools/burned-out/) asks about both, along with irritability and work after hours.
 
 ### I work shifts and get this on a Wednesday. Is it the same thing?
 
@@ -271,6 +271,10 @@ Use a single ordered list containing thirteen linked citations. Preserve the mat
 ### Structured data
 
 Use the native BlogPosting and BreadcrumbList generators. Keep the portrait on the Person node. Count the headline, deck and body including FAQ. Exclude the contents, references and invitation. Use consistent publication dates throughout.
+
+### December 2026 revision
+
+December 2026 SEO pass (approved targeted copy change): the FAQ answer “Are the Sunday scaries a sign of burnout?” gains one closing sentence linking the free burnout check-in at `/free-tools/burned-out/`. No other wording changes.
 
 ## PART 4 — QA
 

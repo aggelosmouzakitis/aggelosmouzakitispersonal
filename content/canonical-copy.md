@@ -749,13 +749,17 @@ Psychotherapy allows us to work with the immediate situation while also followin
 
 ## A work question can change scope
 
-A career decision can begin as a coaching question and turn out to contain deeper psychological material.
+A career decision, whether to leave a job or take a bigger one, can begin as a coaching question and turn out to contain deeper psychological material. One promotion offer shows how the same question can need three different conversations.
 
-You may start by asking whether to leave a job. The difficult part may be salary, equity and the effect on your family, in which case the work can remain primarily professional.
+Imagine you have been offered head of product. It means a bigger team, a seat on the leadership team and more money, and you would stop doing the hands-on work you are known for. You have until the end of the month to answer.
 
-In other cases, every possible move becomes tied to whether you are successful enough, loyal enough or disappointing somebody. That is where psychotherapy may offer a more useful scope.
+An experienced mentor who has done the job can tell you what it is actually like: how much of the week goes on hiring and budgets, what the leadership meetings are for and what they wish they had known in their first six months. A good question to ask them is “What did you stop doing when you took the role, and do you miss it?”
 
-The reverse is also true. A badly designed role, a poor manager or a financial constraint can be exactly what it appears to be. Not every difficult feeling needs a psychological explanation.
+A career or executive coach can help you test the trade-offs. That might mean setting out what the role would give you and cost you, checking the assumptions behind each and agreeing what you need to find out before you decide. A useful question for that conversation is “What would have to be true about this role for me to take it, and how can I find out before the end of the month?” Professional coaching with me works this way. It stays organised around the decision.
+
+Sometimes the hesitation is not really about this role. You turned down a team lead role three years ago for similar reasons, and you left your previous company shortly before a promotion became likely. Every time more visibility is on offer, you become convinced you will be found out. When the same fear turns up across different roles and companies, it may be worth exploring in psychotherapy. A question you might bring is “Why does every step up feel like the point where people will realise I am not good enough?”
+
+The reverse is also true. A badly designed role, a poor manager or a financial constraint can be exactly what it appears to be. Not every difficult feeling needs a psychological explanation. If the new role really would mean sixty-hour weeks for a manager nobody can work with, turning it down may simply be good judgement.
 
 ## How the two services differ
 
@@ -764,6 +768,16 @@ Coaching stays organised around the professional question. Product, growth, cust
 In psychotherapy, the professional context remains relevant but does not define the boundary of the work. If the decision connects to anxiety, self-worth, relationships or earlier patterns, there is room to follow it there.
 
 The two services are separate. If the scope needs to change, that is discussed explicitly rather than allowing coaching to drift into therapy or therapy into consulting.
+
+## Life coach, counsellor or therapist?
+
+The titles overlap, and in the UK anyone can call themselves a life coach, a counsellor or a psychotherapist. It is worth asking what somebody is trained to do and which professional register they belong to, rather than relying on the label.
+
+A life coach usually works with goals across your personal life, such as routines, confidence or what you would like the next few years to look like. A career or executive coach focuses on work. Either way, coaching looks forward and is organised around change and action.
+
+Counselling and psychotherapy are talking therapies for emotional and psychological difficulties. People in the UK and Ireland often use the two words for similar work, although counselling is sometimes shorter and more focused on a current problem. Either can follow a difficulty into your history and relationships when that helps.
+
+My coaching is professional coaching: it stays with a work decision or situation rather than personal life goals. If your question is “How do I prepare for the head of product interview?”, that is coaching. If it is “Why do I dread every step up?”, counselling or psychotherapy is likely to be more useful.
 
 ## If you are not sure
 
@@ -1898,6 +1912,21 @@ Some sessions stay close to the immediate situation. Others move into earlier ex
 
 You do not have to believe in therapy as an idea. The first few sessions should give you enough information to decide whether the conversations are useful and whether I am somebody you can work with.
 
+### How to choose a therapist
+
+In the UK, anyone can call themselves a counsellor or psychotherapist, so start by checking that a therapist is registered with a professional body such as BACP or UKCP. After that, the most useful test is a first conversation about your actual problem.
+
+A therapist does not need to have worked in tech. A good therapist can understand a demanding job without having had one, and someone outside your industry may notice assumptions that you no longer see. It does help if you do not have to spend the first three sessions explaining what an on-call rota is.
+
+My own background is in tech and product, which saves some explaining. It also brings a risk worth naming. Two people from tech can both assume that being permanently available is normal. If you tell me you answer messages at eleven at night and I nod because I used to do the same, neither of us has asked whether it needs to happen.
+
+Two questions are worth asking in a free chat with any therapist, including me:
+
+- “My team is two engineers short until March and I cannot change that. How would you work with a problem when part of it is a genuine constraint?” A useful answer takes the constraint seriously and is interested in what you do within it, rather than suggesting you simply set better boundaries.
+- “I already have a fairly good explanation for why I do this. What would you do if you thought it was wrong?” A useful answer sounds something like “I would tell you what does not seem to fit and we would look at it together”, rather than agreeing with you to keep things comfortable or announcing the real reason in the first session.
+
+Choosing a new therapist is a different question from reviewing therapy you are already in. If you are wondering whether your current therapy is working, that deserves its own conversation, starting with the therapist you already have.
+
 ## Starting without a polished explanation
 
 You do not need a polished explanation before getting in touch. A first message can be as simple as:
@@ -2287,12 +2316,12 @@ Writing on exhaustion, recovery, switching off and the point where work starts t
 **Burnout & Can't Switch Off →**
 
 ### Career & Identity
-Writing on leaving good jobs, redundancy, career change and no longer wanting the career you spent years building.
+Writing on leaving well-paid jobs, settling into a new one, losing interest in work you used to like and no longer wanting the career you spent years building.
 
 **Career Change & Decisions →**
 
 ### Anxiety, Decisions & Control
-Writing on overthinking, doubt, reassurance and the search for certainty.
+Writing on overthinking, dread, doubt, reassurance and the search for certainty.
 
 **Anxiety & Overthinking →**
 
@@ -2301,10 +2330,10 @@ Writing on comparison, perfectionism, fear of falling behind and what success en
 
 **Achievement & Self-Worth →**
 
-### Founders & Leadership
-Writing on ownership, co-founders, isolation and what happens when the company enters the rest of life.
+### Starting & Reviewing Therapy
+Writing on choosing a therapist, what to do when therapy feels stuck and whether it can help when you already understand yourself well.
 
-**Therapy for Founders →**
+**Considering Therapy →**
 
 ### Relationships & Work
 Writing on ambition, distance, conflict and what happens when one partner feels they are living around the other's job.

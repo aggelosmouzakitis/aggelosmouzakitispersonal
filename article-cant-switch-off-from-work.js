@@ -157,7 +157,7 @@ window.SITE_ARTICLE_PAGES["cant-switch-off-from-work"] = {
       "text": "If you are a small business owner without spare staff, cover may be expensive or unavailable. That can require difficult decisions about service commitments or financial risk. No evening routine can create capacity that the business does not have."
     }, {
       "t": "p",
-      "text": "Responsibility still needs limits. Once someone else has accepted the handover, monitoring the same system all evening may add little protection. **Being accountable does not require watching continuously.** Establish what you would actually do with new information before assuming you need to keep looking."
+      "text": "Responsibility still needs limits. [Once someone else has accepted the handover](/hyper-responsibility-at-work/), monitoring the same system all evening may add little protection. **Being accountable does not require watching continuously.** Establish what you would actually do with new information before assuming you need to keep looking."
     }]
   }, {
     "h2": "Why rest can feel irresponsible",
@@ -167,7 +167,7 @@ window.SITE_ARTICLE_PAGES["cant-switch-off-from-work"] = {
       "text": "You sit down, remember something you could improve, and get up again. Rest has become acceptable only when nothing remains to do. In an expanding role, that condition may never arrive."
     }, {
       "t": "p",
-      "text": "The workplace can teach this. If late replies attract praise and time off attracts criticism, feeling guilty about relaxing makes sense. A [2026 study of 202 workers](https://digitalcommons.odu.edu/psychology_fac_pubs/254/) linked a perceived climate of overwork with guilt about recovery and poorer detachment. It suggests that apparently personal guilt can have an organisational context."
+      "text": "The workplace can teach this. If late replies attract praise and time off attracts criticism, [feeling guilty about relaxing](/toxic-productivity/) makes sense. A [2026 study of 202 workers](https://digitalcommons.odu.edu/psychology_fac_pubs/254/) linked a perceived climate of overwork with guilt about recovery and poorer detachment. It suggests that apparently personal guilt can have an organisational context."
     }, {
       "t": "p",
       "text": "There may also be a private standard: reliable people are always available; successful people stay ahead. Ask what an evening off would supposedly say about you. The practical consequences and the judgement you make about yourself may be different."
@@ -242,7 +242,7 @@ window.SITE_ARTICLE_PAGES["cant-switch-off-from-work"] = {
       "h3": "Why do holidays not help me switch off?",
       "blocks": [{
         "t": "p",
-        "text": "A holiday can give you distance while leaving the underlying arrangement intact. You may still be responsible for decisions, expecting a backlog or trying to prevent criticism by checking. Before going away, agree cover, decision-making authority and how genuine emergencies will reach you. If you continue feeling compelled to monitor after those arrangements are clear, examine what you expect checking to prevent. Poor detachment on holiday alone does not establish burnout."
+        "text": "[A holiday can give you distance while leaving the underlying arrangement intact](/blog/vacation-same-feeling/). You may still be responsible for decisions, expecting a backlog or trying to prevent criticism by checking. Before going away, agree cover, decision-making authority and how genuine emergencies will reach you. If you continue feeling compelled to monitor after those arrangements are clear, examine what you expect checking to prevent. Poor detachment on holiday alone does not establish burnout."
       }]
     }, {
       "t": "sub",

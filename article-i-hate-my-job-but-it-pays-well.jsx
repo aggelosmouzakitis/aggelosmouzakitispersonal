@@ -14,7 +14,7 @@ window.SITE_ARTICLE_PAGES["i-hate-my-job-but-it-pays-well"] = {
   "id": "i-hate-my-job-but-it-pays-well",
   "url": "/i-hate-my-job-but-it-pays-well/",
   "title": "I hate my job but it pays well. Is leaving worth it?",
-  "description": "A therapist walks through a £400 monthly pay cut, when to wait for shares to vest and how to check if a new job will give you your weekends back.",
+  "description": "Would you take home £600 less a month to get your weekends back? See how travel costs, share vesting and childcare change what leaving is worth.",
   "h1": "I hate my job but it pays well. What would make leaving worth it?",
   "deck": "You’ll get the pay cut in writing. How much do you know about what you’re getting in return?",
   "meta": {"category":"Article","published":"2026-12-26T21:00:00+00:00","publishedLabel":"December 2026","readTime":"13 min read"},

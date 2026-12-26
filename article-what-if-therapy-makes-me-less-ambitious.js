@@ -151,7 +151,7 @@ window.SITE_ARTICLE_PAGES["what-if-therapy-makes-me-less-ambitious"] = {
       "text": "In the second case, you may have just **hired somebody else you’re afraid of disappointing.**"
     }, {
       "t": "p",
-      "text": "That arrangement can work out very well for me financially. You get promoted and write me a lovely recommendation. Six weeks into the new job, you’re convinced the people who promoted you are about to discover they’ve made a mistake. We now have a very good reason to book another six months of coaching."
+      "text": "That arrangement can work out very well for me financially. You get promoted and write me a lovely recommendation. [Six weeks into the new job](/new-job-anxiety/), you’re convinced the people who promoted you are about to discover they’ve made a mistake. We now have a very good reason to book another six months of coaching."
     }, {
       "t": "p",
       "text": "I’ve done a good job helping you get promoted. I also stand to make money from the insecurity that’s making you miserable. I don’t have to be particularly cynical for this to happen. I just have to be sufficiently pleased with the promotion to leave what happened on Wednesday alone."

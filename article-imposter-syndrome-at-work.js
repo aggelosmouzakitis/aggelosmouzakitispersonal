@@ -178,7 +178,7 @@ window.SITE_ARTICLE_PAGES["imposter-syndrome-at-work"] = {
       "text": "Luck and other people’s contributions sometimes matter. Accurate self-assessment includes them. It also examines your own decisions, skills and effort. If you treat every contribution except your own as legitimate evidence, the conclusion has effectively been decided before you review the work."
     }, {
       "t": "p",
-      "text": "Consider what evidence you would accept as showing competence. If every answer comes with another exception, accumulating achievements may offer only temporary relief. This helps explain why a promotion can create new pressure without resolving the earlier doubt."
+      "text": "Consider what evidence you would accept as showing competence. If every answer comes with another exception, [accumulating achievements may offer only temporary relief](/arrival-fallacy/). This helps explain why a promotion can create new pressure without resolving the earlier doubt."
     }, {
       "t": "p",
       "text": "There is also a practical distinction within “I only succeeded because I worked hard”. Useful preparation is part of skilled work. Working far beyond what a task requires may be concealing a learning need, managing fear, or compensating for unreasonable demands. Look at what the extra hours actually accomplish. Persistent [difficulty switching off from work](/cant-switch-off-from-work/) can help reveal where the effort is spreading beyond the task itself."

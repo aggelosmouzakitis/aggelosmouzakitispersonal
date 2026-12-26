@@ -312,7 +312,7 @@ window.SITE_ARTICLE_PAGES["sunday-scaries"] = {
       "h3": "Are the Sunday scaries a sign of burnout?",
       "blocks": [{
         "t": "p",
-        "text": "Sunday dread alone tells you very little about burnout. The [World Health Organization](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon) describes exhaustion, growing mental distance or cynicism about work and reduced professional effectiveness in the context of chronic workplace stress. If you’re wondering about [burnout at work](/burnout-at-work/), I’d want to know how you feel across the rest of the week and how much you recover when you take time off."
+        "text": "Sunday dread alone tells you very little about burnout. The [World Health Organization](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon) describes exhaustion, growing mental distance or cynicism about work and reduced professional effectiveness in the context of chronic workplace stress. If you’re wondering about [burnout at work](/burnout-at-work/), I’d want to know how you feel across the rest of the week and how much you recover when you take time off. The [free burnout check-in](/free-tools/burned-out/) asks about both, along with irritability and work after hours."
       }]
     }, {
       "t": "sub",
@@ -348,5 +348,5 @@ window.SITE_ARTICLE_PAGES["sunday-scaries"] = {
       "href": "/contact/"
     }
   },
-  "wordCount": 3012
+  "wordCount": 3026
 };

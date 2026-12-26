@@ -175,7 +175,7 @@ window.SITE_ARTICLE_PAGES["new-job-anxiety"] = {
       "text": "In the [research on settling into a new job](https://journals.sagepub.com/doi/10.1177/01492063241277168), feeling accepted by the people you work with and being able to do the work are measured separately. You can be on very good terms with everyone in the office by week three and still need someone to check your work."
     }, {
       "t": "p",
-      "text": "Another study [looked at 35 different occupations](https://www.emerald.com/omj/article-pdf/19/3/110/2086390/omj-10-2020-1054.pdf). The researchers asked experienced people in each field to estimate how long it took newcomers to settle in. In jobs where people had more freedom to make decisions, it tended to take longer to work out what was expected of them. Nobody was timing how long it took to stop dreading Monday morning."
+      "text": "Another study [looked at 35 different occupations](https://www.emerald.com/omj/article-pdf/19/3/110/2086390/omj-10-2020-1054.pdf). The researchers asked experienced people in each field to estimate how long it took newcomers to settle in. In jobs where people had more freedom to make decisions, it tended to take longer to work out what was expected of them. Nobody was timing how long it took to [stop dreading Monday morning](/sunday-scaries/)."
     }, {
       "t": "p",
       "text": "In a [Swedish study of 322 people starting their professions](https://www.mdpi.com/1660-4601/19/12/7356), the researchers checked in weekly for the first 13 weeks. People tended to report less stress in the weeks when they felt more capable of doing the work, clearer about their role and more accepted by their colleagues."
@@ -309,7 +309,7 @@ window.SITE_ARTICLE_PAGES["new-job-anxiety"] = {
       "h3": "Can it be the wrong job even if everyone is lovely to me?",
       "blocks": [{
         "t": "p",
-        "text": "Yes. You can like your colleagues enormously and have very little interest in the work you’ve been hired to do. If you changed professions, [the anxiety that comes with a career change](/career-change-anxiety/) can make this difficult to judge. Think about a day when you felt reasonably competent and nobody gave you a hard time. How much of that day would you like to do again?"
+        "text": "Yes. You can like your colleagues enormously and have [very little interest in the work you’ve been hired to do](/bored-at-work/). If you changed professions, [the anxiety that comes with a career change](/career-change-anxiety/) can make this difficult to judge. Think about a day when you felt reasonably competent and nobody gave you a hard time. How much of that day would you like to do again?"
       }]
     }, {
       "t": "sub",

@@ -105,7 +105,7 @@
 const ARTICLES = [
   {
     slug: 'work-anxiety',
-    contextLinks: [['Fear of being exposed as inadequate', '/imposter-syndrome-at-work/'], ['perfectionism develops around preventing criticism or embarrassment', '/perfectionism-at-work/'], ['assuming that ambition itself is the problem', '/what-if-therapy-makes-me-less-ambitious/'], ['an attempt to remove every uncertainty about the week', '/worrying-about-the-future/']],
+    contextLinks: [['Becoming anxious in a new role', '/new-job-anxiety/'], ['Fear of being exposed as inadequate', '/imposter-syndrome-at-work/'], ['perfectionism develops around preventing criticism or embarrassment', '/perfectionism-at-work/'], ['assuming that ambition itself is the problem', '/what-if-therapy-makes-me-less-ambitious/'], ['an attempt to remove every uncertainty about the week', '/worrying-about-the-future/']],
     brief: 'content/articles/work-anxiety.md',
     published: '2026-10-01T22:04:00+01:00',
     modified: null,
@@ -119,7 +119,10 @@ const ARTICLES = [
     // "excluding navigation, author credentials and CTA"
     wordCount: ['headline', 'deck', 'body', 'references'],
     links: {
-      'guide to rumination and repeatedly replaying work conversations': null,
+      // Resolved in the December 2026 SEO pass: the switch-off guide covers
+      // distressed rumination and replaying the day after hours.
+      'guide to rumination and repeatedly replaying work conversations':
+        '[Why you can’t switch off from work](/cant-switch-off-from-work/) looks at the thinking that carries on after hours, including rumination.',
       'guide to workplace boundaries when saying no has consequences': null,
       // Article 3 is the editorial guide published with it in this release
       // (its brief names this guide and burnout-at-work as companion
@@ -130,12 +133,14 @@ const ARTICLES = [
   },
   {
     slug: 'burnout-at-work',
-    contextLinks: [['Therapy may help when repeated overcommitment or difficulty stopping is contributing', '/executive-burnout-therapy/'], ['the escalation point for every decision', '/therapy-for-executives/'], ['a founder', '/therapy-for-founders/']],
+    contextLinks: [['answering your partner impatiently', '/why-do-i-snap-at-my-partner/'], ['Therapy may help when repeated overcommitment or difficulty stopping is contributing', '/executive-burnout-therapy/'], ['the escalation point for every decision', '/therapy-for-executives/'], ['a founder', '/therapy-for-founders/']],
     brief: 'content/articles/burnout-at-work.md',
     published: '2026-10-01T22:26:00+01:00',
-    modified: null,
+    // The December 2026 revision of the recovery-time section. Provisional: at
+    // release, change this to the actual time and re-run the pipeline.
+    modified: '2026-12-26T23:00:00+00:00',
     category: 'Guide',
-    readTime: '15 min read',
+    readTime: '19 min read',
     authorImage: '/img/aggelos-about.webp',
     authorImageSize: [840, 1050],
     // A separate educational guide: related to the service page, never
@@ -195,7 +200,7 @@ const ARTICLES = [
   },
   {
     slug: 'cant-switch-off-from-work',
-    contextLinks: [['Therapy can help when checking and rumination repeatedly affect sleep or relationships', '/executive-burnout-therapy/'], ['Founders', '/therapy-for-founders/'], ['on-call work', '/therapy-for-software-engineers/'], ['your response to uncertainty', '/worrying-about-the-future/']],
+    contextLinks: [['A holiday can give you distance while leaving the underlying arrangement intact', '/blog/vacation-same-feeling/'], ['feeling guilty about relaxing', '/toxic-productivity/'], ['Once someone else has accepted the handover', '/hyper-responsibility-at-work/'], ['Therapy can help when checking and rumination repeatedly affect sleep or relationships', '/executive-burnout-therapy/'], ['Founders', '/therapy-for-founders/'], ['on-call work', '/therapy-for-software-engineers/'], ['your response to uncertainty', '/worrying-about-the-future/']],
     brief: 'content/articles/cant-switch-off-from-work.md',
     published: '2026-10-01T22:57:00+01:00',
     modified: null,
@@ -252,7 +257,7 @@ const ARTICLES = [
   },
   {
     slug: 'career-change-anxiety',
-    contextLinks: [['An adjacent move may preserve more experience than retraining for a completely different occupation', '/career-change-at-40/'],
+    contextLinks: [['a promotion that replaces work you enjoyed with work you dislike', '/bored-at-work/'], ['take the pay cut for your wellbeing', '/i-hate-my-job-but-it-pays-well/'], ['An adjacent move may preserve more experience than retraining for a completely different occupation', '/career-change-at-40/'],
       ['asking the figures to guarantee that you will enjoy the new work', '/what-should-i-do-with-my-life/'],
       ['an impossible guarantee', '/worrying-about-the-future/']],
     brief: 'content/articles/career-change-anxiety.md',
@@ -283,11 +288,15 @@ const ARTICLES = [
     slug: 'career-change-at-40',
     brief: 'content/articles/career-change-at-40.md',
     published: '2026-10-01T23:36:00+01:00',
-    modified: null,
-    // "`dateModified`: the actual publication timestamp initially"
+    // The December 2026 revision of the years-spent, bridge and redesign
+    // sections. Provisional: at release, change this to the actual time and
+    // re-run the pipeline.
+    modified: '2026-12-26T23:00:00+00:00',
+    // "`dateModified`: the actual publication timestamp initially" (until a
+    // substantive update; `modified` now supplies it)
     schemaModified: 'published',
     category: 'Guide',
-    readTime: '14 min read',
+    readTime: '16 min read',
     authorImage: '/img/aggelos-about.webp',
     authorImageSize: [840, 1050],
     // Distinct from /career-change-anxiety/ and the service page it relates to.
@@ -307,6 +316,8 @@ const ARTICLES = [
   },
   {
     slug: 'imposter-syndrome-at-work',
+    // December 2026 SEO pass: links on wording that already names the guide.
+    contextLinks: [['accumulating achievements may offer only temporary relief', '/arrival-fallacy/']],
     brief: 'content/articles/imposter-syndrome-at-work.md',
     published: '2026-10-01T23:48:00+01:00',
     modified: null,
@@ -391,8 +402,10 @@ const ARTICLES = [
   {
     slug: 'emotionally-unavailable-husband',
     // The partner's view of the pattern the people-pleasing guide examines
-    // from his side (work commitments taking priority over home).
-    contextLinks: [['Keeping colleagues satisfied then repeatedly takes priority over commitments at home', '/people-pleasing-in-men/']],
+    // from his side (work commitments taking priority over home). The second
+    // (December 2026 SEO pass): previous therapy that was a poor fit.
+    contextLinks: [['Keeping colleagues satisfied then repeatedly takes priority over commitments at home', '/people-pleasing-in-men/'],
+      ['It may have felt passive, culturally mismatched or inattentive to the problem he brought', '/therapy-not-working/']],
     brief: 'content/articles/emotionally-unavailable-husband.md',
     // Europe/Dublin is on GMT (+00:00) from 25 October 2026.
     published: '2026-10-28T22:08:00+00:00',
@@ -426,6 +439,8 @@ const ARTICLES = [
   },
   {
     slug: 'people-pleasing-in-men',
+    // December 2026 SEO pass: links on wording that already names the guide.
+    contextLinks: [['you already know what you should say but find yourself unable to say it', '/too-self-aware-for-therapy/']],
     brief: 'content/articles/people-pleasing-in-men.md',
     // Europe/Dublin is on GMT (+00:00). If the page goes live on another
     // day, change this and re-run the pipeline.
@@ -452,6 +467,7 @@ const ARTICLES = [
     slug: 'what-should-i-do-with-my-life',
     // Where the wording already names the subject of another guide or page.
     contextLinks: [
+      ['A hobby becomes a potential side hustle', '/toxic-productivity/'],
       ['career changes', '/career-change-anxiety/'],
       ['the need to prove one’s worth', '/achievement-self-worth/'],
       ['A persistent loss of interest or pleasure can also be associated with depression', '/burnout-vs-stress-depression/'],
@@ -492,6 +508,8 @@ const ARTICLES = [
   },
   {
     slug: 'what-if-therapy-makes-me-less-ambitious',
+    // December 2026 SEO pass: links on wording that already names the guide.
+    contextLinks: [['Six weeks into the new job', '/new-job-anxiety/']],
     brief: 'content/articles/what-if-therapy-makes-me-less-ambitious.md',
     // Europe/Dublin is on GMT (+00:00). The actual release: if the page goes
     // live at another time, change this and re-run the pipeline.
@@ -537,6 +555,8 @@ const ARTICLES = [
   },
   {
     slug: 'new-job-anxiety',
+    // December 2026 SEO pass: links on wording that already names the guide.
+    contextLinks: [['very little interest in the work you’ve been hired to do', '/bored-at-work/'], ['stop dreading Monday morning', '/sunday-scaries/']],
     brief: 'content/articles/new-job-anxiety.md',
     // Europe/Dublin is on GMT (+00:00). The actual release: if the page goes
     // live at another time, change this and re-run the pipeline.
@@ -658,6 +678,8 @@ const ARTICLES = [
   },
   {
     slug: 'bored-at-work',
+    // December 2026 SEO pass: links on wording that already names the guide.
+    contextLinks: [['A predictable job that pays well', '/i-hate-my-job-but-it-pays-well/']],
     brief: 'content/articles/bored-at-work.md',
     // Europe/Dublin is on GMT (+00:00). The actual release: if the page goes
     // live at another time, change this and re-run the pipeline.
@@ -755,6 +777,8 @@ const ARTICLES = [
   },
   {
     slug: 'therapy-not-working',
+    // December 2026 SEO pass: links on wording that already names the guide.
+    contextLinks: [['losing most of the preceding Sunday to it', '/sunday-scaries/']],
     brief: 'content/articles/therapy-not-working.md',
     // Europe/Dublin is on GMT (+00:00). The actual release: if the page goes
     // live at another time, change this and re-run the pipeline.
@@ -780,13 +804,14 @@ const ARTICLES = [
   // the archive at their original URLs (from-archive.js): text word for word,
   // first publication dates kept, the canonical entries made real.
   ...[
-    ['vacation-same-feeling', 'You took the vacation. You came back feeling the same way.', '2026-04-24', '2 min read'],
+    ['vacation-same-feeling', 'You took the vacation. You came back feeling the same way.', '2026-04-24', '2 min read',
+      [['low-grade dread when Sunday evening arrives', '/sunday-scaries/']]],
     ['who-are-you-if-you-are-not-crushing-it', 'Who are you if you’re not “crushing” it?', '2026-01-27', '7 min read',
       [['founder', '/therapy-for-founders/']]],
     // The opening sentence repeats the deck word for word: the link is in the
     // body's, found by the sentence that follows it.
     ['the-loneliness-and-emotional-pressure-that-founders-experience', 'The loneliness and emotional pressure that founders experience', '2026-02-09', '10 min read',
-      [['founders', '/therapy-for-founders/', 'shows up in founders that’s distinct from regular loneliness. A founder can have']]],
+      [['founders', '/therapy-for-founders/', 'shows up in founders that’s distinct from regular loneliness. A founder can have'], ['know the theory but need something else entirely', '/too-self-aware-for-therapy/']]],
     ['the-high-cost-of-endless-pondering', 'The high cost of endless pondering', '2025-12-02', '10 min read'],
   ].map(([slug, listing, published, readTime, contextLinks]) => ({
     slug,

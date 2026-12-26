@@ -145,7 +145,7 @@ window.SITE_ARTICLE_PAGES["work-anxiety"] = {
         "text": "A promotion may bring responsibility for people or decisions you have not handled before. The company treats the title change as proof that you are ready, while you are still learning how to give difficult feedback or judge an unfamiliar risk. Training, clearer authority and access to someone experienced may be necessary."
       }, {
         "t": "p",
-        "text": "There can also be a genuine mismatch between a role and the work someone wants to do. Enjoying technical work does not mean enjoying management. Becoming anxious in a new role deserves investigation before it is interpreted as resistance to growth. Questions about [career change and professional identity](/career-transition-therapy/) sometimes become relevant here, alongside the practical question of role fit."
+        "text": "There can also be a genuine mismatch between a role and the work someone wants to do. Enjoying technical work does not mean enjoying management. [Becoming anxious in a new role](/new-job-anxiety/) deserves investigation before it is interpreted as resistance to growth. Questions about [career change and professional identity](/career-transition-therapy/) sometimes become relevant here, alongside the practical question of role fit."
       }]
     }, {
       "t": "sub",
@@ -211,7 +211,7 @@ window.SITE_ARTICLE_PAGES["work-anxiety"] = {
       "text": "An unresolved task can keep returning to mind because there is a decision still to make or no clear point at which you will resume it. A [2026 meta-analysis of unfinished work tasks](https://research.rug.nl/en/publications/unfinished-work-tasks-and-work-related-thoughts-during-off-job-ti/) found associations with work-related thoughts outside working hours, particularly emotionally charged rumination. This supports taking unfinished work seriously; it does not mean the brain is incapable of resting until the entire task list is complete."
     }, {
       "t": "p",
-      "text": "Rumination is repetitive thinking that keeps returning to the same problem without producing much useful movement. Replaying a meeting may initially help identify something to clarify. After the tenth replay, you may still have no new information, while your evening has become a continuation of the meeting."
+      "text": "Rumination is repetitive thinking that keeps returning to the same problem without producing much useful movement. Replaying a meeting may initially help identify something to clarify. After the tenth replay, you may still have no new information, while your evening has become a continuation of the meeting. [Why you can’t switch off from work](/cant-switch-off-from-work/) looks at the thinking that carries on after hours, including rumination."
     }, {
       "t": "p",
       "text": "Checking can keep that process going. Opening Slack tells you whether something has happened, but it may also bring a new request into an otherwise quiet evening. If nothing has happened, the relief can be brief. Ten minutes later, the possibility that something has changed gives you another reason to check."
@@ -414,5 +414,5 @@ window.SITE_ARTICLE_PAGES["work-anxiety"] = {
       "href": "/contact/"
     }
   },
-  "wordCount": 4685
+  "wordCount": 4703
 };

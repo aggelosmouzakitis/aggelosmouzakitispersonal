@@ -37,7 +37,7 @@ window.SITE_ARTICLE_PAGES["therapy-not-working"] = {
     ]},
     {"h2":"How do I know if therapy is working between sessions?","id":"signs-of-progress", "blocks": [
       {"t":"p","text":"Imagine you’re a product manager. Every other Monday you show a group of customers what your team’s been building. You used to enjoy these calls. One went badly in September and you’ve been dreading them ever since."},
-      {"t":"p","text":"The demo lasts twenty minutes. By the time you contacted a therapist about your [anxiety at work](/work-anxiety/), you were losing most of the preceding Sunday to it."},
+      {"t":"p","text":"The demo lasts twenty minutes. By the time you contacted a therapist about your [anxiety at work](/work-anxiety/), you were [losing most of the preceding Sunday to it](/sunday-scaries/)."},
       {"t":"p","text":"You remember the morning you decided to do something about it. You were at the swimming pool with your son, mentally rehearsing how you’d open the call. He asked if you’d seen him swim a whole length without putting his feet down."},
       {"t":"p","text":"You’d been looking straight at him and you’d missed it."},
       {"t":"p","text":"A couple of months later you’re sleeping better. You know exactly how your son’s getting on with his swimming. You’re spending less time [going over work in your head](/cant-switch-off-from-work/) in the evenings."},

@@ -4,7 +4,7 @@ URL: `/toxic-productivity/`
 
 Title tag: `Toxic productivity and why your hobbies feel like work`
 
-Meta description: `You’ve spent two hours playing guitar with friends and feel guilty for missing practice. A therapist explains how to keep the challenge and enjoy your hobby.`
+Meta description: `Two hours of guitar with friends, and you still feel guilty about missing practice? A therapist on toxic productivity and keeping a hobby enjoyable.`
 
 H1: `Toxic productivity and why your hobbies feel like work`
 
@@ -277,6 +277,10 @@ Assign `#work-with-me` to the final commercial CTA H2. Keep it outside the conte
 - Copy: `If you feel you have to earn every evening off, tell me what happens when you take one. We can use a free 30-minute chat to see whether I can help.`
 - Button label: `Book a free chat`.
 - Destination: `/contact/`.
+
+### December 2026 revision
+
+December 2026 SEO pass (approved targeted copy change): the Part 1 meta description now names toxic productivity, the subject of the title and H1. The article itself is unchanged.
 
 ## PART 4 — QA
 

@@ -66,6 +66,15 @@
     ['therapy-for-men', 'Agreeing can end an uncomfortable conversation quickly', '/people-pleasing-in-men/'],
     ['relationship-problems-men', 'Avoiding conflict can reduce tension in the moment and build resentment over time', '/people-pleasing-in-men/'],
     ['executive-burnout-therapy', 'You keep saying yes because dropping something feels irresponsible', '/people-pleasing-in-men/'],
+    // December 2026 SEO pass: wording that already describes a newer guide.
+    ['home', 'A well-paid role can be difficult to leave when a family depends on the income', '/i-hate-my-job-but-it-pays-well/'],
+    ['therapy-vs-coaching', 'Leaving a well-paid job', '/i-hate-my-job-but-it-pays-well/'],
+    ['individual-psychotherapy', 'snapping at people you care about', '/why-do-i-snap-at-my-partner/'],
+    ['achievement-self-worth', 'can feel good and still become the new normal very quickly', '/arrival-fallacy/'],
+    ['achievement-self-worth', 'achievement gradually becomes one of the main ways they regulate how they feel about themselves', '/blog/who-are-you-if-you-are-not-crushing-it/'],
+    ['therapy-for-software-engineers', 'keep monitoring after a capable colleague has taken over', '/hyper-responsibility-at-work/'],
+    ['considering-therapy', 'understanding a pattern intellectually does not always change what happens', '/too-self-aware-for-therapy/'],
+    ['considering-therapy', 'whether your current therapy is working', '/therapy-not-working/'],
     // The thinking behind my work: a phrase that already says what one
     // movement of the map is about links to that movement on /undisguised/, at
     // most one per page. Phrases about the person, never about the therapy's

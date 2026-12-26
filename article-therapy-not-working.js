@@ -107,7 +107,7 @@ window.SITE_ARTICLE_PAGES["therapy-not-working"] = {
       "text": "Imagine you’re a product manager. Every other Monday you show a group of customers what your team’s been building. You used to enjoy these calls. One went badly in September and you’ve been dreading them ever since."
     }, {
       "t": "p",
-      "text": "The demo lasts twenty minutes. By the time you contacted a therapist about your [anxiety at work](/work-anxiety/), you were losing most of the preceding Sunday to it."
+      "text": "The demo lasts twenty minutes. By the time you contacted a therapist about your [anxiety at work](/work-anxiety/), you were [losing most of the preceding Sunday to it](/sunday-scaries/)."
     }, {
       "t": "p",
       "text": "You remember the morning you decided to do something about it. You were at the swimming pool with your son, mentally rehearsing how you’d open the call. He asked if you’d seen him swim a whole length without putting his feet down."

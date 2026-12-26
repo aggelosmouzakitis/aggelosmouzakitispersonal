@@ -266,7 +266,7 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
       "text": "There is nothing particularly concerning about doing this occasionally. However, if you approach most of your waking hours in this manner, **it becomes quite difficult to spend time doing something without evaluating whether you are doing it well enough**."
     }, {
       "t": "p",
-      "text": "The same tendency can appear during leisure. A walk becomes an opportunity to listen to a business podcast. A hobby becomes a potential side hustle. A weekend away becomes a chance to work out whether you should move somewhere else."
+      "text": "The same tendency can appear during leisure. A walk becomes an opportunity to listen to a business podcast. [A hobby becomes a potential side hustle](/toxic-productivity/). A weekend away becomes a chance to work out whether you should move somewhere else."
     }, {
       "t": "p",
       "text": "**Even relaxing starts to require a justification.**"

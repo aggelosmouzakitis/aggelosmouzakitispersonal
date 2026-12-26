@@ -373,7 +373,7 @@ window.SITE_ARTICLE_PAGES["people-pleasing-in-men"] = {
     "id": "when-therapy-can-help-with-people-pleasing",
     "blocks": [{
       "t": "p",
-      "text": "Therapy may be worth considering when the same pattern keeps appearing across work, family and romantic relationships, especially if you already know what you should say but find yourself unable to say it. Another reason is when resentment, guilt, withdrawal or recurring broken commitments are changing how people close to you experience the relationship."
+      "text": "Therapy may be worth considering when the same pattern keeps appearing across work, family and romantic relationships, especially if [you already know what you should say but find yourself unable to say it](/too-self-aware-for-therapy/). Another reason is when resentment, guilt, withdrawal or recurring broken commitments are changing how people close to you experience the relationship."
     }, {
       "t": "p",
       "text": "We might begin with something specific: the last time you said yes and regretted it. What was being asked, what did you imagine would happen if you refused, and when did you realise the promise would cost more than you wanted? We can look at whether the same expectation appears with your parents, your employer or your partner, without deciding in advance that they are all the same problem."

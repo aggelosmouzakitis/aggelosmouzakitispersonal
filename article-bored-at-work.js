@@ -349,7 +349,7 @@ window.SITE_ARTICLE_PAGES["bored-at-work"] = {
       "h3": "Is it OK to stay in an easy job I find boring?",
       "blocks": [{
         "t": "p",
-        "text": "Yes. A predictable job that pays well and leaves you free at five can be an excellent deal. I’d want to know whether you’re getting the life you took the easier job for. If you moved so you could collect your daughter from school, how much do you enjoy the walk home with her? That counts in the decision too."
+        "text": "Yes. [A predictable job that pays well](/i-hate-my-job-but-it-pays-well/) and leaves you free at five can be an excellent deal. I’d want to know whether you’re getting the life you took the easier job for. If you moved so you could collect your daughter from school, how much do you enjoy the walk home with her? That counts in the decision too."
       }]
     }, {
       "t": "sub",

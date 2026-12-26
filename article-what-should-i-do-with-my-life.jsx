@@ -93,7 +93,7 @@ window.SITE_ARTICLE_PAGES["what-should-i-do-with-my-life"] = {
       {"t":"p","text":"What I found interesting was that I was quite enjoying the unnecessary urgency. For a moment, a completely ordinary task had become a little challenge. I could be efficient, accomplish something and experience a small sense of achievement."},
       {"t":"p","text":"The alternative was simply going to the supermarket."},
       {"t":"p","text":"There is nothing particularly concerning about doing this occasionally. However, if you approach most of your waking hours in this manner, **it becomes quite difficult to spend time doing something without evaluating whether you are doing it well enough**."},
-      {"t":"p","text":"The same tendency can appear during leisure. A walk becomes an opportunity to listen to a business podcast. A hobby becomes a potential side hustle. A weekend away becomes a chance to work out whether you should move somewhere else."},
+      {"t":"p","text":"The same tendency can appear during leisure. A walk becomes an opportunity to listen to a business podcast. [A hobby becomes a potential side hustle](/toxic-productivity/). A weekend away becomes a chance to work out whether you should move somewhere else."},
       {"t":"p","text":"**Even relaxing starts to require a justification.**"},
       {"t":"sub","h3":"When leisure feels like wasted time", "blocks": [
         {"t":"p","text":"In 2021, researchers published a particularly interesting series of four studies involving 1,310 participants. They examined how people’s beliefs about leisure influenced their enjoyment of it."},
