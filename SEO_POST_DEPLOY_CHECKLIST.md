@@ -158,7 +158,7 @@ open "https://search.google.com/search-console"
 open "https://www.bing.com/webmasters"
 
 # IndexNow: confirm the key file is live BEFORE submitting
-curl -s "$SITE/f4a06bec48967c20f68efb4d562c6b71.txt"   # must print the key, nothing else
+curl -s "$SITE/2d3054e7c5b14314a81cddc8ca7c25a9.txt"   # must print the key, nothing else
 npm run seo:indexnow                                    # every sitemap URL (61)
 
 # the retired URLs too, so they get re-crawled and dropped

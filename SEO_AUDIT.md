@@ -185,7 +185,7 @@ Deliberately excluded and `noindex`: `/founders/`, `/solopreneurs/`, `/getinterv
 
 IndexNow was **not** implemented before; it is now.
 
-- Key file: **`f4a06bec48967c20f68efb4d562c6b71.txt`** at the repo root, containing only that key. IndexNow keys are public by design — Bing fetches `https://aggelosmouzakitis.com/f4a06bec48967c20f68efb4d562c6b71.txt` to confirm domain control, so **this file must stay deployed for as long as the key is in use**.
+- Key file: **`2d3054e7c5b14314a81cddc8ca7c25a9.txt`** at the repo root, containing only that key. IndexNow keys are public by design — Bing fetches `https://aggelosmouzakitis.com/2d3054e7c5b14314a81cddc8ca7c25a9.txt` to confirm domain control, so **this file must stay deployed for as long as the key is in use**.
 - Submitter: `scripts/seo/indexnow.js`, which reads the key file and posts to `api.indexnow.org`.
 
 ```bash
