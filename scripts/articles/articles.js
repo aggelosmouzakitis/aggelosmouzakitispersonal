@@ -631,6 +631,31 @@ const ARTICLES = [
     schemaImage: 'author',
     links: {},
   },
+  {
+    slug: 'why-do-i-snap-at-my-partner',
+    brief: 'content/articles/why-do-i-snap-at-my-partner.md',
+    // Europe/Dublin is on GMT (+00:00). The build time, provisionally: at
+    // release, change this to the actual time and re-run the pipeline.
+    published: '2026-12-26T21:04:00+00:00',
+    // First publication: no dateModified, no schemaModified.
+    modified: null,
+    category: 'Article',
+    readTime: '12 min read',
+    authorImage: '/img/aggelos-about.webp',
+    authorImageSize: [840, 1050],
+    related: { label: 'Work & Relationships', href: '/work-affecting-relationship/' },
+    // Ordinary paragraphs otherwise: no table or callout.
+    callout: null,
+    // "Use the built-in notice treatment … Keep the whole section visible,
+    // including the UK and Ireland links." The opening section links to it.
+    notice: 'When your partner is afraid of your reaction',
+    // Headline, deck and body including FAQ; not the contents, references
+    // or invitation.
+    wordCount: ['headline', 'deck', 'body'],
+    // Portrait on the Person node.
+    schemaImage: 'author',
+    links: {},
+  },
   // The four essays the canonical copy features on /blog/, brought back from
   // the archive at their original URLs (from-archive.js): text word for word,
   // first publication dates kept, the canonical entries made real.
