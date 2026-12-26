@@ -22,7 +22,7 @@ window.SITE_ARTICLE_PAGES["perfectionism-at-work"] = {
   "toc": {"label":"On this page","items":[{"label":"High standards and perfectionism are not automatically the same thing","id":"high-standards-and-perfectionism"},{"label":"What perfectionism looks like at work","id":"what-perfectionism-looks-like"},{"label":"How perfectionism causes procrastination","id":"perfectionism-and-procrastination"},{"label":"Perfectionism and imposter syndrome","id":"perfectionism-and-imposter-syndrome"},{"label":"Perfectionism and burnout","id":"perfectionism-and-burnout"},{"label":"Why seniority can make perfectionism worse","id":"seniority-and-perfectionism"},{"label":"Why “just lower your standards” is bad advice","id":"context-dependent-quality"},{"label":"How to reduce the cost without becoming mediocre","id":"reduce-the-cost-of-perfectionism"},{"label":"When perfectionism becomes a psychotherapy issue","id":"when-psychotherapy-is-useful"},{"label":"Frequently asked questions","id":"frequently-asked-questions"},{"label":"References","id":"references"}]},
   "intro": [
     {"t":"p","text":"The report already answers the question. You spend another hour changing its wording, then reopen it after dinner. Meanwhile, the decision it was supposed to inform is waiting. You know the extra work is becoming disproportionate, but sending it still feels premature."},
-    {"t":"p","text":"Perfectionism at work can make stopping difficult even when you understand the requirements. Sometimes you are addressing a genuine quality problem. Sometimes you are trying to prevent criticism or escape the feeling that you have not done enough. Both can happen within the same task."},
+    {"t":"p","text":"Perfectionism at work means holding yourself to excessively high standards and judging yourself harshly when you fall short of them. It can make stopping difficult even when you understand the requirements. Sometimes you are addressing a genuine quality problem. Sometimes you are trying to prevent criticism or escape the feeling that you have not done enough. Both can happen within the same task."},
     {"t":"p","text":"The useful question is what the additional effort achieves, including what it prevents you from doing elsewhere. A worthwhile change must preserve the standards the job requires while addressing effort that has become difficult to justify."}
   ],
   "sections": [
@@ -116,5 +116,5 @@ window.SITE_ARTICLE_PAGES["perfectionism-at-work"] = {
     ]}
   ],
   "cta": {"id":"discuss-what-makes-stopping-difficult","eyebrow":"WORK WITH ME","h2":"Discuss what makes stopping difficult","text":"I work with professionals whose concerns about mistakes, criticism or performance keep shaping how they work. In a free 30-minute chat, we can talk through the situation and what you have already tried, and I’ll offer my perspective on the pattern you want to change.","button":{"label":"Book a free chat","href":"/contact/"}},
-  "wordCount": 2343
+  "wordCount": 2361
 };

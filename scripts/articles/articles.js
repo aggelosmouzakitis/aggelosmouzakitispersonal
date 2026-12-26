@@ -227,7 +227,7 @@ const ARTICLES = [
   },
   {
     slug: 'high-functioning-burnout',
-    contextLinks: [['Stress and burnout overlap', '/burnout-vs-stress-depression/'], ['Therapy can help with recurring patterns and distress', '/executive-burnout-therapy/']],
+    contextLinks: [['A quiz may prompt useful questions', '/free-tools/burned-out/'], ['Stress and burnout overlap', '/burnout-vs-stress-depression/'], ['Therapy can help with recurring patterns and distress', '/executive-burnout-therapy/']],
     brief: 'content/articles/high-functioning-burnout.md',
     // A substantive replacement of the essay published at
     // /blog/high-functioning-burnout-pandemic/ on 16 April 2026 (its archived

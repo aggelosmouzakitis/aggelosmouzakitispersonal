@@ -17,7 +17,7 @@ Some work needs exceptional care. The difficulty begins when extra checking, pre
 
 The report already answers the question. You spend another hour changing its wording, then reopen it after dinner. Meanwhile, the decision it was supposed to inform is waiting. You know the extra work is becoming disproportionate, but sending it still feels premature.
 
-Perfectionism at work can make stopping difficult even when you understand the requirements. Sometimes you are addressing a genuine quality problem. Sometimes you are trying to prevent criticism or escape the feeling that you have not done enough. Both can happen within the same task.
+Perfectionism at work means holding yourself to excessively high standards and judging yourself harshly when you fall short of them. It can make stopping difficult even when you understand the requirements. Sometimes you are addressing a genuine quality problem. Sometimes you are trying to prevent criticism or escape the feeling that you have not done enough. Both can happen within the same task.
 
 The useful question is what the additional effort achieves, including what it prevents you from doing elsewhere. A worthwhile change must preserve the standards the job requires while addressing effort that has become difficult to justify.
 
@@ -280,6 +280,10 @@ Omit `FAQPage` added solely for Google rich results. Google's [Search documentat
 ### Fidelity instruction
 
 The article Markdown is the editorial source of truth. Claude Code must preserve wording, paragraph boundaries, heading hierarchy, bold emphasis, links, lists, tables, FAQ wording, reference content and CTA wording. Claude Code handles implementation and styling, not editorial rewriting.
+
+### December 2026 revision
+
+December 2026 SEO pass (approved targeted copy change): the second opening paragraph now begins by defining perfectionism at work. No other wording changes.
 
 ## PART 4 — IMPLEMENTATION QA
 

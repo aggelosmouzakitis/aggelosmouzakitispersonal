@@ -344,7 +344,7 @@ window.SITE_COPY = {
       "url": "/work-with-me/",
       "type": "hub",
       "seoTitle": "Psychotherapy, Couples Therapy & Coaching | Aggelos Mouzakitis",
-      "metaDescription": "Individual psychotherapy, couples therapy and professional coaching with Aggelos Mouzakitis. Online work for relationships, burnout, anxiety, career decisions and professional problems.",
+      "metaDescription": "Online individual psychotherapy, couples therapy and professional coaching with Aggelos Mouzakitis, for relationships, burnout, anxiety and career decisions.",
       "hero": {
         "eyebrow": "WORK WITH ME",
         "h1": "Three ways to work together.",
@@ -1047,7 +1047,7 @@ window.SITE_COPY = {
       "url": "/therapy-vs-coaching/",
       "type": "resource",
       "seoTitle": "Therapy vs Coaching: Which Fits Your Situation?",
-      "metaDescription": "A practical guide to the difference between psychotherapy and professional coaching, especially for career decisions, anxiety, recurring patterns and problems that cross between work and personal life.",
+      "metaDescription": "Therapist, career coach, life coach or counsellor? How they differ, what each could ask about the same promotion offer and which one fits your situation.",
       "hero": {
         "eyebrow": "THERAPY VS COACHING",
         "h1": "Therapy or coaching?",
@@ -1902,7 +1902,7 @@ window.SITE_COPY = {
       "url": "/greek-speaking-psychotherapist/",
       "type": "audience",
       "seoTitle": "Greek-Speaking Psychotherapist Online | Aggelos Mouzakitis",
-      "metaDescription": "Online psychotherapy in Greek or English with a Greek-speaking psychotherapist, especially for Greeks living abroad and people working in tech and international careers.",
+      "metaDescription": "Online psychotherapy in Greek or English with a BACP-registered, Greek-speaking psychotherapist, for Greeks living abroad and people in international careers.",
       "hero": {
         "eyebrow": "GREEK-SPEAKING PSYCHOTHERAPY",
         "h1": "Online psychotherapy in Greek or English.",
@@ -3102,8 +3102,8 @@ window.SITE_COPY = {
       "name": "Considering Therapy",
       "url": "/considering-therapy/",
       "type": "resource",
-      "seoTitle": "Considering Therapy? What to Expect | Aggelos Mouzakitis",
-      "metaDescription": "A plain explanation of what psychotherapy with Aggelos Mouzakitis is like, what happens in sessions, how often therapy meets and whether it may fit.",
+      "seoTitle": "Considering Therapy? How to Choose & What to Expect",
+      "metaDescription": "How to choose a therapist, two questions to ask in a first conversation, what sessions with Aggelos Mouzakitis are like and how often therapy meets.",
       "hero": {
         "eyebrow": "CONSIDERING THERAPY",
         "h1": "Considering therapy?",
@@ -3763,7 +3763,7 @@ window.SITE_COPY = {
         "id": "are-you-burned-out",
         "blocks": [{
           "t": "p",
-          "text": "This short check-in looks at recovery, motivation, irritability, work after hours and what happens when you get time away."
+          "text": "This short check-in looks at exhaustion, concentration, workload, boredom and what happens to your energy after a few restful days."
         }, {
           "t": "ctas",
           "items": [{
@@ -3827,7 +3827,7 @@ window.SITE_COPY = {
       "url": "/blog/",
       "type": "writing",
       "seoTitle": "Writing on Work, Relationships & Psychotherapy | Aggelos Mouzakitis",
-      "metaDescription": "Essays on work, ambition, burnout, relationships, career decisions, anxiety, achievement and the psychological life behind demanding careers.",
+      "metaDescription": "Guides and essays on burnout, work anxiety, career decisions, relationships and choosing a therapist, by BACP-registered psychotherapist Aggelos Mouzakitis.",
       "navLabel": "Writing",
       "hero": {
         "eyebrow": "WRITING",

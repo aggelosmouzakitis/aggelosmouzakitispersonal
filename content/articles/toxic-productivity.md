@@ -22,7 +22,7 @@ You could go into the app and add the two hours manually.
 
 It feels a bit like cheating, though.
 
-**A hobby can start to feel like work when you need to show some progress to justify the time you spent on it.** [Toxic productivity](https://www.health.harvard.edu/mind-and-mood/beyond-the-grind-toxic-productivity-and-how-it-sabotages-your-well-being) is an informal term for the pressure to keep getting things done even at a cost to your wellbeing.
+**A hobby can start to feel like work when you need to show some progress to justify the time you spent on it.** [Toxic productivity](https://www.harvardhealth.org/mind-and-mood/beyond-the-grind-toxic-productivity-and-how-it-sabotages-your-well-being) is an informal term for the pressure to keep getting things done even at a cost to your wellbeing.
 
 I’m inclined to agree with you about the app. If it’s asking whether you did the exercises your teacher gave you, the honest answer is no. I’m more interested in what happens tomorrow.
 
@@ -216,7 +216,7 @@ You can bring that concern up in the first session. I’d want to know which par
 
 ## References
 
-1. Salamon, M. (2024). [Beyond the grind: Toxic productivity and how it sabotages your well-being](https://www.health.harvard.edu/mind-and-mood/beyond-the-grind-toxic-productivity-and-how-it-sabotages-your-well-being). *Harvard Health Publishing*.
+1. Salamon, M. (2024). [Beyond the grind: Toxic productivity and how it sabotages your well-being](https://www.harvardhealth.org/mind-and-mood/beyond-the-grind-toxic-productivity-and-how-it-sabotages-your-well-being). *Harvard Health Publishing*.
 2. Harkin, B., et al. (2016). [Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence](https://pubmed.ncbi.nlm.nih.gov/26479070/). *Psychological Bulletin*, 142(2), 198–229.
 3. Etkin, J. (2016). [The hidden cost of personal quantification](https://doi.org/10.1093/jcr/ucv095). *Journal of Consumer Research*, 42(6), 967–984.
 4. Silverman, J. & Barasch, A. (2023). [On or off track: How (broken) streaks affect consumer decisions](https://doi.org/10.1093/jcr/ucac029). *Journal of Consumer Research*, 49(6), 1095–1117.

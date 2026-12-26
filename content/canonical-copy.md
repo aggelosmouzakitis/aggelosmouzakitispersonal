@@ -86,15 +86,15 @@ Confidentiality
 |---:|---|---|---|---|---|
 | 1 | Homepage | / | Aggelos Mouzakitis \| Psychotherapist for Men in Tech & Business | Online psychotherapy primarily for men in tech, startups and demanding careers, with Aggelos Mouzakitis, BACP-registered psychotherapist. | Therapy for men in tech, startups and demanding careers. |
 | 2 | About | /about/ | About Aggelos Mouzakitis \| Psychotherapist & Tech Background | About Aggelos Mouzakitis, BACP-registered psychotherapist with integrative, EMDR and somatic training and 18+ years in technology, product and growth. | I spent most of my career in product and growth before I became a psychotherapist. |
-| 3 | Work With Me | /work-with-me/ | Psychotherapy, Couples Therapy & Coaching \| Aggelos Mouzakitis | Individual psychotherapy, couples therapy and professional coaching with Aggelos Mouzakitis. Online work for relationships, burnout, anxiety, career decisions and professional problems. | Three ways to work together. |
+| 3 | Work With Me | /work-with-me/ | Psychotherapy, Couples Therapy & Coaching \| Aggelos Mouzakitis | Online individual psychotherapy, couples therapy and professional coaching with Aggelos Mouzakitis, for relationships, burnout, anxiety and career decisions. | Three ways to work together. |
 | 4 | Individual Psychotherapy | /individual-psychotherapy/ | Online Individual Psychotherapy \| Aggelos Mouzakitis | Online individual psychotherapy for relationships, burnout, anxiety, difficult decisions and recurring patterns, with a BACP-registered psychotherapist. | Individual psychotherapy for the parts of life that aren't resolving on their own. |
 | 5 | Couples Therapy | /couples-therapy/ | Online Couples Therapy \| Conflict, Distance & Work Pressure | Online couples therapy for recurring conflict, emotional distance and relationships affected by work, pressure and major life changes. | Online couples therapy for recurring conflict, distance and relationship strain. |
 | 6 | Professional Coaching | /professional-coaching/ | Career Coaching for Tech Professionals \| Aggelos Mouzakitis | Career and leadership coaching for experienced people in tech, startups and business with a real decision to make: leaving, going independent or stepping up. | Professional coaching for a decision you actually have to make. |
-| 7 | Therapy vs Coaching | /therapy-vs-coaching/ | Therapy vs Coaching: Which Fits Your Situation? | A practical guide to the difference between psychotherapy and professional coaching, especially for career decisions, anxiety, recurring patterns and problems that cross between work and personal life. | Therapy or coaching? |
+| 7 | Therapy vs Coaching | /therapy-vs-coaching/ | Therapy vs Coaching: Which Fits Your Situation? | Therapist, career coach, life coach or counsellor? How they differ, what each could ask about the same promotion offer and which one fits your situation. | Therapy or coaching? |
 | 8 | Men in Tech & Demanding Careers | /therapy-for-men-in-tech/ | Therapist for Men in Tech \| Online, UK & Europe | Online therapy for men in tech, business and demanding careers, from a BACP-registered psychotherapist with 18+ years in product and growth. | Therapy for men in tech, business and demanding careers. |
 | 9 | Founders & Business Owners | /therapy-for-founders/ | Therapist for Startup Founders & Entrepreneurs \| Online | Online psychotherapy for startup founders, entrepreneurs and business owners, with a BACP-registered therapist who built two startups himself. | Therapy for entrepreneurs, founders and business owners. |
 | 10 | Executives & Leaders | /therapy-for-executives/ | Executive Therapist \| Online Therapy for Senior Leaders | Confidential online psychotherapy for executives, directors and senior leaders, with a BACP-registered psychotherapist who spent 18+ years in technology. | Psychotherapy for executives and senior leaders. |
-| 11 | Greek-speaking Psychotherapy | /greek-speaking-psychotherapist/ | Greek-Speaking Psychotherapist Online \| Aggelos Mouzakitis | Online psychotherapy in Greek or English with a Greek-speaking psychotherapist, especially for Greeks living abroad and people working in tech and international careers. | Online psychotherapy in Greek or English. |
+| 11 | Greek-speaking Psychotherapy | /greek-speaking-psychotherapist/ | Greek-Speaking Psychotherapist Online \| Aggelos Mouzakitis | Online psychotherapy in Greek or English with a BACP-registered, Greek-speaking psychotherapist, for Greeks living abroad and people in international careers. | Online psychotherapy in Greek or English. |
 | 12 | Relationship Problems | /relationship-problems-men/ | Relationship Problems for Men \| Psychotherapy with Aggelos Mouzakitis | Psychotherapy for men dealing with recurring conflict, emotional distance, withdrawal, resentment, separation and difficult relationship patterns. | Individual psychotherapy for men dealing with relationship problems. |
 | 13 | Separation & Divorce | /separation-divorce-men/ | Therapy for Men Going Through Separation or Divorce \| Aggelos Mouzakitis | Online psychotherapy for men dealing with separation, divorce, relationship endings, anger, grief, difficult decisions and keeping the rest of life functioning. | Psychotherapy during separation, divorce or the end of a long relationship. |
 | 14 | When Work Is Affecting Your Relationship | /work-affecting-relationship/ | When Work Is Affecting Your Relationship \| Psychotherapy | Psychotherapy for when work, ambition, burnout or professional pressure is creating distance, conflict or resentment in a relationship. | When work is starting to damage the relationship. |
@@ -102,11 +102,11 @@ Confidentiality
 | 16 | Career Change & Decisions | /career-transition-therapy/ | Therapy for Career Change & Difficult Career Decisions | Psychotherapy for career change, job loss and difficult career decisions when work, identity, fear and self-worth have become difficult to separate. | Therapy for career change and difficult career decisions. |
 | 17 | Anxiety & Overthinking | /anxiety-overthinking/ | Therapy for Anxiety & Overthinking \| Aggelos Mouzakitis | Online psychotherapy for anxiety, overthinking, constant scenario-running and difficult decisions, particularly for men in tech and demanding careers. | Therapy for anxiety and overthinking. |
 | 18 | Achievement, Failure & Self-Worth | /achievement-self-worth/ | Therapy for Achievement, Perfectionism & Self-Worth \| Aggelos Mouzakitis | Psychotherapy for people whose self-worth has become closely tied to achievement, performance, comparison, perfectionism or fear of failure. | Psychotherapy for achievement, perfectionism and self-worth. |
-| 19 | Considering Therapy | /considering-therapy/ | Considering Therapy? What to Expect \| Aggelos Mouzakitis | A plain explanation of what psychotherapy with Aggelos Mouzakitis is like, what happens in sessions, how often therapy meets and whether it may fit. | Considering therapy? |
+| 19 | Considering Therapy | /considering-therapy/ | Considering Therapy? How to Choose & What to Expect | How to choose a therapist, two questions to ask in a first conversation, what sessions with Aggelos Mouzakitis are like and how often therapy meets. | Considering therapy? |
 | 20 | FAQ | /faq/ | Psychotherapy FAQ \| Aggelos Mouzakitis | Practical answers about services, session length, frequency, fees, confidentiality, languages and online psychotherapy with Aggelos Mouzakitis. | Practical questions about working together. |
 | 21 | Reviews | /reviews/ | Reviews & Client Feedback \| Aggelos Mouzakitis | Feedback from psychotherapy clients and from people Aggelos Mouzakitis has worked with through mentoring and professional advisory conversations. | Feedback from people I have worked with. |
 | 22 | Free Tools | /free-tools/ | Free Tools for Burnout & Career Decisions \| Aggelos Mouzakitis | Short reflection tools for burnout, difficult career decisions and situations where work has become hard to separate from the rest of life. | Three short reflection tools. |
-| 23 | Writing | /blog/ | Writing on Work, Relationships & Psychotherapy \| Aggelos Mouzakitis | Essays on work, ambition, burnout, relationships, career decisions, anxiety, achievement and the psychological life behind demanding careers. | Writing on work, relationships and psychotherapy. |
+| 23 | Writing | /blog/ | Writing on Work, Relationships & Psychotherapy \| Aggelos Mouzakitis | Guides and essays on burnout, work anxiety, career decisions, relationships and choosing a therapist, by BACP-registered psychotherapist Aggelos Mouzakitis. | Writing on work, relationships and psychotherapy. |
 | 24 | Contact | /contact/ | Book a Free 30-Minute Chat \| Aggelos Mouzakitis | Talk through whatever is weighing on you in a free, confidential 30-minute conversation with Aggelos Mouzakitis. No sales pitch and no obligation to continue. | Let’s talk. |
 | 25 | Confidentiality | /confidentiality/ | Confidentiality \| Aggelos Mouzakitis | Information about confidentiality, clinical supervision, records, communication and the limits that apply to psychotherapy with Aggelos Mouzakitis. | Confidentiality |
 | 26 | The Thinking Behind My Work | /undisguised/ | The Thinking Behind My Work \| Aggelos Mouzakitis | The thinking behind Aggelos Mouzakitis’s work: understanding what drives us, questioning the roles we’ve learned to play and making more deliberate choices. | The thinking behind my work. |
@@ -308,7 +308,7 @@ If something is weighing on you, we can spend 30 minutes talking it through. I'l
 
 **URL:** `/work-with-me/`  
 **SEO title:** Psychotherapy, Couples Therapy & Coaching | Aggelos Mouzakitis  
-**Meta description:** Individual psychotherapy, couples therapy and professional coaching with Aggelos Mouzakitis. Online work for relationships, burnout, anxiety, career decisions and professional problems.
+**Meta description:** Online individual psychotherapy, couples therapy and professional coaching with Aggelos Mouzakitis, for relationships, burnout, anxiety and career decisions.
 
 ## Hero
 
@@ -706,7 +706,7 @@ If something is weighing on you, we can spend 30 minutes talking it through. I'l
 
 **URL:** `/therapy-vs-coaching/`  
 **SEO title:** Therapy vs Coaching: Which Fits Your Situation?  
-**Meta description:** A practical guide to the difference between psychotherapy and professional coaching, especially for career decisions, anxiety, recurring patterns and problems that cross between work and personal life.
+**Meta description:** Therapist, career coach, life coach or counsellor? How they differ, what each could ask about the same promotion offer and which one fits your situation.
 
 ## Hero
 
@@ -1186,7 +1186,7 @@ If something is weighing on you, we can spend 30 minutes talking it through. I'l
 
 **URL:** `/greek-speaking-psychotherapist/`  
 **SEO title:** Greek-Speaking Psychotherapist Online | Aggelos Mouzakitis  
-**Meta description:** Online psychotherapy in Greek or English with a Greek-speaking psychotherapist, especially for Greeks living abroad and people working in tech and international careers.
+**Meta description:** Online psychotherapy in Greek or English with a BACP-registered, Greek-speaking psychotherapist, for Greeks living abroad and people in international careers.
 
 ## Hero
 
@@ -1874,8 +1874,8 @@ If something is weighing on you, we can spend 30 minutes talking it through. I'l
 # 19. Considering Therapy
 
 **URL:** `/considering-therapy/`  
-**SEO title:** Considering Therapy? What to Expect | Aggelos Mouzakitis  
-**Meta description:** A plain explanation of what psychotherapy with Aggelos Mouzakitis is like, what happens in sessions, how often therapy meets and whether it may fit.
+**SEO title:** Considering Therapy? How to Choose & What to Expect  
+**Meta description:** How to choose a therapist, two questions to ask in a first conversation, what sessions with Aggelos Mouzakitis are like and how often therapy meets.
 
 ## Hero
 
@@ -2242,7 +2242,7 @@ They are not clinical assessments and they do not produce a diagnosis. They are 
 
 ## Are you burned out?
 
-This short check-in looks at recovery, motivation, irritability, work after hours and what happens when you get time away.
+This short check-in looks at exhaustion, concentration, workload, boredom and what happens to your energy after a few restful days.
 
 **Take the burnout check-in →**  
 *About 5 minutes*
@@ -2272,7 +2272,7 @@ There is no ideal score. The result gives you a more precise description of the 
 **URL:** `/blog/`  
 **Navigation label:** Writing  
 **SEO title:** Writing on Work, Relationships & Psychotherapy | Aggelos Mouzakitis  
-**Meta description:** Essays on work, ambition, burnout, relationships, career decisions, anxiety, achievement and the psychological life behind demanding careers.
+**Meta description:** Guides and essays on burnout, work anxiety, career decisions, relationships and choosing a therapist, by BACP-registered psychotherapist Aggelos Mouzakitis.
 
 ## Hero
 

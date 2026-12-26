@@ -85,7 +85,7 @@ window.SITE_ARTICLE_PAGES["imposter-syndrome-at-work"] = {
     "id": "what-imposter-syndrome-at-work-means",
     "blocks": [{
       "t": "p",
-      "text": "You know that people regard you as capable, but suspect they have overestimated you. You explain success through timing, somebody else’s help or effort you believe a genuinely competent person would not need. A mistake seems to carry more weight than several successful projects."
+      "text": "Imposter syndrome at work is the persistent feeling that other people have overestimated you, even when there is good evidence that you can do the job. You explain success through timing, somebody else’s help or effort you believe a genuinely competent person would not need. A mistake seems to carry more weight than several successful projects."
     }, {
       "t": "p",
       "text": "Researchers often call this the *impostor phenomenon*. “Imposter” and “impostor” are both used; “syndrome” is the familiar public term. **It is not a formal mental-health diagnosis.** A [systematic review of the research](https://link.springer.com/article/10.1007/s11606-019-05364-1) describes persistent doubt despite evidence of accomplishment, across different professional groups and career stages."
@@ -314,5 +314,5 @@ window.SITE_ARTICLE_PAGES["imposter-syndrome-at-work"] = {
       "href": "/contact/"
     }
   },
-  "wordCount": 2528
+  "wordCount": 2540
 };

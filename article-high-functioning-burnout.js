@@ -267,7 +267,7 @@ window.SITE_ARTICLE_PAGES["high-functioning-burnout"] = {
       "h3": "Is there a high-functioning burnout test?",
       "blocks": [{
         "t": "p",
-        "text": "There is no established diagnostic test for a distinct condition called high-functioning burnout. Research questionnaires assess aspects of burnout, but that differs from diagnosing you. The [Maslach Burnout Inventory’s publisher](https://www.mindgarden.com/117-maslach-burnout-inventory-mbi) explicitly describes its clinical diagnostic limitations. A quiz may prompt useful questions; a reassuring score should not override persistent symptoms or replace a professional assessment. Avoid treating a threshold as proof that you are well or unwell."
+        "text": "There is no established diagnostic test for a distinct condition called high-functioning burnout. Research questionnaires assess aspects of burnout, but that differs from diagnosing you. The [Maslach Burnout Inventory’s publisher](https://www.mindgarden.com/117-maslach-burnout-inventory-mbi) explicitly describes its clinical diagnostic limitations. [A quiz may prompt useful questions](/free-tools/burned-out/); a reassuring score should not override persistent symptoms or replace a professional assessment. Avoid treating a threshold as proof that you are well or unwell."
       }]
     }, {
       "t": "sub",

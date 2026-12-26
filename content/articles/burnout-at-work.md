@@ -29,7 +29,7 @@ Researchers use different models and questionnaires, which complicates compariso
 
 ## The main signs of burnout at work
 
-Look for changes from your usual way of working. A difficult week tells you less than a pattern that keeps returning or gradually becomes normal.
+Look for changes from your usual way of working. A difficult week tells you less than a pattern that keeps returning or gradually becomes normal. If you'd find it easier to answer specific questions, my [free burnout check-in](/free-tools/burned-out/) has 20 about the past six weeks. It can't diagnose you.
 
 ### Exhaustion
 
@@ -167,9 +167,11 @@ After absence, agree duties as well as hours, and decide in advance how you will
 
 ## How long does it take to recover from burnout?
 
-Usually longer than a fortnight's holiday, and rarely on a date anyone can honestly promise in advance. Some people notice real improvement within weeks of the pressure easing. Others, particularly after months of severe exhaustion or with depression alongside it, take many months to feel like themselves again. A fixed timeline is unreliable because recovery depends less on the calendar than on what changes: how depleted you became, whether sleep and other health problems improve, and whether the job you go back to is the one that wore you down.
+Recovering from burnout usually takes longer than a fortnight's holiday, and nobody can honestly promise you a date. You might feel better within weeks of the pressure easing. After severe exhaustion, it can take many months and sometimes years. A fixed timeline is unreliable because recovery depends less on the calendar than on what changes: how depleted you became, whether sleep and other health problems improve, and whether the job you go back to is the one that wore you down.
 
-Studies also measure different things. Lower questionnaire scores, returning to work and feeling well enough for ordinary life are different outcomes, and they don't always arrive together. A [2023 systematic review of return-to-work support for people signed off with burnout](https://pubmed.ncbi.nlm.nih.gov/37500536/) found only eight eligible studies. In the one study that changed the workplace rather than only supporting the individual, 89% of people had returned to work 18 months later, compared with 73% of those who received the usual support. The authors could not draw firm conclusions, because the studies were few, varied and at moderate to high risk of bias. I'd read that as a reminder that a return is often measured in months and that what changes at work may matter, rather than as a timetable.
+The longest timelines come from people who became seriously unwell. Sweden has a separate diagnosis, exhaustion disorder, for severe exhaustion caused by long-lasting stress. [Researchers followed patients treated for it](https://pubmed.ncbi.nlm.nih.gov/32188513/) and found that about a third were still clinically exhausted seven years after first seeking care. That isn't a forecast for everyone who is burned out at work. It is a good reason to ask for help before you reach that point.
+
+Studies also measure different things. Lower questionnaire scores, returning to work and feeling well enough for ordinary life are different outcomes, and they don't always arrive together. A [2023 systematic review of return-to-work support for people signed off with burnout](https://pubmed.ncbi.nlm.nih.gov/37500536/) found only eight eligible studies, and just one of them showed a significant improvement. In that study, employees met their managers to work out what would make a return possible. After 18 months, 89% were back at work, compared with 73% of those who received the usual support. The authors could not draw firm conclusions, because the studies were few, varied and at moderate to high risk of bias. I'd read that as a reminder that a return is often measured in months and that what changes at work may matter, rather than as a timetable.
 
 It is more useful to ask what you would expect to see at each stage, and what you would decide if you saw it. Imagine you lead a team of engineers and your GP has signed you off for a month.
 
@@ -262,11 +264,12 @@ Burnout's occupational classification does not determine whether medication woul
 9. Aust B, Leduc C, Cresswell-Smith J, et al. [The effects of different types of organisational workplace mental health interventions on mental health and wellbeing in healthcare workers: a systematic review](https://link.springer.com/article/10.1007/s00420-024-02065-z). International Archives of Occupational and Environmental Health. 2024;97:485–522.
 10. Acas. [Mental health adjustments](https://www.acas.org.uk/reasonable-adjustments/mental-health-adjustments) and [Phased returns](https://www.acas.org.uk/returning-to-work-after-absence/phased-return-to-work). Guidance for Great Britain.
 11. Lambreghts C, Vandenbroeck S, Goorts K, Godderis L. [Return-to-work interventions for sick-listed employees with burnout: a systematic review](https://pubmed.ncbi.nlm.nih.gov/37500536/). Occupational and Environmental Medicine. 2023;80(9):538–544.
-12. Koutsimani P, Montgomery A, Georganta K. [The relationship between burnout, depression, and anxiety: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/30918490/). Frontiers in Psychology. 2019;10:284.
-13. Balia M, Zenasni F, Lepoittevin M, et al. [Biological markers of burnout severity: a systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13370058/). Stress and Health. 2026;42(4):e70205.
-14. NHS. [Tiredness and fatigue](https://www.nhs.uk/symptoms/tiredness-and-fatigue/), [Depression in adults: symptoms](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/) and [Where to get urgent help for mental health](https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/).
-15. Bianchi R, Schonfeld IS. [Examining the evidence base for burnout](https://academicworks.cuny.edu/gc_pubs/921/). Bulletin of the World Health Organization. 2023. Critical perspective on the burnout construct.
-16. NHS. [Antidepressants](https://www.nhs.uk/medicines/antidepressants/).
+12. Glise K, Wiegner L, Jonsdottir IH. [Long-term follow-up of residual symptoms in patients treated for stress-related exhaustion](https://pubmed.ncbi.nlm.nih.gov/32188513/). BMC Psychology. 2020;8:26. Patients treated for exhaustion disorder in Sweden.
+13. Koutsimani P, Montgomery A, Georganta K. [The relationship between burnout, depression, and anxiety: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/30918490/). Frontiers in Psychology. 2019;10:284.
+14. Balia M, Zenasni F, Lepoittevin M, et al. [Biological markers of burnout severity: a systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13370058/). Stress and Health. 2026;42(4):e70205.
+15. NHS. [Tiredness and fatigue](https://www.nhs.uk/symptoms/tiredness-and-fatigue/), [Depression in adults: symptoms](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/) and [Where to get urgent help for mental health](https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/).
+16. Bianchi R, Schonfeld IS. [Examining the evidence base for burnout](https://academicworks.cuny.edu/gc_pubs/921/). Bulletin of the World Health Organization. 2023. Critical perspective on the burnout construct.
+17. NHS. [Antidepressants](https://www.nhs.uk/medicines/antidepressants/).
 
 WORK WITH ME
 
@@ -340,7 +343,7 @@ Use the four questions and complete answers exactly as written. Render questions
 
 ### References
 
-Render the 16 numbered entries after the FAQ using the editorial reference treatment in the long-form styling direction. Retain author/institution names, source titles, publication details and links. Wrap long titles on mobile. Do not add naked URLs, convert references into cards or make the reference type too small to read.
+Render the 17 numbered entries after the FAQ using the editorial reference treatment in the long-form styling direction. Retain author/institution names, source titles, publication details and links. Wrap long titles on mobile. Do not add naked URLs, convert references into cards or make the reference type too small to read.
 
 ### Final CTA
 
@@ -375,7 +378,7 @@ Omit `FAQPage` markup for this page. Google has [retired FAQ rich results](https
 
 The article Markdown is the editorial source of truth. Claude Code must preserve wording, paragraph boundaries, heading hierarchy, bold emphasis, links, lists, tables, FAQ wording, reference content and CTA wording. The only planned content substitution is resolving the three explicitly marked internal-link destinations using confirmed URLs.
 
-December 2026 revision (approved targeted copy change): the recovery-time section was expanded in place to answer how long recovery takes, follow one hypothetical return through three stages and set out recovery while still working; the re-entry H3 and the first FAQ answer were shortened to point to it. Its anchor `#how-long-burnout-recovery-takes` is unchanged.
+December 2026 revision (approved targeted copy change): the recovery-time section was expanded in place to answer how long recovery takes, follow one hypothetical return through three stages and set out recovery while still working; the re-entry H3 and the first FAQ answer were shortened to point to it. Its anchor `#how-long-burnout-recovery-takes` is unchanged. The signs section also gains two sentences linking the free burnout check-in, and reference 12 (Glise et al., 2020) supports the severe end of the recovery range.
 
 Claude Code handles implementation and styling, not editorial rewriting. Do not add summaries, merge paragraphs, change the sequence, manufacture a medical review or turn the recovery section into a programme with promised outcomes.
 
@@ -389,7 +392,7 @@ Claude Code handles implementation and styling, not editorial rewriting. Do not 
 - [ ] Contextual internal and evidence links are crawlable and correct; all three missing-link markers are resolved before release.
 - [ ] One three-column stress table with three body rows, accessible headers and the explanatory paragraph immediately below it.
 - [ ] Urgent-help paragraph remains in the GP/therapist section; community accounts retain their qualifications.
-- [ ] Four visible FAQ questions and exact answers; 16 numbered references follow them with readable source details.
+- [ ] Four visible FAQ questions and exact answers; 17 numbered references follow them with readable source details.
 - [ ] One final CTA after References, with exact heading, copy, button and contact destination.
 - [ ] Mobile shows readable paragraphs, wrapping table/reference text, stacked author block and usable TOC/button targets without page overflow.
 - [ ] Valid `BlogPosting` data matches visible content, genuine dates and real image; no `FAQPage` or invented reviewer.

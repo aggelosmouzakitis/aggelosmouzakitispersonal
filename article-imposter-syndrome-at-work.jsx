@@ -27,7 +27,7 @@ window.SITE_ARTICLE_PAGES["imposter-syndrome-at-work"] = {
   ],
   "sections": [
     {"h2":"What imposter syndrome at work actually means","id":"what-imposter-syndrome-at-work-means", "blocks": [
-      {"t":"p","text":"You know that people regard you as capable, but suspect they have overestimated you. You explain success through timing, somebody else’s help or effort you believe a genuinely competent person would not need. A mistake seems to carry more weight than several successful projects."},
+      {"t":"p","text":"Imposter syndrome at work is the persistent feeling that other people have overestimated you, even when there is good evidence that you can do the job. You explain success through timing, somebody else’s help or effort you believe a genuinely competent person would not need. A mistake seems to carry more weight than several successful projects."},
       {"t":"p","text":"Researchers often call this the *impostor phenomenon*. “Imposter” and “impostor” are both used; “syndrome” is the familiar public term. **It is not a formal mental-health diagnosis.** A [systematic review of the research](https://link.springer.com/article/10.1007/s11606-019-05364-1) describes persistent doubt despite evidence of accomplishment, across different professional groups and career stages."},
       {"t":"p","text":"Imposter syndrome among high achievers is well discussed, but impressive credentials are not a requirement for taking distress seriously. You might have these feelings in one situation and feel comfortable elsewhere. A [review focused on the workplace](https://onlinelibrary.wiley.com/doi/full/10.1002/job.2733) considers both enduring tendencies and experiences shaped by circumstances."},
       {"t":"p","text":"The pattern can overlap with [work anxiety](/work-anxiety/). Worry about being exposed concerns perceived competence specifically; anxiety about work can also involve workload, job security or a difficult manager. Establish what the worry is about before choosing a response."}
@@ -113,5 +113,5 @@ window.SITE_ARTICLE_PAGES["imposter-syndrome-at-work"] = {
     ]}
   ],
   "cta": {"id":"discuss-the-pattern-behind-the-doubt","eyebrow":"WORK WITH ME","h2":"Discuss the pattern behind the doubt","text":"I work with professionals whose concerns about competence keep shaping how they work, even when the feedback is positive. In a free 30-minute chat, we can talk through the situation and the behaviour you want to change, and I’ll offer my perspective.","button":{"label":"Book a free chat","href":"/contact/"}},
-  "wordCount": 2528
+  "wordCount": 2540
 };

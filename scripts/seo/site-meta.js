@@ -141,7 +141,7 @@ function pageNodes(urlPath, name, crumb, type, trail) {
   const url = abs(urlPath);
   const nodes = [{
     '@type': type || 'WebPage', '@id': url + '#webpage', url, name,
-    isPartOf: { '@id': WEBSITE_ID }, inLanguage: 'en', about: { '@id': PERSON_ID },
+    isPartOf: { '@id': WEBSITE_ID }, inLanguage: 'en', publisher: { '@id': PERSON_ID },
   }];
   if (crumb) {
     const items = [{ '@type': 'ListItem', position: 1, name: 'Home', item: ORIGIN + '/' }];
@@ -156,7 +156,9 @@ function pageNodes(urlPath, name, crumb, type, trail) {
 // is the only type that matches what the visitor can do on the page.
 function toolNodes(urlPath, name, description) {
   const url = abs(urlPath);
-  return pageNodes(urlPath, name, name, 'WebPage', [['Free Tools', '/free-tools/']]).concat([{
+  const nodes = pageNodes(urlPath, name, name, 'WebPage', [['Free Tools', '/free-tools/']]);
+  nodes[0].mainEntity = { '@id': url + '#tool' };
+  return nodes.concat([{
     '@type': 'WebApplication', '@id': url + '#tool', name, url, description,
     browserRequirements: 'Requires JavaScript.', isAccessibleForFree: true,
     author: { '@id': PERSON_ID },
@@ -251,7 +253,7 @@ function faqOf(c) {
   if (!questions.length) throw new Error(`site-meta: ${c.url} is in FAQ_PAGES but shows no questions`);
   return questions;
 }
-const PAGE_TYPE = { about: 'ProfilePage', contact: 'ContactPage', 'free-tools': 'CollectionPage' };
+const PAGE_TYPE = { about: 'ProfilePage', contact: 'ContactPage', 'free-tools': 'CollectionPage', blog: 'CollectionPage' };
 // A page whose H1 changed after its share card was published gets a new card
 // file: /img/* is served immutable, so the old URL keeps the old picture.
 const OG_FILE = { 'free-tools': 'free-tools-2', contact: 'contact-3', undisguised: 'undisguised-2' };
@@ -291,7 +293,6 @@ function canonicalPage([id, priority, changefreq, crumb]) {
   const nodes = pageNodes(url, c.seoTitle, crumb, PAGE_TYPE[id], trail);
   if (id === 'about') {
     nodes[0].mainEntity = { '@id': PERSON_ID };
-    delete nodes[0].about;
     entry.schema = [PERSON_FULL, PRACTICE].concat(nodes);
     return entry;
   }
@@ -302,6 +303,7 @@ function canonicalPage([id, priority, changefreq, crumb]) {
       serviceType: SERVICE_TYPE[id] || 'Psychotherapy',
       url: abs(url), description, provider: { '@id': PERSON_ID },
     };
+    nodes[0].mainEntity = { '@id': service['@id'] };
     if (AUDIENCE[id]) service.audience = { '@type': 'Audience', audienceType: AUDIENCE[id] };
     nodes.push(Object.assign(service, {
       availableChannel: CHANNEL, areaServed: AREA_SERVED,
@@ -394,12 +396,13 @@ const PAGES = CANONICAL.map(canonicalPage).concat([
       'A 17-question reflection on five areas where work can cost more than it shows: switching off, recovery, an open decision, relationships and the weight of performance. A reflection tool, not a clinical assessment or diagnosis.'),
   },
   // ── The two free tools that stay public. Their pages are the tools
-  //    themselves; titles and descriptions are unchanged.
+  //    themselves. Titles use the words people search with (self-test, quiz);
+  //    the descriptions keep the limit: neither is a diagnosis or a verdict.
   {
     file: 'free-tools/burned-out/index.html', url: '/free-tools/burned-out/', priority: '0.5', changefreq: 'yearly',
-    title: 'Are You Burned Out? | Free Burnout Clarity Tool',
-    description: 'Directional, not a clinical diagnosis: 20 questions on whether this points to work-related depletion, under-stimulation or loss of fit with the work itself.',
-    ogTitle: 'Are You Burned Out? | Free Burnout Clarity Tool',
+    title: 'Burnout Self-Test: Are You Burned Out? | 20 Free Questions',
+    description: 'A free 20-question burnout self-test. See whether your answers point to exhaustion from work, boredom or a job that no longer fits. Not a clinical diagnosis.',
+    ogTitle: 'Burnout Self-Test: Are You Burned Out? | 20 Free Questions',
     ogDescription: 'Directional, not a clinical diagnosis: 20 questions on exhaustion, control, meaning and fit.',
     ogImage: abs('/img/og/clarity-burned-out.png'),
     ogImageAlt: 'Free burnout clarity tool: are you burned out?',
@@ -408,9 +411,9 @@ const PAGES = CANONICAL.map(canonicalPage).concat([
   },
   {
     file: 'free-tools/quit-your-job/index.html', url: '/free-tools/quit-your-job/', priority: '0.5', changefreq: 'yearly',
-    title: "What's Making You Want to Quit Your Job? | Free Career Clarity Tool",
-    description: 'Directional, not a clinical assessment: 20 questions on whether it is the role, the manager, the company, the field or burnout driving the urge to leave.',
-    ogTitle: "What's Making You Want to Quit Your Job? | Free Career Clarity Tool",
+    title: 'Should I Quit My Job? A Free Quiz on What’s Driving It',
+    description: 'A free 20-question quiz on whether the role, the manager, the company, the field or burnout is behind the urge to leave your job. It won’t decide for you.',
+    ogTitle: 'Should I Quit My Job? A Free Quiz on What’s Driving It',
     ogDescription: '20 questions that separate the role, the manager, the company, the field and burnout.',
     ogImage: abs('/img/og/clarity-quit-your-job.png'),
     ogImageAlt: "Free career clarity tool: what's making you want to quit your job?",

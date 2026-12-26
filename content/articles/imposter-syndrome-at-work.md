@@ -23,7 +23,7 @@ Calling this imposter syndrome describes an experience, rather than establishing
 
 ## What imposter syndrome at work actually means
 
-You know that people regard you as capable, but suspect they have overestimated you. You explain success through timing, somebody else's help or effort you believe a genuinely competent person would not need. A mistake seems to carry more weight than several successful projects.
+Imposter syndrome at work is the persistent feeling that other people have overestimated you, even when there is good evidence that you can do the job. You explain success through timing, somebody else's help or effort you believe a genuinely competent person would not need. A mistake seems to carry more weight than several successful projects.
 
 Researchers often call this the *impostor phenomenon*. “Imposter” and “impostor” are both used; “syndrome” is the familiar public term. **It is not a formal mental-health diagnosis.** A [systematic review of the research](https://link.springer.com/article/10.1007/s11606-019-05364-1) describes persistent doubt despite evidence of accomplishment, across different professional groups and career stages.
 
@@ -279,6 +279,10 @@ Omit `FAQPage` added solely for Google rich results. Google's [Search documentat
 ### Fidelity instruction
 
 The article Markdown is the editorial source of truth. Claude Code must preserve wording, paragraph boundaries, heading hierarchy, bold emphasis, links, lists, tables, FAQ wording, reference content and CTA wording. Claude Code handles implementation and styling, not editorial rewriting. The sole editorial substitution authorised here is resolution of the explicitly marked Article 9 link as specified above.
+
+### December 2026 revision
+
+December 2026 SEO pass (approved targeted copy change): the first sentence of “What imposter syndrome at work actually means” now defines the term. No other wording changes.
 
 ## PART 4 — IMPLEMENTATION QA
 

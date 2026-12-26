@@ -75,7 +75,7 @@ window.SITE_ARTICLE_PAGES["perfectionism-at-work"] = {
     "text": "The report already answers the question. You spend another hour changing its wording, then reopen it after dinner. Meanwhile, the decision it was supposed to inform is waiting. You know the extra work is becoming disproportionate, but sending it still feels premature."
   }, {
     "t": "p",
-    "text": "Perfectionism at work can make stopping difficult even when you understand the requirements. Sometimes you are addressing a genuine quality problem. Sometimes you are trying to prevent criticism or escape the feeling that you have not done enough. Both can happen within the same task."
+    "text": "Perfectionism at work means holding yourself to excessively high standards and judging yourself harshly when you fall short of them. It can make stopping difficult even when you understand the requirements. Sometimes you are addressing a genuine quality problem. Sometimes you are trying to prevent criticism or escape the feeling that you have not done enough. Both can happen within the same task."
   }, {
     "t": "p",
     "text": "The useful question is what the additional effort achieves, including what it prevents you from doing elsewhere. A worthwhile change must preserve the standards the job requires while addressing effort that has become difficult to justify."
@@ -319,5 +319,5 @@ window.SITE_ARTICLE_PAGES["perfectionism-at-work"] = {
       "href": "/contact/"
     }
   },
-  "wordCount": 2343
+  "wordCount": 2361
 };

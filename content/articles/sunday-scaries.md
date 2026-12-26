@@ -178,7 +178,7 @@ Worry about work can keep you awake. It’s also worth checking what time you go
 
 ### Are the Sunday scaries a sign of burnout?
 
-Sunday dread alone tells you very little about burnout. The [World Health Organization](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon) describes exhaustion, growing mental distance or cynicism about work and reduced professional effectiveness in the context of chronic workplace stress. If you’re wondering about [burnout at work](/burnout-at-work/), I’d want to know how you feel across the rest of the week and how much you recover when you take time off. The [free burnout check-in](/free-tools/burned-out/) asks about both, along with irritability and work after hours.
+Sunday dread alone tells you very little about burnout. The [World Health Organization](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon) describes exhaustion, growing mental distance or cynicism about work and reduced professional effectiveness in the context of chronic workplace stress. If you’re wondering about [burnout at work](/burnout-at-work/), I’d want to know how you feel across the rest of the week and how much you recover when you take time off. The [free burnout check-in](/free-tools/burned-out/) asks about both, and whether you might be bored rather than exhausted.
 
 ### I work shifts and get this on a Wednesday. Is it the same thing?
 

@@ -111,7 +111,7 @@ window.SITE_ARTICLE_PAGES["sunday-scaries"] = {
         {"t":"p","text":"Worry about work can keep you awake. It’s also worth checking what time you got up over the weekend. If you slept until eleven on Sunday morning, you might find it difficult to get to sleep at ten that night. A consistent wake-up time can help. The [NHS advice on insomnia](https://www.nhs.uk/conditions/insomnia/) includes when to speak to a GP, particularly if poor sleep is making everyday life hard to manage."}
       ]},
       {"t":"sub","h3":"Are the Sunday scaries a sign of burnout?", "blocks": [
-        {"t":"p","text":"Sunday dread alone tells you very little about burnout. The [World Health Organization](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon) describes exhaustion, growing mental distance or cynicism about work and reduced professional effectiveness in the context of chronic workplace stress. If you’re wondering about [burnout at work](/burnout-at-work/), I’d want to know how you feel across the rest of the week and how much you recover when you take time off. The [free burnout check-in](/free-tools/burned-out/) asks about both, along with irritability and work after hours."}
+        {"t":"p","text":"Sunday dread alone tells you very little about burnout. The [World Health Organization](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon) describes exhaustion, growing mental distance or cynicism about work and reduced professional effectiveness in the context of chronic workplace stress. If you’re wondering about [burnout at work](/burnout-at-work/), I’d want to know how you feel across the rest of the week and how much you recover when you take time off. The [free burnout check-in](/free-tools/burned-out/) asks about both, and whether you might be bored rather than exhausted."}
       ]},
       {"t":"sub","h3":"I work shifts and get this on a Wednesday. Is it the same thing?", "blocks": [
         {"t":"p","text":"It can be. If Thursday is your first shift back, Wednesday afternoon is when you might start wondering who you’ll be working with or how short-staffed you’ll be. Compare the evening before a shift you usually enjoy with one before a shift you know will be difficult. That may tell you a good deal more than the day of the week."}
@@ -125,5 +125,5 @@ window.SITE_ARTICLE_PAGES["sunday-scaries"] = {
     ]}
   ],
   "cta": {"id":"work-with-me","eyebrow":"WORK WITH ME","h2":"How much of your weekend do you get to keep?","text":"Tell me when your weekend starts to feel like it’s over and what happens next. We can spend 30 minutes talking it through and see whether I can help.","button":{"label":"Book a free chat","href":"/contact/"}},
-  "wordCount": 3026
+  "wordCount": 3028
 };
