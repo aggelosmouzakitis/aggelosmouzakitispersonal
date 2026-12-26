@@ -382,7 +382,7 @@ function articlePage(a) {
 }
 const ARTICLE_PAGES = ARTICLE_REGISTRY.ARTICLES.map(articlePage);
 
-const WLC_DESCRIPTION = 'A free 4-minute reflection for people whose work is affecting recovery, decisions, relationships or how they feel about themselves.';
+const WLC_DESCRIPTION = 'A free 4-minute quiz on where work is costing you most: switching off, recovery, an open decision, your relationships or how you feel about yourself.';
 
 const PAGES = CANONICAL.map(canonicalPage).concat([
   // ── The Work & Life Check: the main entry tool (work-life-check.jsx on the
@@ -390,9 +390,9 @@ const PAGES = CANONICAL.map(canonicalPage).concat([
   //    of their own, so only the landing page exists to be indexed.
   {
     file: 'work-life-check/index.html', url: '/work-life-check/', priority: '0.6', changefreq: 'monthly',
-    title: 'The Work & Life Check | Aggelos Mouzakitis',
+    title: 'The Work & Life Check: A Free Work-Life Balance Quiz',
     description: WLC_DESCRIPTION,
-    ogTitle: 'The Work & Life Check | Aggelos Mouzakitis',
+    ogTitle: 'The Work & Life Check: A Free Work-Life Balance Quiz',
     ogDescription: WLC_DESCRIPTION,
     ogImage: abs('/img/og/v2/work-life-check.png'),
     ogImageAlt: 'The Work & Life Check: What is work actually costing you?',

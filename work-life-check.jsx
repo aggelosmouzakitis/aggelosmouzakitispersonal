@@ -826,6 +826,41 @@
       // is asked for at the end, before the result.
       start: 'Start the check →',
     },
+    // Below the start button on the opening screen only (ClarityAbout in
+    // clarity-tools.jsx). Every statement describes this file's own questions,
+    // result logic and submission: change them together.
+    about: {
+      sections: [
+        { h: 'What does the Work & Life Check ask?', body: [
+          'There are 17 questions, and they take about four minutes. In the first 15, you’ll say how true a statement is for you at the moment. There are three for each of these areas.',
+          { list: [
+            ['Switching off', 'Whether you keep going over work in your head, check messages when nothing requires it or give people only part of your attention.'],
+            ['Recovery', 'Whether weekends help less than they used to, and whether keeping up your normal standard takes more effort.'],
+            ['An open decision', 'Whether a choice about work has stayed open for months, even though more information no longer helps.'],
+            ['Relationships', 'Whether work comes up in arguments at home, and whether it’s an easier place to put your attention when home feels difficult.'],
+            ['Performance', 'Whether a setback at work changes how you feel about yourself, and whether a good result brings relief more than satisfaction.'],
+          ] },
+          'The last two questions ask how much would improve if your job changed, and whether you’ve had similar difficulties before. They don’t affect your scores. They help you think about what belongs to this job and what might follow you to the next one.',
+        ] },
+        { h: 'How is the result worked out?', body: [
+          'Each area gets its own score out of 100. There’s no total, because struggling to switch off and being stuck on a decision are different problems.',
+          'Your result starts with the area that scored highest, then shows what else is coming up. If every area scores low, it tells you that nothing clearly stands out. It won’t invent a problem for you.',
+        ] },
+        { h: 'What can’t it tell you?', body: [
+          'It isn’t a clinical assessment, and it can’t diagnose anything. The scores compare the five areas with each other. They don’t measure how unwell you are.',
+          'If you’re finding it hard to cope, or you’ve stopped enjoying things you usually like, speak to your GP whatever you score. If you’re having thoughts of suicide or self-harm, [get urgent help](/burnout-vs-stress-depression/#urgent-help) now.',
+        ] },
+        { h: 'Is this the right one for you?', body: [
+          'Start here if work is taking up more of your life than you’d like and you’re not sure where it’s costing you most. If your main question is whether you’re burned out, take the [burnout self-test](/free-tools/burned-out/). If you’re thinking about leaving, try the [quiz on what’s making you want to quit](/free-tools/quit-your-job/).',
+        ] },
+        { h: 'Who sees your answers?', body: [
+          'You don’t need an email address to start. You’ll be asked for one at the end to see your result, and a copy is emailed to you. Your answers also come to me, and I read them myself. You won’t be added to a mailing list. I’m [Aggelos Mouzakitis](/about/), a [BACP-registered](https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/) psychotherapist.',
+        ] },
+        { h: 'Would you rather read first?', body: [
+          'If one of those areas already sounds familiar, I’ve written about [not being able to switch off from work](/cant-switch-off-from-work/), [snapping at your partner after a patient day at work](/why-do-i-snap-at-my-partner/) and [why success can feel like relief](/arrival-fallacy/).',
+        ] },
+      ],
+    },
     scaleHint: 'How true is this for you at the moment?',
     dimensions: AREAS.map((a) => ({ key: a.key, label: a.label, type: 'problem' })),
     questions: QUESTIONS,
