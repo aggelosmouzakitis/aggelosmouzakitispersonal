@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KV83RRF6ZM');
+  // gtag.js, the heaviest script the page loads, comes in on the reader's
+  // first scroll, tap, click or key press, or 5 seconds after the page has
+  // loaded, so it never competes with the page itself; what is queued above
+  // is sent when it runs.
+  (function () {
+    var events = ['scroll', 'wheel', 'pointerdown', 'pointermove', 'touchstart', 'keydown'];
+    var done = false;
+    function load() {
+      if (done) return;
+      done = true;
+      events.forEach(function (t) { removeEventListener(t, load, true); });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KV83RRF6ZM';
+      document.head.appendChild(s);
+    }
+    events.forEach(function (t) { addEventListener(t, load, { capture: true, passive: true }); });
+    addEventListener('load', function () { setTimeout(load, 5000); });
+  })();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- fonts -->
+<link rel="preload" href="/fonts/inter-v20-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-black-v23-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-tight-v9-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-greek.woff2) format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-greek-ext.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-v20-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-greek.woff2) format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-greek-ext.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/inter-tight-v9-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Archivo Black';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/archivo-black-v23-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Archivo Black';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/archivo-black-v23-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+</style>
+<!-- /fonts -->
+<!-- Favicon / site icons -->
+<link rel="icon" href="/favicon.ico?v=2edc963114" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=5d5e245bf0">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=b708bdc3f1">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=022b5f081c">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="author" content="Aggelos Mouzakitis">
+<link rel="manifest" href="/manifest.json">
+<style>
+:root{
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Inter Tight", "Inter", system-ui, sans-serif;
+  --font-display: "Archivo Black", "Inter Tight", "Inter", system-ui, sans-serif;
+  --brand-green: #047857;
+  /* Editorial Japandi palette (ten tokens) */
+  --bone: #F3F0E8; --bone-deep: #EDE8DB; --forest: #16231E; --forest-deep: #101A16;
+  --green: #047857; --green-pressed: #03654A; --sage: #8FBFA7;
+  --ink: #171919; --heading-ink: #14201C; --ink-2: #3A403A; --on-forest: #C0C9BF; --meta: #6A6F67;
+  --rule: rgba(23,25,25,0.18); --rule-on-forest: rgba(243,240,232,0.16);
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: #FFFFFF; color: #171919; font-family: var(--font-body); font-size: 18px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+#root { display: block; }
+a { color: inherit; text-decoration: none; }
+::selection { background: #047857; color: #F3F0E8; }
+img { max-width: 100%; filter: grayscale(1) contrast(1.12) brightness(0.96) sepia(0.14); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #047857; outline-offset: 2px; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce){ html { scroll-behavior: auto; } *{transition-duration:.001ms!important;animation-duration:.001ms!important} }
+@media print { .site-hdr, .site-ftr, .cta-strip { display: none !important; } }
+</style>
+<title>The arrival fallacy and why success can feel like relief</title>
+<meta name="description" content="Why do you feel empty after achieving a goal? A therapist explains the arrival fallacy, why a promotion can feel like relief and what to do next.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://aggelosmouzakitis.com/arrival-fallacy/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Aggelos Mouzakitis">
+<meta property="og:locale" content="en_IE">
+<meta property="og:title" content="The arrival fallacy and why success can feel like relief">
+<meta property="og:description" content="Why do you feel empty after achieving a goal? A therapist explains the arrival fallacy, why a promotion can feel like relief and what to do next.">
+<meta property="og:url" content="https://aggelosmouzakitis.com/arrival-fallacy/">
+<meta property="og:image" content="https://aggelosmouzakitis.com/img/og/v2/arrival-fallacy.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The arrival fallacy and why success can feel more like relief than happiness">
+<meta property="article:published_time" content="2026-12-26T20:31:00+00:00">
+<meta property="article:section" content="Article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The arrival fallacy and why success can feel like relief">
+<meta name="twitter:description" content="Why do you feel empty after achieving a goal? A therapist explains the arrival fallacy, why a promotion can feel like relief and what to do next.">
+<meta name="twitter:image" content="https://aggelosmouzakitis.com/img/og/v2/arrival-fallacy.png">
+<meta name="twitter:image:alt" content="The arrival fallacy and why success can feel more like relief than happiness">
+<link rel="alternate" hreflang="en" href="https://aggelosmouzakitis.com/arrival-fallacy/">
+<link rel="alternate" hreflang="x-default" href="https://aggelosmouzakitis.com/arrival-fallacy/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://aggelosmouzakitis.com/arrival-fallacy/#article","url":"https://aggelosmouzakitis.com/arrival-fallacy/","mainEntityOfPage":"https://aggelosmouzakitis.com/arrival-fallacy/","headline":"The arrival fallacy and why success can feel more like relief than happiness","description":"Why do you feel empty after achieving a goal? A therapist explains the arrival fallacy, why a promotion can feel like relief and what to do next.","author":{"@type":"Person","@id":"https://aggelosmouzakitis.com/#person","name":"Aggelos Mouzakitis","url":"https://aggelosmouzakitis.com/about/","image":"https://aggelosmouzakitis.com/img/aggelos-about.webp"},"publisher":{"@id":"https://aggelosmouzakitis.com/#person"},"datePublished":"2026-12-26T20:31:00+00:00","inLanguage":"en-GB","articleSection":"Article","wordCount":2719},{"@type":"BreadcrumbList","@id":"https://aggelosmouzakitis.com/arrival-fallacy/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aggelosmouzakitis.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://aggelosmouzakitis.com/blog/"},{"@type":"ListItem","position":3,"name":"The arrival fallacy and why success can feel more like relief than happiness","item":"https://aggelosmouzakitis.com/arrival-fallacy/"}]}]}</script>
+</head>
+<body>
+<div id="root"><style>
+:root{
+  /* --paper is every light background (pure white); --bone, the warm
+     off-white, is kept for type and marks on the dark grounds. */
+  --paper:#FFFFFF;--bone:#F3F0E8;--sage-bg:#DAE4D8;--forest:#16231E;
+  --green:#047857;--green-pressed:#03654A;--sage:#8FBFA7;
+  --heading:#14201C;--ink:#171919;--body:#2C312C;--ink-2:#3A403A;--meta:#6A6F67;
+  --on-forest:#C8D1C8;--on-forest-2:#C0C9BF;
+  --rule:rgba(23,25,25,0.18);--rule-2:rgba(23,25,25,0.22);--rule-forest:rgba(243,240,232,0.16);
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-heading:"Inter Tight","Inter",system-ui,sans-serif;
+  --font-display:"Archivo Black","Inter Tight","Inter",system-ui,sans-serif;
+  --site-max:1240px;--read-max:760px;
+  --gutter:clamp(22px,4vw,52px);
+  --sec:clamp(64px,6.7vw,96px);
+}
+html,body,#root{height:auto}
+#root{display:block;overflow:visible}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+/* The paper grain is retired: light backgrounds are pure white. */
+.site-grain{display:none}
+.wrap{width:min(var(--site-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
+.read{width:min(var(--read-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--paper);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
+.skip-link:focus{top:12px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.on-dark a:focus-visible,.on-dark button:focus-visible{outline-color:var(--sage)}
+
+/* Primary action: green rectangle, 52px, 15px/700 caps. */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 24px;background:var(--green);color:var(--bone);border:0;border-radius:0;font:700 15px/1 var(--font-body);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;cursor:pointer;transition:gap 180ms,background 180ms}
+.btn:hover{background:var(--green-pressed);color:var(--bone);gap:13px}
+/* Secondary action: 16px/600 green, underline + arrow. */
+.tlink{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:600;line-height:1.3;color:var(--green);transition:gap 180ms,color 180ms}
+.tlink>span:first-child{border-bottom:1.5px solid currentColor;padding-bottom:2px}
+.tlink:hover{color:var(--green-pressed);gap:12px}
+.on-dark .tlink{color:var(--bone)}
+.on-dark .tlink:hover{color:var(--sage)}
+
+/* Header */
+.hdr{position:relative;z-index:50;background:var(--forest);border-bottom:1px solid var(--rule-forest);font-family:var(--font-body)}
+.hdr__in{min-height:74px;display:flex;align-items:center;gap:24px}
+.hdr__brand{display:inline-flex;align-items:center;min-height:44px;gap:1px;color:var(--bone);font-family:var(--font-heading);font-size:25px;font-weight:750;line-height:1;letter-spacing:-0.035em;white-space:nowrap}
+.hdr__brand span,.ftr__brand span{color:var(--green)}
+.hdr__nav{margin-left:auto;display:flex;align-items:center;gap:30px}
+.hdr__item{position:relative;display:flex;align-items:center}
+.hdr__link,.hdr__btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0;background:none;border:0;border-bottom:2px solid transparent;color:var(--bone);font-family:inherit;font-size:13.5px;font-weight:650;line-height:1;letter-spacing:0.06em;text-transform:uppercase;opacity:.85;cursor:pointer}
+.hdr__link:hover,.hdr__btn:hover,.hdr__btn[aria-expanded="true"],.hdr__link.is-current,.hdr__btn.is-current{opacity:1;color:var(--bone)}
+.hdr__link.is-current,.hdr__btn.is-current{border-bottom-color:var(--green)}
+.hdr__btn svg{transition:transform 200ms cubic-bezier(.22,1,.36,1)}
+.hdr__btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.hdr__panel{position:absolute;top:calc(100% + 15px);left:-20px;width:360px;background:var(--paper);border:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 44px -20px rgba(0,0,0,0.4);padding:8px 0}
+.hdr__panel[hidden],.mmenu[hidden],.mmenu__links[hidden]{display:none}
+.hdr__panel a{display:block;padding:12px 20px;font-size:16px;font-weight:500;line-height:1.35;color:var(--heading)}
+.hdr__panel a:hover{background:rgba(4,120,87,0.07);color:var(--green)}
+.hdr__panel a[aria-current="page"],.hdr__panel a[aria-current="true"]{color:var(--green);font-weight:600}
+.hdr__sep{height:1px;margin:8px 20px;background:rgba(23,25,25,0.16)}
+.hdr__cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;background:transparent;border:1px solid rgba(243,240,232,0.7);color:var(--bone);font-size:13.5px;font-weight:700;line-height:1;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap;transition:background 180ms,color 180ms,border-color 180ms}
+.hdr__cta:hover{background:var(--bone);color:var(--forest);border-color:var(--bone)}
+.hdr__menu-btn{display:none;margin-left:auto;align-items:center;gap:12px;min-height:48px;padding:0 2px 0 12px;background:none;border:0;cursor:pointer;color:var(--bone);font-family:inherit;font-size:13.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase}
+.hdr__burger{display:flex;flex-direction:column;gap:5px;width:22px}
+.hdr__burger span{height:2px;background:var(--bone)}
+@media (max-width:1079px){.hdr__nav,.hdr__cta{display:none}.hdr__menu-btn{display:inline-flex}}
+@media (min-width:1080px){.mmenu{display:none}}
+.mmenu{background:var(--paper);border-bottom:1px solid rgba(23,25,25,0.14);box-shadow:0 20px 40px -24px rgba(0,0,0,0.35)}
+.mmenu__in{width:calc(100% - 44px);margin-inline:auto;padding:8px 0 22px}
+.mmenu__group{border-bottom:1px solid rgba(23,25,25,0.14)}
+.mmenu__toggle{display:flex;width:100%;justify-content:space-between;align-items:center;min-height:56px;padding:0;background:none;border:0;cursor:pointer;color:var(--heading);font-family:inherit;font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase}
+.mmenu__sign{font-size:22px;font-weight:400;color:var(--green)}
+.mmenu__links{padding:0 0 12px}
+.mmenu__links a{display:flex;align-items:center;min-height:46px;font-size:17px;font-weight:500;color:var(--heading)}
+.mmenu__links a[aria-current="page"],.mmenu__links a[aria-current="true"]{color:var(--green);font-weight:600}
+.mmenu__sep{height:1px;margin:6px 0;background:rgba(23,25,25,0.12)}
+.mmenu__link{display:flex;align-items:center;min-height:56px;border-bottom:1px solid rgba(23,25,25,0.14);font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--heading)}
+.mmenu__cta{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;margin-top:20px;background:var(--green);color:var(--bone);font-size:15px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase}
+
+/* Close: a 13px label above one sentence and the primary action. */
+.close{background:var(--forest);text-align:center}
+.close__in{padding-block:var(--sec)}
+.close__label{margin:0 0 18px;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:0.08em;text-transform:uppercase;color:var(--sage)}
+.close__text{margin:0 auto;max-width:24ch;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + .7vw),32px);font-weight:650;line-height:1.18;letter-spacing:-0.02em;color:var(--bone);text-wrap:balance}
+.close__text--long{max-width:56ch;font-family:var(--font-body);font-size:clamp(18px,calc(17px + .2vw),20px);font-weight:400;line-height:1.6;letter-spacing:0;color:var(--on-forest)}
+.close__actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 28px;margin-top:32px}
+/* A short opening line ("Let's talk.") over a longer sentence. */
+.close__text + .close__text--long{margin-top:18px}
+/* The small line under the primary action (30 minutes · Confidential …). */
+.close__note{margin:16px 0 0;font-size:14px;line-height:1.5;letter-spacing:.01em;color:var(--on-forest-2)}
+/* A "·"-separated line breaks only between its parts (NoteText). */
+.nw{white-space:nowrap}
+/* A quieter pathway under the primary action (UdLink, site-pages.jsx). */
+.close__aside{display:flex;flex-wrap:wrap;justify-content:center;margin:14px 0 0}
+
+/* The map's ring with its "you are here" point at I (/undisguised/). */
+.ud-mark{flex:0 0 auto;width:16px;height:16px;overflow:visible}
+.ud-mark__ring{fill:none;stroke:var(--ud-ring,currentColor);stroke-width:1.6}
+.ud-mark__dot{fill:var(--ud-dot,var(--heading));stroke:var(--ud-cut,var(--bone));stroke-width:1.8}
+
+/* Footer */
+.ftr{background:var(--forest);color:var(--on-forest-2);border-top:2px solid var(--green);padding-block:clamp(48px,6vw,72px) 32px;font-family:var(--font-body)}
+.ftr__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:40px;align-items:start}
+.ftr__brand{display:inline-flex;align-items:center;min-height:44px;color:var(--bone);font-family:var(--font-heading);font-size:22px;font-weight:750;line-height:1;letter-spacing:-0.035em}
+.ftr__tag{margin:18px 0 0;max-width:26ch;font-size:15px;line-height:1.5}
+/* The signature under the brand description: secondary to it, sage. */
+.ftr__sig{--ud-ring:var(--sage);--ud-dot:var(--bone);--ud-cut:var(--forest);display:block;width:fit-content;max-width:100%;margin-top:6px;padding-block:12px;font-size:14px;line-height:1.4;color:var(--on-forest-2);transition:color 180ms}
+.ftr__sig .ud-mark{display:inline-block;margin-right:8px;vertical-align:-3px}
+.ftr__sig-label{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);white-space:nowrap;transition:color 180ms}
+.ftr__sig-arrow{display:inline-block;color:var(--sage);transition:transform 180ms}
+.ftr__sig:hover,.ftr__sig:hover .ftr__sig-label{color:var(--bone)}
+.ftr__sig:hover .ftr__sig-arrow{transform:translate(2px,-2px)}
+.ftr__sig+.ftr__social{margin-top:12px}
+/* One line where it fits; in the narrow brand column of the wide footer, a
+   two-line lockup (the separator stays, for screen readers). */
+.ftr__id{min-width:0;container-type:inline-size}
+@container (max-width:339px){
+  .ftr__sig-label{display:block;margin-bottom:4px}
+  .ftr__sig-sep{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}
+.ftr__social{display:flex;gap:14px;margin:20px 0 0;padding:0;list-style:none}
+.ftr__social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--rule-forest);color:var(--on-forest-2)}
+.ftr__social a:hover{color:var(--bone);border-color:var(--sage)}
+.ftr__col{display:flex;flex-direction:column;min-width:0}
+.ftr__head{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--sage)}
+.ftr__col a{padding:7px 0;font-size:15px;line-height:1.4}
+.ftr__col a:hover,.ftr__legal a:hover{color:var(--bone)}
+.ftr__rule{height:1px;background:var(--rule-forest);margin-block:48px 24px}
+.ftr__bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;font-size:13px;line-height:1.5}
+.ftr__legal{display:flex;flex-wrap:wrap;gap:4px 24px}
+.ftr__legal a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:759px){.ftr__col a{display:flex;align-items:center;min-height:44px;padding:0}}
+
+/* Legacy shell: the tools and /ask-me-anything/el render their own content. */
+.u-main{padding-block:64px 96px}
+.u-form{width:min(var(--read-max),calc(100% - 2 * var(--gutter)));margin-inline:auto}
+
+@media print{.hdr,.ftr,.close,.site-grain{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.001ms!important;animation-duration:.001ms!important}}
+</style><style>
+.pg{display:block;outline:none}
+.pg img{filter:grayscale(1) contrast(1.12) brightness(.96) sepia(.14)}
+.label{margin:0;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--meta)}
+
+/* Type */
+.eyebrow{margin:0 0 18px;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.h1{margin:0;max-width:17ch;font-family:var(--font-display);font-weight:400;font-size:clamp(34px,calc(22px + 2.9vw),60px);line-height:1.0;letter-spacing:-.04em;color:var(--heading);text-wrap:balance}
+.hero-read .h1{max-width:none}
+.h1--home{max-width:none;font-size:clamp(34px,calc(18.5px + 2.9vw),60px)}
+.h1--long{max-width:none;font-size:clamp(34px,calc(20px + 1.95vw),48px);line-height:1.04}
+.sub{margin:22px 0 0;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + .6vw),30px);font-weight:650;line-height:1.2;letter-spacing:-.02em;color:var(--green);text-wrap:balance}
+.lead{margin:24px 0 0;max-width:32em;font-size:clamp(19px,calc(18.4px + .12vw),20px);line-height:1.55;color:var(--body);text-wrap:pretty}
+.sub + .lead{margin-top:26px}
+.lead + .lead{margin-top:16px}
+.h2{margin:0 0 24px;font-family:var(--font-heading);font-size:clamp(30px,calc(26px + 1vw),40px);font-weight:800;line-height:1.08;letter-spacing:-.03em;color:var(--heading);text-wrap:balance}
+.h3{margin:0 0 14px;font-family:var(--font-heading);font-size:clamp(22px,calc(20.5px + .3vw),24.5px);font-weight:700;line-height:1.2;letter-spacing:-.018em;color:var(--heading);text-wrap:balance}
+.p{margin:0;font-size:clamp(17px,calc(16px + .14vw),18px);line-height:1.7;color:var(--body);text-wrap:pretty}
+.p strong{font-weight:600;color:var(--heading)}
+.p--emph{font-size:clamp(19px,calc(18.4px + .14vw),20.5px);font-weight:550;line-height:1.45;color:var(--heading)}
+.p--strong{font-weight:600;color:var(--heading)}
+.inl{color:var(--green);font-weight:600;border-bottom:1.5px solid currentColor}
+.inl:hover{color:var(--green-pressed)}
+.meta{margin:0;font-size:15px;line-height:1.5;color:var(--meta)}
+/* The line under the primary action: 30 minutes · Confidential · … */
+.cta-note{margin-top:14px}
+.flow>.links+.meta,.flow>.actions+.meta{margin-top:12px}
+.related{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font-size:15px;color:var(--meta)}
+
+/* The quiet link to /undisguised/ (UdLink): under a section's links, one
+   step below them — 15px, the lead-in muted, the name the underlined word. */
+.ud-aside{margin:0;display:flex;flex-wrap:wrap;gap:0 24px}
+.flow>.links+.ud-aside,.flow>.actions+.ud-aside{margin-top:0}
+.ud-link{display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:.42em;min-height:44px;font-size:15px;font-weight:500;line-height:1.4;color:var(--ink-2);transition:color 180ms}
+.ud-link__name{font-weight:650;color:var(--green);border-bottom:1.5px solid currentColor;padding-bottom:1px;transition:color 180ms}
+.ud-link__arrow{color:var(--green);transition:transform 180ms,color 180ms}
+.ud-link:hover{color:var(--heading)}
+.ud-link:hover .ud-link__name,.ud-link:hover .ud-link__arrow{color:var(--green-pressed)}
+.ud-link:hover .ud-link__arrow{transform:translateX(3px)}
+.on-dark .ud-link{color:var(--on-forest)}
+.on-dark .ud-link__name,.on-dark .ud-link__arrow{color:var(--bone)}
+.on-dark .ud-link:hover{color:var(--bone)}
+.on-dark .ud-link:hover .ud-link__name,.on-dark .ud-link:hover .ud-link__arrow{color:var(--sage)}
+
+/* Flow: paragraph → paragraph 18px, content → link 22px */
+.flow>*{margin-top:0;margin-bottom:0}
+.flow>*+*{margin-top:18px}
+.flow>.links,.flow>.actions{margin-top:22px}
+.flow>.facts+*{margin-top:32px}
+.flow>.p--emph+*{margin-top:20px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:32px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px}
+.subsec+.subsec{margin-top:40px}
+
+/* Heroes */
+.hero-split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(40px,5vw,72px);align-items:center;padding-block:clamp(48px,5vw,72px) clamp(56px,6vw,88px)}
+.hero-read{padding-top:clamp(56px,6vw,88px)}
+.frame{position:relative;margin:12px;justify-self:end;width:min(calc(100% - 24px),420px)}
+.frame::before{content:"";position:absolute;inset:-12px;border:1px solid rgba(4,120,87,.6);pointer-events:none}
+.frame__img{aspect-ratio:4/5;overflow:hidden;background:var(--forest)}
+.frame__img img{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:899px){.hero-split{grid-template-columns:minmax(0,1fr)}.frame{justify-self:start;width:min(calc(100% - 24px),320px)}}
+
+/* Sections: 96px apart; reading sections on problem pages 88px */
+.sec{padding-top:var(--sec)}
+.fam-problem .sec+.sec{padding-top:clamp(64px,6.1vw,88px)}
+.pg>:last-child:not(.band){padding-bottom:var(--sec)}
+.band{margin-top:var(--sec)}
+.band+.band{margin-top:0}
+.pg>.band:first-child{margin-top:0}
+
+/* Dark section: one reading column on the 760 axis */
+.dark{background:var(--forest);color:var(--bone)}
+.dark__in{padding-block:var(--sec)}
+.dark .h2{color:var(--bone)}
+.dark .p{color:var(--on-forest)}
+.dark .p strong{color:var(--bone)}
+.dark .p--emph{color:var(--sage)}
+.dark .p--rule{padding-left:18px;border-left:2px solid var(--sage);font-weight:600;color:var(--bone)}
+/* An inline link on forest is bone, like the secondary link there: green is
+   only 3:1 on forest. */
+.on-dark .inl{color:var(--bone)}
+.on-dark .inl:hover{color:var(--sage)}
+
+/* Photo split: 1:1, the photograph full-bleed */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);container-type:inline-size}
+.split--dark{background:var(--forest);color:var(--bone)}
+.split--dark .h2{color:var(--bone)}
+.split--dark .p{color:var(--on-forest)}
+.split__fig{position:relative;margin:0;min-height:600px;overflow:hidden;background:var(--forest)}
+.split__fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split--dark .split__fig img{filter:grayscale(1) contrast(1.12) brightness(.9) sepia(.14)}
+.split__body{min-width:0;display:flex;align-items:center;padding:var(--sec) calc((100vw - min(1240px, 100vw - 2 * var(--gutter))) / 2) var(--sec) clamp(48px,5.5vw,80px);padding-right:calc((100cqw - min(1240px, 100cqw - 2 * var(--gutter))) / 2)}
+.split__text{max-width:560px}
+@media (max-width:899px){.split{grid-template-columns:minmax(0,1fr)}.split__fig{min-height:280px}.split__body{padding:56px var(--gutter) 64px}}
+
+/* FAQ rows */
+.faq{border-top:1px solid var(--rule-2)}
+.faq details{border-bottom:1px solid var(--rule-2)}
+.faq summary{display:flex;justify-content:space-between;align-items:baseline;gap:24px;min-height:64px;padding:22px 0;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary h3{margin:0;font-family:var(--font-heading);font-size:clamp(19px,calc(18.5px + .1vw),20px);font-weight:650;line-height:1.35;color:var(--heading)}
+.faq summary:hover h3{color:var(--green)}
+.faq__sign{flex:0 0 auto;color:var(--green);font-size:24px;line-height:1;transition:transform 200ms cubic-bezier(.22,1,.36,1)}
+.faq details[open] .faq__sign{transform:rotate(45deg)}
+.faq__a{padding:0 0 24px}
+.faq__a .p{font-size:clamp(17px,calc(16.4px + .1vw),17.5px);line-height:1.65}
+/* The featured set (/faq/ "Questions you might not ask out loud."): the card
+   of .tool--featured, reaching --feat-bleed past the reading axis, under
+   its green rule; its green text is the pressed green, as before. */
+.read.faq-feature{--feat-bleed:min(24px,calc(var(--gutter) - 8px));width:min(calc(var(--read-max) + 2 * var(--feat-bleed)),calc(100% - 2 * var(--gutter) + 2 * var(--feat-bleed)));padding:clamp(28px,4vw,44px) var(--feat-bleed) clamp(12px,2vw,20px);background:var(--paper);border-top:3px solid var(--green)}
+.faq-feature .faq summary:hover h3,.faq-feature .faq__sign{color:var(--green-pressed)}
+
+/* Continue with */
+.continue{padding-top:clamp(56px,5vw,72px)}
+.continue__label{margin:0 0 14px;color:var(--meta)}
+.continue__list{border-bottom:1px solid rgba(23,25,25,.2)}
+.continue__list a{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;border-top:1px solid rgba(23,25,25,.2);font-size:17px;font-weight:600;color:var(--heading)}
+.continue__list a span{color:var(--green)}
+.continue__list a:hover{color:var(--green)}
+
+/* Service rows */
+.rows{border-bottom:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:56px minmax(0,5fr) minmax(0,7fr);gap:8px 32px;padding:32px 0;border-top:1px solid var(--rule);align-items:start}
+.row__num{font-size:14px;font-weight:700;line-height:1.9;letter-spacing:.04em;color:var(--meta)}
+.row__title{margin:0;font-family:var(--font-heading);font-size:clamp(22px,calc(20.5px + .4vw),26px);font-weight:700;line-height:1.2;letter-spacing:-.018em;color:var(--heading)}
+.row__body{min-width:0}
+.row__body .p{max-width:52ch;line-height:1.65}
+.row__body .links{margin-top:12px}
+@media (max-width:899px){.row{grid-template-columns:minmax(0,1fr)}}
+
+/* Resource columns */
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(32px,4vw,56px)}
+.col{min-width:0;padding-top:20px;border-top:1px solid rgba(23,25,25,.3)}
+.col .h3{margin-bottom:12px}
+.col .p{font-size:17px;line-height:1.62}
+.col .links{margin-top:14px}
+.col .flow>.links{margin-top:14px}
+@media (max-width:899px){.cols3{grid-template-columns:minmax(0,1fr)}}
+.sage{background:var(--sage-bg)}
+.sage__in{padding-block:var(--sec)}
+/* Green text on the sage ground is the pressed green: #047857 is 4.2:1 on
+   sage, under the 4.5:1 text needs; the pressed green is 5.4:1. Rules and
+   buttons keep the brand green. (The featured cards, notice and callout,
+   once tinted, are white now and keep the pressed green.) */
+.sage .tlink,.sage .inl,.sage .eyebrow{color:var(--green-pressed)}
+
+/* Routes, triggers, facts, lists, quotes */
+.routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(40px,5.5vw,80px);align-items:start}
+.route{min-width:0;padding-top:22px;border-top:1px solid rgba(23,25,25,.24)}
+.route .p{max-width:56ch}
+.route .links{margin-top:22px}
+.recog2{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.recog2 li{padding:20px 0 24px;border-top:1px solid var(--rule);font-size:clamp(17px,calc(16px + .14vw),18px);line-height:1.6;color:var(--heading);text-wrap:pretty}
+@media (max-width:759px){.routes,.recog2{grid-template-columns:minmax(0,1fr)}}
+.facts{margin:0 0 14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--rule-2)}
+.facts div{padding:16px 16px 16px 0}
+.facts dt{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--meta)}
+.facts dd{margin:6px 0 0;font-size:17.5px;font-weight:600;color:var(--heading)}
+@media (max-width:559px){.facts{grid-template-columns:minmax(0,1fr)}.facts div+div{border-top:1px solid var(--rule)}}
+.list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--rule)}
+.list li{padding:14px 0;border-top:1px solid var(--rule);font-size:clamp(17px,calc(16px + .14vw),18px);font-weight:500;line-height:1.5;color:var(--heading)}
+.lines{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--green)}
+.lines li{font-size:clamp(19px,calc(18.4px + .14vw),20.5px);font-weight:550;line-height:1.45;color:var(--heading)}
+.lines li+li{margin-top:10px}
+.quotes{border-top:1px solid var(--rule)}
+.quote{margin:0;padding:28px 0;border-bottom:1px solid var(--rule)}
+.quote blockquote{margin:0}
+.quote blockquote p{margin:0;font-size:clamp(18px,calc(17px + .2vw),19.5px);line-height:1.6;color:var(--heading);text-wrap:pretty}
+.quote figcaption{margin-top:14px;font-size:13px;font-weight:700;line-height:1.4;letter-spacing:.06em;text-transform:uppercase;color:var(--meta)}
+.quotes>.flow{display:block}
+
+/* Homepage */
+.home-hero{position:relative;overflow:clip}
+.home-hero__lines{position:absolute;inset:0;pointer-events:none}
+.home-hero__axis{position:absolute;top:0;bottom:0;left:62%;width:1px;background:rgba(4,120,87,.4)}
+.home-hero__field{position:absolute;left:42%;right:0;height:1px;background:linear-gradient(90deg,rgba(23,25,25,0),rgba(23,25,25,.08))}
+.home-hero__in{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:48px clamp(40px,5vw,72px);padding-block:clamp(48px,5vw,72px) clamp(56px,6vw,88px)}
+.home-hero__text{position:relative;z-index:2;min-width:0}
+.home-hero .lead{max-width:560px}
+.home-fig{position:relative;z-index:1;width:clamp(320px,32vw,460px);aspect-ratio:1;justify-self:end;margin:0}
+.home-fig__disc,.home-fig__cut{position:absolute;inset:6% -4% -2% 8%;border-radius:50%}
+.home-fig__disc{background:var(--green)}
+.home-fig__cut{background:linear-gradient(90deg,rgba(255,255,255,0) 58%,rgba(255,255,255,.92) 58%)}
+.home-fig__img{position:absolute;inset:0;overflow:hidden;border-radius:50%;background:var(--forest)}
+/* The photo is the square of the portrait the circle shows (PHOTOS). Its
+   files are already a natural black and white (scripts/images.js), so it
+   takes none of the other photos' tone and contrast. */
+.home-fig__img img{position:absolute;left:0;top:0;width:100%;height:100%;filter:none}
+@media (max-width:899px){.home-hero__lines{display:none}.home-hero__in{grid-template-columns:minmax(0,1fr)}.home-fig{width:min(80%,320px);justify-self:center}}
+.creds{border-block:1px solid rgba(23,25,25,.16)}
+.creds ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.creds li{padding:22px 24px;border-left:1px solid rgba(23,25,25,.16)}
+.creds li:first-child{padding-left:0;border-left:0}
+.creds__a{display:block;font-size:16.5px;font-weight:650;line-height:1.3;color:var(--heading)}
+.creds__b{display:block;margin-top:4px;font-size:14.5px;line-height:1.4;color:var(--ink-2)}
+@media (max-width:759px){.creds ul{grid-template-columns:repeat(2,minmax(0,1fr))}.creds li{padding:18px 16px 18px 0;border-left:0}.creds li:nth-child(even){padding:18px 0 18px 16px;border-left:1px solid rgba(23,25,25,.16)}.creds li:nth-child(n+3){border-top:1px solid rgba(23,25,25,.16)}}
+.home-brings>.p{max-width:36em}
+
+/* Therapy vs Coaching */
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(40px,5.5vw,80px);align-items:start}
+.compare__col{min-width:0;padding-top:22px;border-top:2px solid var(--heading)}
+.compare__h{margin:0 0 18px;font-family:var(--font-heading);font-size:clamp(22px,calc(20.5px + .4vw),26px);font-weight:700;line-height:1.2;letter-spacing:-.018em;color:var(--heading);text-wrap:balance}
+@media (max-width:899px){.compare{grid-template-columns:minmax(0,1fr)}}
+
+/* Free Tools, Writing */
+.tool .actions{margin-top:26px}
+.tool__related{margin-top:18px}
+/* The card reaches --feat-bleed past the reading axis on each side (24px on
+   desktop, less than the gutter on small screens); its copy stays on the axis. */
+.tool--featured{--feat-bleed:min(24px,calc(var(--gutter) - 8px));margin-inline:calc(-1 * var(--feat-bleed));padding:clamp(28px,4vw,44px) var(--feat-bleed);background:var(--paper);border-top:3px solid var(--green)}
+.tool--featured .eyebrow{margin-bottom:14px}
+.tool--featured .eyebrow,.tool--featured .tlink,.tool--featured .inl{color:var(--green-pressed)}
+.tool--featured .meta{color:var(--ink-2)}
+
+/* The Work & Life Check call to action (WorkLifeCheckCTA) */
+.wlcta--feature{padding:clamp(28px,4vw,44px);background:var(--paper);border-top:3px solid var(--green)}
+.wlcta--feature .eyebrow{margin-bottom:14px;color:var(--green-pressed)}
+.wlcta__h{margin:0 0 16px;font-family:var(--font-heading);font-size:clamp(26px,calc(22px + 1vw),34px);font-weight:800;line-height:1.1;letter-spacing:-.03em;color:var(--heading);text-wrap:balance}
+.wlcta--feature .actions{margin-top:26px}
+.wlcta--inline{margin-top:clamp(40px,4.5vw,56px);padding:26px 0 30px;border-top:2px solid var(--green);border-bottom:1px solid var(--rule)}
+.wlcta__lead{margin:0;max-width:32em;font-family:var(--font-heading);font-size:clamp(21px,calc(19.5px + .4vw),24px);font-weight:700;line-height:1.3;letter-spacing:-.015em;color:var(--heading);text-wrap:balance}
+.wlcta--inline .p{margin-top:12px}
+.wlcta--inline .btn{margin-top:22px}
+.btn--ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1.5px var(--green)}
+.btn--ghost:hover{background:var(--green);color:var(--bone)}
+.wlcta--compact{margin-top:clamp(36px,4vw,48px);padding:18px 0 12px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.wlcta__text{margin:0;max-width:36em;font-size:clamp(17px,calc(16px + .14vw),18px);font-weight:600;line-height:1.5;color:var(--heading);text-wrap:pretty}
+.wlcta--compact .tlink{margin-top:2px}
+.essays{border-bottom:1px solid var(--rule)}
+.essay{padding:28px 0;border-top:1px solid var(--rule)}
+.essay .h3{margin-bottom:10px}
+.essay__meta{margin:0 0 10px;font-size:15px;line-height:1.5;color:var(--meta)}
+.essay__meta .art-meta__cat{font-weight:700;color:var(--heading)}
+.essay__link{color:var(--heading);text-decoration:underline;text-decoration-thickness:1.5px;text-decoration-color:transparent;text-underline-offset:.16em;transition:color 180ms,text-decoration-color 180ms}
+.essay__link:hover{color:var(--green);text-decoration-color:currentColor}
+.essay .flow>.links+.related{margin-top:4px}
+
+/* Contact: a compact opening, then the form (3) beside the mentoring
+   feedback (2) on the 1120 axis; the feedback wraps below the form when the
+   two no longer fit (440px + 280px). */
+.contact{padding-block:clamp(36px,4.5vw,56px) var(--sec)}
+.contact__head{margin-bottom:clamp(32px,3.6vw,48px)}
+.contact__h1{max-width:none;font-size:clamp(32px,calc(22px + 1.9vw),46px);line-height:1.04}
+.contact__facts{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;margin:18px 0 0;padding:0;list-style:none;font-family:var(--font-heading);font-size:clamp(19px,calc(17.6px + .3vw),22px);font-weight:650;line-height:1.3;letter-spacing:-.01em;color:var(--green)}
+.contact__facts li{display:inline-flex;align-items:baseline;gap:14px}
+.contact__facts span{color:var(--sage)}
+.contact__lead{margin-top:20px;max-width:36em}
+.contact__note{margin:12px 0 0;max-width:40em;font-size:16px;line-height:1.5;color:var(--meta);text-wrap:pretty}
+.contact__grid{display:flex;flex-wrap:wrap;align-items:flex-start;gap:56px clamp(48px,6vw,80px)}
+.contact__form{flex:3 1 440px;min-width:0;padding-top:28px;border-top:3px solid var(--green);scroll-margin-top:24px}
+.contact__proof{flex:2 1 280px;min-width:0;padding-top:24px;border-top:1px solid rgba(23,25,25,.26)}
+.contact__proof-h{line-height:1.4;text-wrap:balance}
+.contact__rating{margin:8px 0 0;font-size:15px;line-height:1.5;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.contact__quotes{margin-top:20px}
+.contact__quotes .quote{padding:22px 0 24px}
+.contact__quotes .quote figcaption{margin-top:12px}
+.contact__more{margin-top:10px}
+/* Two fields side by side when each has 240px, else stacked. A pair shares
+   its rows (label, input, error), so the inputs stay level when one label
+   wraps or one field shows an error. */
+.ct-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));column-gap:20px}
+.ct-pair>.ct-field{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}
+.ct-pair .ct-label{align-self:end}
+.ct-field{display:block;margin:0 0 20px;padding:0;border:0;min-width:0}
+.ct-label{display:block;margin-bottom:8px;padding:0;font-size:14px;font-weight:700;line-height:1.45;color:var(--heading)}
+.ct-label__hint{font-weight:500;color:var(--ink-2)}
+.ct-input{display:block;width:100%;min-height:52px;padding:12px 14px;background:var(--paper);border:1px solid rgba(23,25,25,.3);border-radius:0;font:inherit;font-size:16px;line-height:1.4;color:var(--heading)}
+.ct-input:focus{outline:3px solid var(--green);outline-offset:1px;border-color:var(--green)}
+.ct-input[aria-invalid="true"]{border-color:#A3362A}
+.ct-input::placeholder{color:var(--meta);opacity:1}
+.ct-textarea{min-height:132px;padding:14px;line-height:1.55;resize:vertical}
+.ct-select{position:relative;min-width:0}
+.ct-select .ct-input{padding-right:44px;appearance:none;-webkit-appearance:none;cursor:pointer}
+.ct-select__caret{position:absolute;top:50%;right:17px;display:flex;transform:translateY(-50%);pointer-events:none;color:var(--heading)}
+.ct-help{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--meta)}
+.sp-err{margin:6px 0 0;font-size:14px;font-weight:600;line-height:1.45;color:#A3362A}
+.sp-formerr{margin:0 0 16px;padding:14px 16px;border-left:3px solid #A3362A;background:rgba(163,54,42,.06);font-size:16px;line-height:1.55;color:var(--heading)}
+.sp-formerr a{color:var(--green);font-weight:600;border-bottom:1.5px solid currentColor;overflow-wrap:anywhere}
+.sp-formerr p{margin:0}
+.sp-formerr p+p{margin-top:6px}
+.ct-submit{width:100%;min-height:56px}
+.ct-submit[disabled]{opacity:.7;cursor:progress}
+.ct-note{margin:14px 0 0;font-size:16px;line-height:1.5;color:var(--ink-2);text-wrap:pretty}
+.ct-small{margin:6px 0 0;font-size:14px;line-height:1.55;color:var(--meta);text-wrap:pretty}
+.ct-small a{padding:12px 0;font-weight:600;color:var(--green);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;white-space:nowrap}
+.ct-small a:hover{color:var(--green-pressed)}
+.sp-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sp-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sp-form__done{margin:0 0 14px;font-family:var(--font-heading);font-size:clamp(24px,calc(20px + .8vw),32px);font-weight:800;line-height:1.15;letter-spacing:-.03em;color:var(--heading);outline:none}
+.ct-done .p{max-width:34em}
+
+/* Composition axes: 760 reading (.read), 960 paired/practical (.mid), 1120 comparison (.wide), 1240 hero/photo/services (.wrap).
+   Body measure inside the reading axis: 36em (≈ 72 characters); leads 32em (≈ 62). */
+.mid{width:min(960px,calc(100% - 2 * var(--gutter)));margin-inline:auto}
+.wide{width:min(1120px,calc(100% - 2 * var(--gutter)));margin-inline:auto}
+.sec--step{padding-top:clamp(80px,8.4vw,120px)}
+.read .p,.read-l .p,.col .p,.compare .p{max-width:36em}
+.read .p--emph,.read-l .p--emph{max-width:32em}
+/* A reading column that starts on its container's left edge (.wrap or .mid)
+   instead of the page's centred reading axis; same width as .read. */
+.read-l{max-width:var(--read-max)}
+.quote blockquote p{max-width:34em}
+.practical__rest{margin-top:40px}
+.sec--pre-faq + .sec{padding-top:clamp(88px,6.7vw,96px)}
+.cols2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px) and (max-width:1099px){
+  .cols3:not(.cols2){grid-template-columns:minmax(0,1fr);row-gap:0}
+  .cols3:not(.cols2) .col{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:32px;align-content:start;padding-block:22px 30px}
+  .cols3:not(.cols2) .col>*{grid-column:2}
+  .cols3:not(.cols2) .col>.h3{grid-column:1;grid-row:1/span 3}
+}
+@media (max-width:759px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+@media (max-width:599px){.btn{white-space:normal;text-align:center}}
+
+.art-head{padding-top:clamp(48px,5.5vw,80px)}
+.art-crumbs ol{display:flex;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.art-crumbs a{display:inline-flex;align-items:center;min-height:44px;margin-block:-12px;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.art-crumbs a:hover{color:var(--green-pressed);text-decoration:underline;text-underline-offset:4px}
+.art-meta{margin:10px 0 0;font-size:15px;line-height:1.5;color:var(--meta)}
+.art-meta__cat{font-weight:700;color:var(--heading)}
+.art-h1{margin-top:20px}
+.art-deck{max-width:34em}
+
+/* Author strip: compact, one line of image and three of text */
+.art-author{display:flex;align-items:center;gap:16px;margin-top:32px;padding-block:16px;border-block:1px solid var(--rule)}
+.art-author__fig{position:relative;flex:0 0 auto;width:60px;height:60px;border-radius:50%;overflow:hidden;background:var(--forest)}
+.art-author__fig img{position:absolute;left:50%;top:0;width:160%;max-width:none;height:auto;transform:translate(-48%,-9%)}
+.art-author__text{min-width:0}
+.art-author p{margin:0}
+.art-author__name{font-size:16.5px;font-weight:650;line-height:1.35;color:var(--heading)}
+.art-author__name a{border-bottom:1.5px solid rgba(4,120,87,.45);transition:color 180ms,border-color 180ms}
+.art-author__name a:hover{color:var(--green);border-bottom-color:currentColor}
+.art-author__line{margin-top:3px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.art-author__line--bg{color:var(--meta)}
+@media (max-width:559px){.art-author{align-items:flex-start}}
+
+/* On this page: in the flow, numbered like the site's rows */
+.art-toc{margin-top:40px}
+.art-toc__label{margin:0 0 12px;font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--meta)}
+.art-toc__list{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule-2);counter-reset:toc}
+.art-toc__list li{counter-increment:toc;border-bottom:1px solid var(--rule)}
+.art-toc__list a{display:flex;align-items:baseline;gap:14px;min-height:44px;padding:10px 0;font-size:16.5px;font-weight:550;line-height:1.4;color:var(--heading);transition:color 180ms}
+.art-toc__list a::before{content:counter(toc,decimal-leading-zero);content:counter(toc,decimal-leading-zero) / "";flex:0 0 26px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--green);font-variant-numeric:tabular-nums}
+.art-toc__list a:hover{color:var(--green)}
+
+/* Body. The site header is not sticky: a target heading only needs air. */
+.art-body{padding-top:clamp(48px,5vw,64px)}
+.art h2[id],.art-cta h2[id],.art-refs li[id]{scroll-margin-top:24px}
+.art-cite{white-space:nowrap;font-variant-numeric:tabular-nums}
+.art-sec{padding-top:clamp(56px,6vw,80px)}
+.art-sec--notice{margin-top:clamp(56px,6vw,80px);padding:28px clamp(20px,3vw,32px) 30px;background:var(--paper);border-left:3px solid var(--heading)}
+.art .h2{margin-bottom:22px;font-size:clamp(28px,calc(24px + 1vw),36px)}
+.art .p{font-size:clamp(17px,calc(16px + .2vw),18.5px);line-height:1.72}
+.art .p strong{font-weight:650}
+.flow>.art-sub{margin-top:clamp(36px,4vw,48px)}
+.art-a{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:rgba(4,120,87,.55);text-underline-offset:.2em;transition:color 180ms,text-decoration-color 180ms}
+.art-a:hover{color:var(--green-pressed);text-decoration-color:currentColor;text-decoration-thickness:2px}
+/* On the notice and callout, the pressed green (see .sage). */
+.art-sec--notice .art-a,.art-callout .art-a{color:var(--green-pressed)}
+.art-sec--notice .art-a:hover,.art-callout .art-a:hover{color:var(--heading)}
+.art-list{margin:0;padding-left:1.25em}
+.art-list li{padding-left:.35em;font-size:clamp(17px,calc(16px + .2vw),18.5px);line-height:1.68;color:var(--body);text-wrap:pretty}
+.art-list li+li{margin-top:12px}
+.art-list li::marker{color:var(--green)}
+.art-list strong{font-weight:650;color:var(--heading)}
+.art-list--ol{padding-left:1.4em}
+.art-list--ol li::marker{font-weight:700;font-variant-numeric:tabular-nums}
+/* An essay's pull quote and section break */
+.art-quote{margin:0;padding:4px 0 4px 22px;border-left:2px solid var(--green)}
+.art .art-quote .p{font-family:var(--font-heading);font-size:clamp(20px,calc(18.5px + .4vw),23px);font-weight:600;line-height:1.45;letter-spacing:-.01em;color:var(--heading)}
+.art-hr{width:64px;height:0;margin-inline:0;border:0;border-top:2px solid var(--rule-2)}
+.flow>.art-quote,.flow>.art-hr{margin-top:32px}
+.flow>.art-quote+*,.flow>.art-hr+*{margin-top:32px}
+.flow>.art-list,.flow>.art-callout{margin-top:24px}
+.flow>.art-list+*,.flow>.art-callout+*{margin-top:24px}
+
+
+.flow>.art-table,.flow>.art-table-scroll{margin-top:24px}
+.flow>.art-table+*,.flow>.art-table-scroll+*{margin-top:24px}
+
+/* Comparison table: the first column narrower than the two evidence columns */
+.art-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15.5px;line-height:1.55;color:var(--body)}
+.art-table caption{caption-side:top;margin:0 0 14px;text-align:left;font-size:17px;font-weight:600;line-height:1.45;color:var(--heading)}
+.art-table__key{width:24%}
+.art-table thead th{padding:0 16px 12px 0;border-bottom:2px solid var(--heading);text-align:left;vertical-align:bottom;font-family:var(--font-heading);font-size:15px;font-weight:700;line-height:1.3;color:var(--heading)}
+.art-table tbody th,.art-table td{padding:14px 18px 16px 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.art-table tbody th{font-weight:650;line-height:1.4;color:var(--heading)}
+.art-table tr>:last-child{padding-right:0}
+.art-table .art-num--right{text-align:right;font-variant-numeric:tabular-nums}
+.art-table .art-num--center{text-align:center}
+.art-table--fit .art-table__key{width:auto}
+.art-table--fit .art-table__ev{width:9.5em}
+@media (max-width:640px){
+  .art-table--stack,.art-table--stack tbody,.art-table--stack tr,.art-table--stack th,.art-table--stack td{display:block;width:auto}
+  .art-table--stack caption{display:block}
+  .art-table--stack colgroup{display:none}
+  .art-table--stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .art-table--stack tbody tr{padding:16px 0 20px;border-top:2px solid var(--heading)}
+  .art-table--stack tbody th,.art-table--stack td{padding:0;border:0}
+  .art-table--stack tbody th{font-family:var(--font-heading);font-size:18px;font-weight:700}
+  .art-table--stack td{margin-top:14px}
+  .art-table--stack [data-label]::before{content:attr(data-label);content:attr(data-label) / "";display:block;margin-bottom:4px;font-family:var(--font-body);font-size:12px;font-weight:700;line-height:1.35;letter-spacing:.06em;text-transform:uppercase;color:var(--meta)}
+  .art-table--scroll{min-width:34rem}
+}
+/* A table that scrolls in its own region on narrow screens (focusable, so a
+   keyboard can scroll it). A soft shadow shows at an edge only while there is
+   more table beyond it: bone covers scroll with the content and hide the
+   shadows at either end. */
+.art-table-scroll{overflow-x:auto;overscroll-behavior-x:contain;background:linear-gradient(to right,var(--paper) 40%,rgba(255,255,255,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--paper) 40%,rgba(255,255,255,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(23,25,25,.18),rgba(23,25,25,0)) right center/12px 100% no-repeat scroll}
+.art-table-scroll:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+
+/* The one safety callout: restrained, the paragraph and its links intact */
+.art-callout{padding:20px 22px;background:var(--paper);border-left:3px solid var(--heading)}
+
+/* Questions, answered in full: no accordion */
+.art-sec--faq .flow>.art-sub{margin-top:0;padding:24px 0 26px;border-top:1px solid var(--rule)}
+.art-sec--faq .flow>.art-sub:last-child{border-bottom:1px solid var(--rule)}
+.art-sec--faq .h3{margin-bottom:10px;font-size:clamp(19px,calc(18px + .25vw),21px)}
+
+/* References: the editorial list, smaller, hanging numbers */
+.art-refs{margin:0;padding-left:1.7em;font-size:15.5px;line-height:1.6;color:var(--ink-2)}
+.art-refs li{padding-left:.4em;overflow-wrap:break-word}
+.art-refs li+li{margin-top:10px}
+.art-refs li::marker{font-weight:600;color:var(--meta);font-variant-numeric:tabular-nums}
+
+/* The close: the site's dark band, the article's CTA in it */
+.art-cta .art-cta__h{margin:0 auto}
+.art-cta .art-cta__p{margin:18px auto 0}
+.art-cta .art-a{color:var(--bone);text-decoration-color:rgba(243,240,232,.55)}
+.art-cta .art-a:hover{color:var(--sage)}
+.art-cta .close__actions+.art-cta__p{margin-top:36px}
+</style><header class="hdr"><a class="skip-link" href="#main">Skip to content</a><div class="wrap hdr__in"><a href="/" class="hdr__brand" aria-label="Aggelos Mouzakitis, home">Aggelos<span>.</span></a><nav class="hdr__nav" aria-label="Primary"><div class="hdr__item"><a href="/" class="hdr__link">Home</a></div><div class="hdr__item"><a href="/about/" class="hdr__link">About</a></div><div class="hdr__item"><button type="button" class="hdr__btn" aria-expanded="false" aria-controls="nav-services">Services<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></button><div id="nav-services" class="hdr__panel" hidden=""><a href="/individual-psychotherapy/">Individual Psychotherapy</a><a href="/couples-therapy/">Couples Therapy</a><a href="/professional-coaching/">Professional Coaching</a><div class="hdr__sep" role="presentation"></div><a href="/therapy-for-men-in-tech/">Therapy for Men in Tech &amp; Business</a><a href="/therapy-for-software-engineers/">Therapy for Software Engineers</a><a href="/therapy-for-executives/">Therapy for Executives &amp; Senior Leaders</a><a href="/therapy-for-founders/">Therapy for Entrepreneurs, Founders &amp; Business Owners</a><a href="/therapy-for-men/">Therapy for Men</a><a href="/greek-speaking-psychotherapist/">Greek-speaking Psychotherapy</a></div></div><div class="hdr__item"><button type="button" class="hdr__btn is-current" aria-expanded="false" aria-controls="nav-resources">Resources<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></button><div id="nav-resources" class="hdr__panel" hidden=""><a href="/considering-therapy/">Considering Therapy</a><a href="/therapy-vs-coaching/">Therapy vs Coaching</a><a href="/undisguised/">The Thinking Behind My Work</a><a href="/blog/" aria-current="true">Writing</a><a href="/free-tools/">Free Tools</a><a href="/reviews/">Reviews</a></div></div><div class="hdr__item"><a href="/faq/" class="hdr__link">FAQ</a></div></nav><a href="/contact/" class="hdr__cta">Book a free chat<span aria-hidden="true">→</span></a><button type="button" class="hdr__menu-btn" aria-expanded="false" aria-controls="site-menu">Menu<span class="hdr__burger" aria-hidden="true"><span></span><span></span><span></span></span></button></div><nav id="site-menu" class="mmenu" aria-label="Primary" hidden=""><div class="mmenu__in"><a href="/" class="mmenu__link">Home</a><a href="/about/" class="mmenu__link">About</a><div class="mmenu__group"><button type="button" class="mmenu__toggle" aria-expanded="false" aria-controls="m-services">Services<span class="mmenu__sign" aria-hidden="true">+</span></button><div id="m-services" class="mmenu__links" hidden=""><a href="/individual-psychotherapy/">Individual Psychotherapy</a><a href="/couples-therapy/">Couples Therapy</a><a href="/professional-coaching/">Professional Coaching</a><div class="mmenu__sep" role="presentation"></div><a href="/therapy-for-men-in-tech/">Therapy for Men in Tech &amp; Business</a><a href="/therapy-for-software-engineers/">Therapy for Software Engineers</a><a href="/therapy-for-executives/">Therapy for Executives &amp; Senior Leaders</a><a href="/therapy-for-founders/">Therapy for Entrepreneurs, Founders &amp; Business Owners</a><a href="/therapy-for-men/">Therapy for Men</a><a href="/greek-speaking-psychotherapist/">Greek-speaking Psychotherapy</a></div></div><div class="mmenu__group"><button type="button" class="mmenu__toggle" aria-expanded="false" aria-controls="m-resources">Resources<span class="mmenu__sign" aria-hidden="true">+</span></button><div id="m-resources" class="mmenu__links" hidden=""><a href="/considering-therapy/">Considering Therapy</a><a href="/therapy-vs-coaching/">Therapy vs Coaching</a><a href="/undisguised/">The Thinking Behind My Work</a><a href="/blog/" aria-current="true">Writing</a><a href="/free-tools/">Free Tools</a><a href="/reviews/">Reviews</a></div></div><a href="/faq/" class="mmenu__link">FAQ</a><a href="/contact/" class="mmenu__cta">Book a free chat<span aria-hidden="true">→</span></a></div></nav></header><main id="main" tabindex="-1" class="pg fam-article pg--arrival-fallacy"><article class="art" aria-labelledby="page-title"><header class="read art-head"><nav class="art-crumbs" aria-label="Breadcrumb"><ol><li><a href="/blog/">Writing</a></li></ol></nav><p class="art-meta"><span class="art-meta__cat">Article</span> · <time datetime="2026-12-26T20:31:00+00:00">December 2026</time> · 12 min read</p><h1 class="h1 art-h1 h1--long" id="page-title">The arrival fallacy and why success can feel more like relief than happiness</h1><p class="lead art-deck">It took you two years to get promoted. You were delighted for about an hour. By the time you got home you were mostly relieved you wouldn’t have to look for another job.</p><div class="art-author"><span class="art-author__fig"><img src="/img/aggelos-about.webp" srcset="/img/aggelos-about-192.webp 192w, /img/aggelos-about-480.webp 480w, /img/aggelos-about-640.webp 640w, /img/aggelos-about-840.webp 840w" sizes="96px" alt="Aggelos Mouzakitis, psychotherapist and author" width="840" height="1050" decoding="async"></span><div class="art-author__text"><p class="art-author__name"><a href="/about/" rel="author">Aggelos Mouzakitis</a></p><p class="art-author__line">BACP-registered psychotherapist · MSc Integrative Counselling &amp; Psychotherapy</p><p class="art-author__line art-author__line--bg">18+ years in tech, product and growth</p></div></div><nav class="art-toc" aria-labelledby="art-toc-label"><p class="art-toc__label" id="art-toc-label">On this page</p><ol class="art-toc__list"><li><a href="#relief-after-success">Why do I feel relieved instead of proud?</a></li><li><a href="#the-job-you-wanted">Did you get the job you wanted?</a></li><li><a href="#happiness-after-promotion">How happy are you about the promotion?</a></li><li><a href="#conditional-self-worth">What was the promotion supposed to settle?</a></li><li><a href="#the-next-goal">Why the next goal can look so appealing</a></li><li><a href="#what-to-do-after-achieving-a-goal">What to do if you feel empty after achieving a goal</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#references">References</a></li></ol></nav></header><div class="read art-body"><div class="flow"><p class="p">Your wife has a question about the promotion. She’d like to know whether this means you can take your son swimming on Thursdays again.</p><p class="p">You’re slightly irritated. You can hardly start leaving at four on a Thursday. You’ve only just got the job.</p><p class="p">Up until about eleven this morning, the reason you couldn’t take him was that you were trying to get it.</p><p class="p">The <strong>arrival fallacy</strong> is <a class="art-a" href="https://www.happinessstudies.academy/articles/tal-ben-shahar-new-york-times-arrival-fallacy">Tal Ben-Shahar’s term</a> for the belief that once you reach a particular goal, you’ll be happy for good. You probably wouldn’t have put it quite like that. You did think you’d have your Thursdays back.</p></div><section class="art-sec"><h2 class="h2" id="relief-after-success">Why do I feel relieved instead of proud?</h2><div class="flow"><p class="p">For the last six months, every time somebody has asked you about work you’ve given them more or less the same answer. <em>If they pass me over again, I’m leaving.</em></p><p class="p">It was a perfectly sensible thing to say in January. By June, you’ve spoken to a couple of recruiters and discovered how few companies would match your salary. One of the companies you liked would need you in London three days a week. You live in Bristol.</p><p class="p">You’d quite like to stay where you are. You’d also find it embarrassing to go back to everybody in July and explain why you’re still there.</p><p class="p">When your manager gives you the good news, quite a lot gets sorted out in a very short phone call.</p><p class="p">Success can feel more like relief than happiness when it gets you out of a situation you’ve been dreading. Think back to the day before you got the news. <strong>What would you have had to do if they’d said no?</strong> You may have spent considerably more time thinking about that than about how much you’d enjoy the job.</p><p class="p">In <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/9120782/">four studies of how people respond to reaching a goal</a>, E. Tory Higgins and his colleagues found that the kind of goal mattered. When people were particularly concerned with doing what they felt they ought to do, success was more closely associated with feeling calm. When their hopes and aspirations were more prominent, success was more closely associated with feeling cheerful.</p><p class="p">They measured things like how tense or relaxed people felt. To make sense of the relief you felt on the phone to your boss, I’d go back a bit.</p><p class="p">When you first saw the job advertised, what did you like about it? And by the time you got it, what would it have meant to you to see somebody else’s name in the announcement?</p><p class="p">Quite a lot can happen to a perfectly good ambition in two years.</p></div></section><section class="art-sec"><h2 class="h2" id="the-job-you-wanted">Did you get the job you wanted?</h2><div class="flow"><p class="p">Suppose the previous Head of Product left eighteen months ago. You’ve been doing most of her job since. You hired two people, took over the budget and sat through the best part of a year of board meetings with the word <em>interim</em> in front of your job title.</p><p class="p">Your boss rings to tell you he’s delighted to be able to make the appointment permanent. He says it’s long overdue.</p><p class="p">You agree. You’d quite like to know whether the pay rise is going to be backdated.</p><p class="p">I’d be slow to conclude that you have difficulty enjoying your achievements. There’s a decent chance you’d have enjoyed this one enormously eighteen months ago.</p><p class="p">Or perhaps you’ve got a very different job from the one you had last week. You went into management because you were fed up spending months building things you knew your customers didn’t want. You wanted a say in what got built.</p><p class="p">Three months in, the founder is still agreeing to features on sales calls. You now have the additional responsibility of explaining to three teams why the work they were doing on Monday is no longer a priority.</p><p class="p">In <a class="art-a" href="https://journals.sagepub.com/doi/10.1177/001979391306600102">a study that followed workers before and after promotions</a>, David Johnston and Wang-Sheng Lee found improvements in job satisfaction in the short term. They also found changes in hours and stress. The average change in overall happiness was small.</p><p class="p">In your case, one conversation with the founder could tell you quite a bit about why you’re unhappy. <em>The next time a customer wants a delivery date, can we agree that I get to look at what we’d have to drop before you give them one?</em></p><p class="p">If the answer is no, you’ve learnt something fairly important about how much say you bought yourself with the last two years of work.</p></div></section><section class="art-sec"><h2 class="h2" id="happiness-after-promotion">How happy are you about the promotion?</h2><div class="flow"><p class="p">I’d like to ask you that question twice, slightly differently.</p><p class="p"><em>How pleased are you that you got the job?</em></p><p class="p"><em>How happy have you been since you got it?</em></p><p class="p">You might give me a nine out of ten for the first one and a very generous five for the second.</p><p class="p">There’s an interesting piece of <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/30604985/">research on how well we can predict our feelings</a>. Heather Lench and her colleagues asked students about an exam result and voters about a presidential election. People were better at predicting how strongly they’d feel about the result than how often they’d feel that way or what their general mood would be like afterwards.</p><p class="p">I like that distinction because you can put it to fairly good use on a Wednesday afternoon.</p><p class="p">If I ring you at three and remind you that this time last year you were fairly convinced you’d never get the job, you might feel very pleased with yourself. I’ve also interrupted a meeting about whether two people who work for you can both take the same week off in August.</p><p class="p">How you feel about being promoted is going to have very little influence on the next forty minutes of your life. How much you like managing people is going to have quite a bit.</p><p class="p">It works the other way round too. Imagine you used part of the pay rise to cover an extra afternoon of childcare. For the first time in three years, you and your partner can both finish a day’s work on Friday without one of you having to go back to it after the kids have gone to bed.</p><p class="p">By November you’ve probably stopped feeling particularly excited about your salary. Ask either of you how you’d feel about giving up the Friday afternoon.</p></div></section><section class="art-sec"><h2 class="h2" id="conditional-self-worth">What was the promotion supposed to settle?</h2><div class="flow"><p class="p">There’s a version of this I’d be more inclined to spend time on in therapy.</p><p class="p">You’ve got the money. You like the work. When I ask you what you were most looking forward to, you say, <em>I thought I’d finally know I was good at it.</em></p><p class="p">I’d want to know what you make of the fact that, of the four people who applied, they picked you.</p><p class="p"><em>Well, I was the obvious choice. I’d been doing the job for eighteen months.</em></p><p class="p">Fair enough. Suppose they’d picked one of the other three.</p><p class="p"><em>Imagine doing the job for eighteen months and they still don’t think you’re good enough.</em></p><p class="p">It’s worth spending a minute on those eighteen months. In the first account, they make it difficult for you to take much credit for getting the job. In the second, they make being turned down quite a damning assessment of your ability.</p><p class="p">You were willing to let the decision tell you a great deal about yourself, provided it went badly.</p><p class="p">If being good at your job is a requirement for feeling good about yourself, that’s one example of what psychologists call <strong>conditional self-worth</strong>. In <a class="art-a" href="https://journals.sagepub.com/doi/10.1177/01461672022812012">a study of 32 people applying to graduate school</a>, researchers found that the more the applicants based their self-esteem on academic ability, the more it rose on days they were accepted and fell on days they were rejected.</p><p class="p">So I wouldn’t assume that somebody whose <a class="art-a" href="/achievement-self-worth/">self-worth depends heavily on achievement</a> gets very little pleasure out of doing well. He might have had a fantastic evening.</p><p class="p">I’d be interested in what happened the following morning when he opened an email from the finance director asking him to explain a figure in his budget.</p><p class="p">If you’re wondering whether they’ve already started to regret hiring you, I’ve written about <a class="art-a" href="/imposter-syndrome-at-work/">why you can feel like an imposter at work</a>. There’s a slightly different problem if the figure is right, you’ve explained it perfectly well and you’re annoyed with yourself for having had to be asked.</p><p class="p">You’d have been quite pleased with that budget last week. This week, you’re the Head of Product. Of course you should be able to put a budget together.</p><p class="p">I might ask you what was complicated about the figure he queried. Perhaps it’s the one where you managed to cut your costs without losing either of the two people you’d just hired. I’d be curious how you did that. I suspect we’d get a much better idea of how good you are at your job in the next ten minutes than we’d get from the announcement.</p></div></section><section class="art-sec"><h2 class="h2" id="the-next-goal">Why the next goal can look so appealing</h2><div class="flow"><p class="p">One of the nicer things about trying to get promoted is that for a while you have a fairly convincing explanation for why you’re unhappy.</p><p class="p">You’re doing a job you’re being underpaid for. You’ve been promised a decision twice. Every time you ask for a date you get a very sympathetic account of how difficult it is to get all the right people in the same room.</p><p class="p">You’ve got a good reason to be annoyed and a fairly clear idea of what would improve matters.</p><p class="p">Then they sort it out. A few months go by and you’re still waking up on Saturday morning wondering what you fancy doing with the day. Your friends are playing football. You stopped going a couple of years ago. You’d have to ring somebody to find out where they play now.</p><p class="p">It can be quite uncomfortable to discover how little you’ve got planned for all the time you’ve been looking forward to getting back.</p><p class="p">On Monday morning you email your boss to ask what it would take to run the European team. By lunchtime the two of you have a date in the diary to discuss it.</p><p class="p">You might love that job. I’ve very little interest in <a class="art-a" href="/what-if-therapy-makes-me-less-ambitious/">talking you out of being ambitious</a>. I am curious why sending a text to a bloke you used to play football with feels like considerably more of an undertaking.</p><p class="p">Perhaps the last three times he asked you to come along, you said you’d let him know and didn’t. You miss him. You’re a little embarrassed. You’d quite like to find out whether you’re still welcome without having to ask.</p><p class="p">It’s easy to say that now you’ve got the job you can spend a bit more time with your friends. There’s the small matter of getting yourself invited again.</p></div></section><section class="art-sec"><h2 class="h2" id="what-to-do-after-achieving-a-goal">What to do if you feel empty after achieving a goal</h2><div class="flow"><p class="p">If you still have them, have a look at the messages you sent somebody close to you when you were in the middle of it. Search for <em>once I get</em> or <em>as soon as this is over</em>.</p><p class="p">Look for anything you promised twice.</p><p class="p">You might find something as straightforward as <em>Once we close this round, I’m taking a fortnight off</em>. You closed it in March. It’s October and you’re waiting until you’ve hired a head of sales.</p><p class="p">Would you be comfortable telling your co-founder you were taking the last two weeks of November off? If the answer is no, what would you expect him to say?</p><p class="p">Perhaps the two of you have agreed that one of you needs to be around and he’s away that fortnight. Pick another one. If you can’t think of any two weeks in the next year when you’d feel comfortable asking, what do you imagine the new head of sales will change?</p><p class="p">There’s another reason to look at those old messages. You may have forgotten some of what you were looking forward to doing.</p><p class="p">In <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/10101878/">three studies of people pursuing personal goals</a>, Kennon Sheldon and Andrew Elliot found that reaching goals that fitted people’s own interests and values was associated with greater gains in wellbeing. Part of the explanation lay in what people experienced day to day as they worked towards them, including how much choice they had and how connected they felt to other people.</p><p class="p">Take the swimming lesson on Thursday.</p><p class="p">You used to pick your son up from the after-school club and go straight to the pool. You’d watch him swim for half an hour and on the way home you’d stop for something to eat. Your wife has pointed out on several occasions that there’s food in the house.</p><p class="p">You knew a surprising amount about what was going on in his class when you were doing that drive every week.</p><p class="p">If you wanted to start taking him again, what would have to move?</p><p class="p">There’s a meeting with the US team at four. You set it up when you took over from your boss. You get as far as typing a message to one of the other leads.</p><p class="p"><em>Would you be happy to alternate Thursdays with me? I can take the Monday call off your hands the weeks you cover for me.</em></p><p class="p">You read it back and start wondering how it’ll look, so soon after they’ve put their faith in you.</p><p class="p">If we were talking about this in therapy, I’d want to hear what happened to the last person on your team who asked for something similar. If you tell me he’s been doing it for years and you’re the one who suggested it, I’d have a few more questions.</p><p class="p">One of them would be whose permission you were expecting to have once you got promoted.</p><p class="p">You might also ask your wife what she was planning to do with her Thursdays. She’s been waiting for this promotion for quite a while herself.</p></div></section><section class="art-sec art-sec--faq"><h2 class="h2" id="frequently-asked-questions">Frequently asked questions</h2><div class="flow"><div class="art-sub"><h3 class="h3">Is the arrival fallacy the same as hedonic adaptation?</h3><div class="flow"><p class="p">They can overlap. The arrival fallacy is an expectation about how happy you’ll be once you achieve something. <a class="art-a" href="https://journals.sagepub.com/doi/10.1177/0146167212436400">Hedonic adaptation</a> describes how the pleasure of a change can fade as you get used to it. You can thoroughly enjoy your first few months in a new job and gradually get used to the perks. You may have expected exactly that.</p></div></div><div class="art-sub"><h3 class="h3">Is post-achievement depression a sign I need help?</h3><div class="flow"><p class="p">People use <em>post-achievement depression</em> to describe feeling low or empty after reaching a goal. The phrase alone can’t tell you whether you have depression. I’d pay attention to whether you’ve also lost interest in things you usually enjoy and how you’re managing day to day. <a class="art-a" href="https://www2.hse.ie/conditions/clinical-depression/">Ireland’s HSE</a> describes those signs. The <a class="art-a" href="https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/">NHS</a> advises speaking to a GP if a low mood lasts more than two weeks, or sooner if you’re struggling to cope.</p></div></div><div class="art-sub"><h3 class="h3">How can I enjoy an achievement without immediately moving on?</h3><div class="flow"><p class="p">Try telling somebody who knows what it took. It helps if they’re likely to ask you about the bit you’re proud of. <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/15301629/">Research on sharing good news</a> found that people who told others about positive events tended to feel better that day. The colleague who was with you when you lost your biggest customer will have a pretty good idea of what it means to have won them back.</p></div></div><div class="art-sub"><h3 class="h3">Why do I feel lost after selling my business if I wanted to sell it?</h3><div class="flow"><p class="p">You might be delighted with the deal and miss having a reason to speak to your co-founder six times a day. Think about the first time since the sale that you reached for your phone to tell somebody something and put it down again. Who were you going to ring? That’s one place I’d start if we were talking about <a class="art-a" href="/therapy-for-founders/">life after selling a business</a>.</p></div></div><div class="art-sub"><h3 class="h3">How do I avoid the arrival fallacy when I’m choosing my next goal?</h3><div class="flow"><p class="p">Try describing a fairly ordinary working day six months after you’ve got what you want. If you’re considering a management job because you want more control over your time, ask someone who does it to talk you through last week’s diary. You might still want the job. At least you’ll know which parts of your week you’d have to negotiate for separately.</p></div></div></div></section><section class="art-sec art-sec--references"><h2 class="h2" id="references">References</h2><div class="flow"><ol class="art-refs"><li>Happiness Studies Academy. <a class="art-a" href="https://www.happinessstudies.academy/articles/tal-ben-shahar-new-york-times-arrival-fallacy">Tal Ben-Shahar in The New York Times: The Arrival Fallacy</a>.</li><li>Higgins, E. T., Shah, J. &amp; Friedman, R. (1997). <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/9120782/">Emotional responses to goal attainment: Strength of regulatory focus as moderator</a>. <em>Journal of Personality and Social Psychology</em>.</li><li>Johnston, D. W. &amp; Lee, W.-S. (2013). <a class="art-a" href="https://journals.sagepub.com/doi/10.1177/001979391306600102">Extra status and extra stress: Are promotions good for us?</a>. <em>ILR Review</em>.</li><li>Lench, H. C., Levine, L. J., Perez, K., Carpenter, Z. K., Carlson, S. J., Bench, S. W. &amp; Wan, Y. (2019). <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/30604985/">When and why people misestimate future feelings: Identifying strengths and weaknesses in affective forecasting</a>. <em>Journal of Personality and Social Psychology</em>.</li><li>Crocker, J., Sommers, S. R. &amp; Luhtanen, R. K. (2002). <a class="art-a" href="https://journals.sagepub.com/doi/10.1177/01461672022812012">Hopes dashed and dreams fulfilled: Contingencies of self-worth and graduate school admissions</a>. <em>Personality and Social Psychology Bulletin</em>.</li><li>Sheldon, K. M. &amp; Elliot, A. J. (1999). <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/10101878/">Goal striving, need satisfaction, and longitudinal well-being: The self-concordance model</a>. <em>Journal of Personality and Social Psychology</em>.</li><li>Sheldon, K. M. &amp; Lyubomirsky, S. (2012). <a class="art-a" href="https://journals.sagepub.com/doi/10.1177/0146167212436400">The challenge of staying happier: Testing the Hedonic Adaptation Prevention model</a>. <em>Personality and Social Psychology Bulletin</em>.</li><li>Health Service Executive, Ireland. <a class="art-a" href="https://www2.hse.ie/conditions/clinical-depression/">Symptoms of clinical depression</a>.</li><li>NHS. <a class="art-a" href="https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/">Low mood, sadness and depression</a>.</li><li>Gable, S. L., Reis, H. T., Impett, E. A. &amp; Asher, E. R. (2004). <a class="art-a" href="https://pubmed.ncbi.nlm.nih.gov/15301629/">What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events</a>. <em>Journal of Personality and Social Psychology</em>.</li></ol></div></section></div></article><section class="band close on-dark art-cta" aria-labelledby="work-with-me"><div class="read close__in"><p class="close__label">WORK WITH ME</p><h2 class="close__text art-cta__h" id="work-with-me">What were you hoping would change?</h2><p class="close__text close__text--long art-cta__p">If you’ve got what you worked for and you’re still waiting to feel better, we can spend 30 minutes talking about what’s happened since and whether I can help.</p><div class="close__actions"><a class="btn" href="/contact/">Book a free chat <span aria-hidden="true">→</span></a></div></div></section></main><footer class="ftr"><div class="wrap"><div class="ftr__grid"><div class="ftr__id"><a href="/" class="ftr__brand" aria-label="Aggelos Mouzakitis, home">Aggelos<span>.</span></a><p class="ftr__tag">BACP-registered psychotherapist · Background in tech, product &amp; growth</p><ul class="ftr__social" aria-label="Social media"><li><a href="https://www.linkedin.com/in/growth-product-manager/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg></a></li><li><a href="https://www.instagram.com/_aggelosmouzakitis_/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07zM12 7.85a4.15 4.15 0 1 0 0 8.3 4.15 4.15 0 0 0 0-8.3zm0 6.85a2.7 2.7 0 1 1 0-5.4 2.7 2.7 0 0 1 0 5.4zm5.28-7.01a.97.97 0 1 1-1.94 0 .97.97 0 0 1 1.94 0z"></path></svg></a></li><li><a href="https://www.tiktok.com/@aggelosmouz" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-3.1v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 1 1 .8-5.05V9.7a5.7 5.7 0 0 0-.8-.06 5.68 5.68 0 1 0 5.68 5.68V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.29 4.29 0 0 1-3.23-1.48z"></path></svg></a></li></ul></div><nav class="ftr__col" aria-label="Work with me"><p class="ftr__head">Work with me</p><a href="/individual-psychotherapy/">Individual Psychotherapy</a><a href="/couples-therapy/">Couples Therapy</a><a href="/professional-coaching/">Professional Coaching</a></nav><nav class="ftr__col" aria-label="Who I work with"><p class="ftr__head">Who I work with</p><a href="/therapy-for-men/">Therapy for Men</a><a href="/therapy-for-men-in-tech/">Men in Tech &amp; Demanding Careers</a><a href="/therapy-for-software-engineers/">Software Engineers</a><a href="/therapy-for-founders/">Founders &amp; Business Owners</a><a href="/therapy-for-executives/">Executives &amp; Leaders</a><a href="/greek-speaking-psychotherapist/">Greek-speaking Psychotherapy</a></nav><nav class="ftr__col" aria-label="Common problems"><p class="ftr__head">Common problems</p><a href="/relationship-problems-men/">Relationships &amp; Separation</a><a href="/work-affecting-relationship/">Work &amp; Relationships</a><a href="/executive-burnout-therapy/">Burnout &amp; Can’t Switch Off</a><a href="/career-transition-therapy/">Career Change &amp; Decisions</a><a href="/anxiety-overthinking/">Anxiety &amp; Overthinking</a><a href="/achievement-self-worth/">Achievement &amp; Self-Worth</a></nav><nav class="ftr__col" aria-label="Practice"><p class="ftr__head">Practice</p><a href="/about/">About</a><a href="/considering-therapy/">Considering Therapy</a><a href="/therapy-vs-coaching/">Therapy vs Coaching</a><a href="/undisguised/">The Thinking Behind My Work</a><a href="/blog/">Writing</a><a href="/free-tools/">Free Tools</a><a href="/faq/">FAQ</a><a href="/fees-and-practicalities/">Fees &amp; Practicalities</a><a href="/reviews/">Reviews</a><a href="/contact/">Contact</a></nav></div><div class="ftr__rule" role="presentation"></div><div class="ftr__bottom"><p style="margin: 0px;">© 2026 Aggelos Mouzakitis. All rights reserved.</p><nav class="ftr__legal" aria-label="Legal"><a href="/confidentiality/">Confidentiality</a></nav></div></div></footer></div>
+<script src="/site-header.js?v=cc311e7df5" async></script>
+</body>
+</html>
