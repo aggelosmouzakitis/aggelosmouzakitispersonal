@@ -19,7 +19,7 @@ window.SITE_ARTICLE_PAGES["hyper-responsibility-at-work"] = {
   "deck": "You’ve just told the colleague taking over from you that there’s no need to reply. You’ve spent the last ten minutes waiting for her to reply.",
   "meta": {
     "category": "Article",
-    "published": "2026-12-26T21:36:00+00:00",
+    "published": "2026-12-26T21:40:00+00:00",
     "publishedLabel": "December 2026",
     "readTime": "14 min read"
   },
