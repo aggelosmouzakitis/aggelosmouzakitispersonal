@@ -13,7 +13,7 @@ window.SITE_ARTICLES = [{
   "h1": "Why do I snap at my partner when I’m so patient at work?",
   "deck": "At half past five an angry customer asks you for the third time when the report will be ready. You give him a perfectly civil answer. Forty minutes later your partner asks you the same question about dinner.",
   "category": "Article",
-  "published": "2026-12-26T21:04:00+00:00",
+  "published": "2026-12-26T21:18:00+00:00",
   "publishedLabel": "December 2026",
   "readTime": "12 min read",
   "related": {
