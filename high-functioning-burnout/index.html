@@ -640,6 +640,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .art-table .art-num--center{text-align:center}
 .art-table--fit .art-table__key{width:auto}
 .art-table--fit .art-table__ev{width:9.5em}
+/* Two amount columns (e.g. a budget under two offers): on narrow screens let
+   the columns size to their figures so the row labels keep room to read. */
+@media (max-width:640px){
+  .art-table--fit:has(.art-table__ev + .art-table__ev){table-layout:auto}
+  .art-table--fit:has(.art-table__ev + .art-table__ev) .art-table__ev{width:auto}
+}
 @media (max-width:640px){
   .art-table--stack,.art-table--stack tbody,.art-table--stack tr,.art-table--stack th,.art-table--stack td{display:block;width:auto}
   .art-table--stack caption{display:block}
