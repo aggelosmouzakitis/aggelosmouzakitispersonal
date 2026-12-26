@@ -708,6 +708,29 @@ const ARTICLES = [
     schemaImage: 'author',
     links: {},
   },
+  {
+    slug: 'too-self-aware-for-therapy',
+    brief: 'content/articles/too-self-aware-for-therapy.md',
+    // Europe/Dublin is on GMT (+00:00). The build time, provisionally: at
+    // release, change this to the actual time and re-run the pipeline.
+    published: '2026-12-26T21:51:00+00:00',
+    // First publication: no dateModified, no schemaModified.
+    modified: null,
+    category: 'Guide',
+    readTime: '15 min read',
+    authorImage: '/img/aggelos-about.webp',
+    authorImageSize: [840, 1050],
+    related: { label: 'Considering Therapy', href: '/considering-therapy/' },
+    // Ordinary paragraphs throughout, the session dialogue included: no
+    // table, callout or notice.
+    callout: null,
+    // Headline, deck and body including FAQ; not the contents, references
+    // or invitation.
+    wordCount: ['headline', 'deck', 'body'],
+    // Portrait on the Person node.
+    schemaImage: 'author',
+    links: {},
+  },
   // The four essays the canonical copy features on /blog/, brought back from
   // the archive at their original URLs (from-archive.js): text word for word,
   // first publication dates kept, the canonical entries made real.

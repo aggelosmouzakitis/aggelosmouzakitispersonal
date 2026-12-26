@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "too-self-aware-for-therapy",
+  "url": "/too-self-aware-for-therapy/",
+  "h1": "Can you be too self-aware for therapy? Why insight doesn’t always lead to change",
+  "deck": "You’ve just agreed to do a role-play with your therapist. You have absolutely no interest in doing a role-play. The idea is to practise saying no.",
+  "category": "Guide",
+  "published": "2026-12-26T21:51:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "15 min read",
+  "related": {
+    "label": "Considering Therapy",
+    "href": "/considering-therapy/"
+  }
+}, {
   "id": "hyper-responsibility-at-work",
   "url": "/hyper-responsibility-at-work/",
   "h1": "Why do I feel responsible for everything at work?",
