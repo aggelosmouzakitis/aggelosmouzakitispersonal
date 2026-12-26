@@ -22,7 +22,7 @@ window.SITE_ARTICLE_PAGES["burnout-at-work"] = {
     "published": "2026-10-01T22:26:00+01:00",
     "publishedLabel": "October 2026",
     "readTime": "19 min read",
-    "modified": "2026-12-26T23:00:00+00:00",
+    "modified": "2026-12-26T23:21:00+00:00",
     "modifiedLabel": "December 2026"
   },
   "author": {

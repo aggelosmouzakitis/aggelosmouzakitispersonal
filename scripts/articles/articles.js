@@ -136,9 +136,8 @@ const ARTICLES = [
     contextLinks: [['answering your partner impatiently', '/why-do-i-snap-at-my-partner/'], ['Therapy may help when repeated overcommitment or difficulty stopping is contributing', '/executive-burnout-therapy/'], ['the escalation point for every decision', '/therapy-for-executives/'], ['a founder', '/therapy-for-founders/']],
     brief: 'content/articles/burnout-at-work.md',
     published: '2026-10-01T22:26:00+01:00',
-    // The December 2026 revision of the recovery-time section. Provisional: at
-    // release, change this to the actual time and re-run the pipeline.
-    modified: '2026-12-26T23:00:00+00:00',
+    // The December 2026 revision of the recovery-time section.
+    modified: '2026-12-26T23:21:00+00:00',
     category: 'Guide',
     readTime: '19 min read',
     authorImage: '/img/aggelos-about.webp',
@@ -289,9 +288,8 @@ const ARTICLES = [
     brief: 'content/articles/career-change-at-40.md',
     published: '2026-10-01T23:36:00+01:00',
     // The December 2026 revision of the years-spent, bridge and redesign
-    // sections. Provisional: at release, change this to the actual time and
-    // re-run the pipeline.
-    modified: '2026-12-26T23:00:00+00:00',
+    // sections.
+    modified: '2026-12-26T23:21:00+00:00',
     // "`dateModified`: the actual publication timestamp initially" (until a
     // substantive update; `modified` now supplies it)
     schemaModified: 'published',
