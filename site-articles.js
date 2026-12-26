@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "toxic-productivity",
+  "url": "/toxic-productivity/",
+  "h1": "Toxic productivity and why your hobbies feel like work",
+  "deck": "It’s nearly eleven and you’re trying to work out if you can fit in twenty minutes of guitar practice before bed. You’ve just got home from two hours of playing guitar with your friends.",
+  "category": "Article",
+  "published": "2026-12-26T22:08:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "14 min read",
+  "related": {
+    "label": "Achievement & Self-Worth",
+    "href": "/achievement-self-worth/"
+  }
+}, {
   "id": "too-self-aware-for-therapy",
   "url": "/too-self-aware-for-therapy/",
   "h1": "Can you be too self-aware for therapy? Why insight doesn’t always lead to change",
