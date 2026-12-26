@@ -13,7 +13,7 @@ window.SITE_ARTICLES = [{
   "h1": "Can you be too self-aware for therapy? Why insight doesn’t always lead to change",
   "deck": "You’ve just agreed to do a role-play with your therapist. You have absolutely no interest in doing a role-play. The idea is to practise saying no.",
   "category": "Guide",
-  "published": "2026-12-26T21:51:00+00:00",
+  "published": "2026-12-26T21:55:00+00:00",
   "publishedLabel": "December 2026",
   "readTime": "15 min read",
   "related": {
