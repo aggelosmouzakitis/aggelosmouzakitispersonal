@@ -34,7 +34,10 @@
     undisguised: 'https://undisguisednotes.substack.com/',
     linkedin: 'https://www.linkedin.com/in/growth-product-manager/',
     instagram: 'https://www.instagram.com/_aggelosmouzakitis_/',
-    tiktok: 'https://www.tiktok.com/@aggelosmouz'
+    tiktok: 'https://www.tiktok.com/@aggelosmouz',
+    // The BACP therapist directory entry (under his official name, Angelos): the
+    // proof behind "BACP-registered", linked wherever a reader would check it.
+    bacp: 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'
   };
 
   // The three services open the Services menu; a rule separates them from the

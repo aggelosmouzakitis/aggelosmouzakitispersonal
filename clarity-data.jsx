@@ -631,7 +631,7 @@ window.CLARITY_DATA['quit-your-job'] = {
         'If you’re being bullied, harassed or pressured to do something unsafe, you don’t need a score before you act. If work is affecting your health, speak to your GP. My guide to [deciding whether to quit a job that makes you anxious](/my-job-gives-me-anxiety-should-i-quit/) can help with what to do next.',
       ] },
       { h: 'Who sees your answers?', body: [
-        'You don’t need an email address to start. You’ll be asked for one at the end to see your result. A copy of your answers and result comes to me, and I read them myself. I’m [Aggelos Mouzakitis](/about/), a BACP-registered psychotherapist.',
+        'You don’t need an email address to start. You’ll be asked for one at the end to see your result. A copy of your answers and result comes to me, and I read them myself. I’m [Aggelos Mouzakitis](/about/), a [BACP-registered](https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/) psychotherapist.',
       ] },
       { h: 'Would you rather read first?', body: [
         'I’ve written about [leaving a well-paid job you hate](/i-hate-my-job-but-it-pays-well/), [career change anxiety](/career-change-anxiety/) and [being bored at work](/bored-at-work/).',
@@ -1268,7 +1268,7 @@ window.CLARITY_DATA['burned-out'] = {
         'Exhaustion and loss of interest can have causes that have nothing to do with your job. Speak to your GP if they persist or affect your daily life, whatever you score. If you’re having thoughts of suicide or self-harm, [get urgent help](/burnout-vs-stress-depression/#urgent-help) now.',
       ] },
       { h: 'Who sees your answers?', body: [
-        'You don’t need an email address to start. You’ll be asked for one at the end to see your result. A copy of your answers and result comes to me, and I read them myself. I’m [Aggelos Mouzakitis](/about/), a BACP-registered psychotherapist.',
+        'You don’t need an email address to start. You’ll be asked for one at the end to see your result. A copy of your answers and result comes to me, and I read them myself. I’m [Aggelos Mouzakitis](/about/), a [BACP-registered](https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/) psychotherapist.',
       ] },
       { h: 'Would you rather read first?', body: [
         'My guide to [burnout at work](/burnout-at-work/) covers the signs, causes and recovery. If you think it could be something else, compare [burnout, stress and depression](/burnout-vs-stress-depression/) or read about [telling boredom from burnout](/bored-at-work/).',

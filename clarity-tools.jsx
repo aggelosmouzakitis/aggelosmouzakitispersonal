@@ -398,7 +398,8 @@ var CL_ABOUT_CSS = [
 function clarityRich(text) {
   return text.split(/(\[[^\]]+\]\([^)]+\))/).map(function (part, i) {
     var m = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
-    return m ? React.createElement('a', { key: i, href: m[2] }, m[1]) : part;
+    if (!m) return part;
+    return React.createElement('a', Object.assign({ key: i, href: m[2] }, /^https?:/.test(m[2]) ? { target: '_blank', rel: 'noopener noreferrer' } : {}), m[1]);
   });
 }
 

@@ -43,8 +43,14 @@
   // subject: [page id, exact phrase, href], each linked once on its page. The
   // canonical wording is untouched (only an <a> is added around the phrase);
   // scripts/seo/seo-check.js proves every phrase is on its page, once.
+  // The one external target is the BACP therapist directory entry.
   // CONTEXT_LINKS:BEGIN
   const CONTEXT_LINKS = [
+    ['about', 'Registered Member', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
+    ['faq', 'BACP therapist directory', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
+    ['considering-therapy', 'BACP therapist directory', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
+    ['individual-psychotherapy', 'BACP-registered psychotherapist', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
+    ['couples-therapy', 'BACP-registered psychotherapist', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
     ['individual-psychotherapy', 'Functioning at work is a poor test of how the rest of your life is going', '/high-functioning-burnout/'],
     ['therapy-for-men-in-tech', 'the workday ends before the thinking does', '/cant-switch-off-from-work/'],
     ['considering-therapy', 'I can’t switch off', '/cant-switch-off-from-work/'],
@@ -104,7 +110,7 @@
       if (id !== ctx.id || ctx.linked.has(phrase) || at < 0) continue;
       ctx.linked.add(phrase);
       return [].concat(contextLinks(part.slice(0, at), ctx, key + 'a'),
-        e('a', { key: key + 'l', className: 'inl', href }, phrase),
+        e('a', Object.assign({ key: key + 'l', className: 'inl', href }, /^https?:/.test(href) ? { target: '_blank', rel: 'noopener noreferrer' } : {}), phrase),
         contextLinks(part.slice(at + phrase.length), ctx, key + 'b'));
     }
     return [part];
@@ -1371,13 +1377,21 @@
     return fallback;
   }
 
+  // The byline's "BACP-registered psychotherapist" links to the register entry
+  // that proves it; the wording is the brief's.
+  function registered(line) {
+    const m = /^BACP-registered psychotherapist/i.exec(line || '');
+    if (!m) return line;
+    return [e('a', { key: 'reg', className: 'art-author__reg', href: window.EXTERNAL.bacp, target: '_blank', rel: 'noopener noreferrer' }, m[0]), line.slice(m[0].length)];
+  }
+
   function AuthorStrip({ a }) {
     return e('div', { className: 'art-author' },
       e('span', { className: 'art-author__fig' },
         e('img', Object.assign(photoProps(a.image, SIZES.avatar), { alt: a.alt, width: a.width, height: a.height, decoding: 'async' }))),
       e('div', { className: 'art-author__text' },
         e('p', { className: 'art-author__name' }, e('a', { href: a.href, rel: 'author' }, a.name)),
-        e('p', { className: 'art-author__line' }, a.credential),
+        e('p', { className: 'art-author__line' }, registered(a.credential)),
         e('p', { className: 'art-author__line art-author__line--bg' }, a.background)));
   }
 
@@ -2153,6 +2167,8 @@
 .art-author__name a:hover{color:var(--green);border-bottom-color:currentColor}
 .art-author__line{margin-top:3px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
 .art-author__line--bg{color:var(--meta)}
+.art-author__reg{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--rule-2);text-underline-offset:3px}
+.art-author__reg:hover{color:var(--green);text-decoration-color:currentColor}
 @media (max-width:559px){.art-author{align-items:flex-start}}
 
 /* On this page: in the flow, numbered like the site's rows */

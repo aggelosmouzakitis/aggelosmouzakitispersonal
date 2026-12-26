@@ -49,25 +49,30 @@ const COPY = (() => {
 // training and the universities (About, FAQ), the languages (Greek-speaking
 // page, FAQ) and the areas each page covers. The image is the approved About
 // portrait; the description is the About page's, without its "About …" framing.
+// His entry in the BACP therapist directory ("Registered Member MBACP", under
+// the spelling in alternateName).
+const BACP_ENTRY = 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/';
 const PERSON_FULL = {
   '@type': 'Person',
   '@id': PERSON_ID,
   name: 'Aggelos Mouzakitis',
-  // The spelling some directories use (It's Complicated, below).
-  alternateName: ['Angelos Mouzakitis'],
+  // His official name (About and FAQ say so; BACP and It's Complicated list
+  // him under it) and the Greek original (/ask-me-anything/el).
+  alternateName: ['Angelos Mouzakitis', 'Άγγελος Μουζακίτης'],
   url: ORIGIN + '/',
   image: abs('/img/aggelos-about.webp'),
   jobTitle: 'BACP-registered psychotherapist',
-  description: COPY.about.metaDescription.replace(/^About Aggelos Mouzakitis,\s*/, '').replace(/^./, (ch) => ch.toUpperCase()),
+  description: COPY.about.metaDescription.replace(/^About Aggelos \(Angelos\) Mouzakitis,\s*/, '').replace(/^./, (ch) => ch.toUpperCase()),
   knowsLanguage: ['en', 'el'],
   knowsAbout: [
     'Psychotherapy', 'Couples therapy', 'Professional coaching', 'Relationship problems',
     'Separation and divorce', 'Burnout', 'Career change', 'Anxiety', 'Self-worth',
   ],
   memberOf: { '@type': 'Organization', name: 'British Association for Counselling and Psychotherapy', alternateName: 'BACP', url: 'https://www.bacp.co.uk' },
-  // The directory profiles (their city is the directory's, see AREA_SERVED),
+  // The BACP register entry, the directory profiles (their city is the directory's, see AREA_SERVED),
   // then the mentoring profile and social accounts.
   sameAs: [
+    BACP_ENTRY,
     'https://www.psychologytoday.com/gb/counselling/aggelos-mouzakitis-london/1662603',
     'https://www.psychologytoday.com/ie/counselling/aggelos-mouzakitis-cork-ck/1667120',
     'https://complicated.life/find-a-therapist/london/integrative-psychotherapist-angelos-mouzakitis',
@@ -81,7 +86,7 @@ const PERSON_FULL = {
   ],
   hasCredential: [
     { '@type': 'EducationalOccupationalCredential', credentialCategory: 'Professional registration',
-      name: 'Registered Member, BACP',
+      name: 'Registered Member, BACP', url: BACP_ENTRY,
       recognizedBy: { '@type': 'Organization', name: 'British Association for Counselling and Psychotherapy', alternateName: 'BACP', url: 'https://www.bacp.co.uk' } },
     { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree',
       name: 'MSc Integrative Counselling & Psychotherapy',
@@ -422,4 +427,4 @@ const PAGES = CANONICAL.map(canonicalPage).concat([
   },
 ]).concat(ARTICLE_PAGES);
 
-module.exports = { ORIGIN, SITE_NAME, PERSON_ID, WEBSITE_ID, OG_DEFAULT, PAGES, COPY, TOOL_LIST, ARTICLE_PAGES };
+module.exports = { BACP_ENTRY, ORIGIN, SITE_NAME, PERSON_ID, WEBSITE_ID, OG_DEFAULT, PAGES, COPY, TOOL_LIST, ARTICLE_PAGES };

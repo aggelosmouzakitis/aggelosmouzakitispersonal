@@ -932,10 +932,14 @@ var CL_ABOUT_CSS = ['.cl-about{margin-top:clamp(56px,7vw,80px);padding-top:clamp
 function clarityRich(text) {
   return text.split(/(\[[^\]]+\]\([^)]+\))/).map(function (part, i) {
     var m = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
-    return m ? React.createElement('a', {
+    if (!m) return part;
+    return React.createElement('a', Object.assign({
       key: i,
       href: m[2]
-    }, m[1]) : part;
+    }, /^https?:/.test(m[2]) ? {
+      target: '_blank',
+      rel: 'noopener noreferrer'
+    } : {}), m[1]);
   });
 }
 function ClarityAbout({

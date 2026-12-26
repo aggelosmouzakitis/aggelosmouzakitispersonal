@@ -24,11 +24,13 @@ const git = (args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', m
 
 // What a page says, as opposed to what every page shares: its <head> metadata
 // without the bundle stamps, and its <main>, the page between the site header
-// and footer.
+// and footer. Styles say nothing, and the byline every article shares may gain
+// or lose its register link (art-author__reg) without the article changing.
 function substance(html) {
   const head = (html.match(/<head>[\s\S]*?<\/head>/) || [''])[0].replace(/\?v=[0-9a-f]+/g, '');
   const main = (html.match(/<main[\s\S]*<\/main>/) || [html])[0];
-  return head + main;
+  return (head + main).replace(/<style[\s\S]*?<\/style>/g, '')
+    .replace(/<a class="art-author__reg"[^>]*>([^<]*)<\/a>/g, '$1');
 }
 function at(commit, file) {
   try { return substance(git(['show', `${commit}:${file}`])); } catch (e) { return null; }

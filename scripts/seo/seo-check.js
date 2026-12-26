@@ -28,7 +28,7 @@
 const fs = require('fs');
 const path = require('path');
 const http = require('http');
-const { ORIGIN, PAGES } = require('./site-meta.js');
+const { ORIGIN, PAGES, BACP_ENTRY } = require('./site-meta.js');
 const { hashOf, SRC_RE, ICON_RE } = require('./stamp-assets.js');
 const { serve: netlifyServe, loadRedirects, PUBLIC } = require('./netlify-emulator.js');
 const { LEGACY, INTERNAL } = require('./routes.js');
@@ -317,8 +317,11 @@ async function main() {
       const page = PAGES.find((x) => x.file === (id === 'home' ? 'index.html' : id + '/index.html'));
       if (!page) { err(id, 'contextual link on an unknown page'); continue; }
       const html = fs.readFileSync(path.join(PUBLIC, page.file), 'utf8');
-      const n = html.split(`<a class="inl" href="${href}">${phrase}</a>`).length - 1;
+      const ext = /^https?:/.test(href);
+      const n = html.split(`<a class="inl" href="${href}"${ext ? ' target="_blank" rel="noopener noreferrer"' : ''}>${phrase}</a>`).length - 1;
       if (n !== 1) err(page.url, `contextual link "${phrase}" → ${href} appears ${n} times, expected once`);
+      // The only external target is the BACP register entry (site-meta.js).
+      if (ext) { if (href !== BACP_ENTRY) err(page.url, `contextual link to an unapproved external page: ${href}`); continue; }
       const [target, anchor] = href.split('#');
       const dest = PAGES.find((x) => x.url === target);
       if (!dest) { err(page.url, `contextual link target ${href} is not a published page`); continue; }

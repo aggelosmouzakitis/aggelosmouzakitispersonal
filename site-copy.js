@@ -227,8 +227,8 @@ window.SITE_COPY = {
       "name": "About",
       "url": "/about/",
       "type": "about",
-      "seoTitle": "About Aggelos Mouzakitis | Psychotherapist & Tech Background",
-      "metaDescription": "About Aggelos Mouzakitis, BACP-registered psychotherapist with integrative, EMDR and somatic training and 18+ years in technology, product and growth.",
+      "seoTitle": "About Aggelos (Angelos) Mouzakitis | Psychotherapist",
+      "metaDescription": "About Aggelos (Angelos) Mouzakitis, BACP-registered psychotherapist with integrative, EMDR and somatic training and 18+ years in technology, product and growth.",
       "hero": {
         "eyebrow": "ABOUT",
         "h1": "I spent most of my career in product and growth before I became a psychotherapist.",
@@ -266,6 +266,9 @@ window.SITE_COPY = {
         }, {
           "t": "list",
           "items": ["MSc Integrative Counselling & Psychotherapy - University of Derby", "Graduate studies in Psychology - The American College of Greece", "EMDR Practitioner", "Somatic Shaking Practitioner", "Clinical placement, Psychiatric Clinic - Metaxa Cancer Hospital", "Registered Member - British Association for Counselling and Psychotherapy (BACP)"]
+        }, {
+          "t": "p",
+          "text": "I go by Aggelos. My official name is Angelos Mouzakitis, which is how I am listed with BACP."
         }, {
           "t": "p",
           "text": "My psychotherapy training is integrative. Sessions are not organised around one model or a fixed sequence of exercises."
@@ -3165,7 +3168,7 @@ window.SITE_COPY = {
           "h3": "How to choose a therapist",
           "blocks": [{
             "t": "p",
-            "text": "In the UK, anyone can call themselves a counsellor or psychotherapist, so start by checking that a therapist is registered with a professional body such as BACP or UKCP. After that, the most useful test is a first conversation about your actual problem."
+            "text": "In the UK, anyone can call themselves a counsellor or psychotherapist, so start by checking that a therapist is registered with a professional body such as BACP or UKCP. You can check mine in the BACP therapist directory. After that, the most useful test is a first conversation about your actual problem."
           }, {
             "t": "p",
             "text": "A therapist does not need to have worked in tech. A good therapist can understand a demanding job without having had one, and someone outside your industry may notice assumptions that you no longer see. It does help if you do not have to spend the first three sessions explaining what an on-call rota is."
@@ -3623,7 +3626,7 @@ window.SITE_COPY = {
           "h3": "Are you BACP registered?",
           "blocks": [{
             "t": "p",
-            "text": "Yes. I am a registered member of the British Association for Counselling and Psychotherapy."
+            "text": "Yes. I am a registered member of the British Association for Counselling and Psychotherapy. You can check my entry in the BACP therapist directory, where I am listed under my official name, Angelos Mouzakitis."
           }]
         }, {
           "t": "sub",

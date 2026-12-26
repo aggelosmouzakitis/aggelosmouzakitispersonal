@@ -47,8 +47,9 @@
   // subject: [page id, exact phrase, href], each linked once on its page. The
   // canonical wording is untouched (only an <a> is added around the phrase);
   // scripts/seo/seo-check.js proves every phrase is on its page, once.
+  // The one external target is the BACP therapist directory entry.
   // CONTEXT_LINKS:BEGIN
-  const CONTEXT_LINKS = [['individual-psychotherapy', 'Functioning at work is a poor test of how the rest of your life is going', '/high-functioning-burnout/'], ['therapy-for-men-in-tech', 'the workday ends before the thinking does', '/cant-switch-off-from-work/'], ['considering-therapy', 'I can’t switch off', '/cant-switch-off-from-work/'], ['therapy-vs-coaching', 'whether to leave a job', '/my-job-gives-me-anxiety-should-i-quit/'], ['therapy-vs-coaching', 'still researching the same choice six months later', '/career-change-anxiety/'], ['executive-burnout-therapy', 'what it now costs to maintain the same output', '/high-functioning-burnout/'], ['executive-burnout-therapy', 'Short periods of fatigue usually improve when pressure drops and recovery improves', '/burnout-vs-stress-depression/'], ['career-transition-therapy', 'Six months later, the decision is still open', '/career-change-anxiety/'], ['career-transition-therapy', 'giving up a version of yourself that took years to build', '/career-change-at-40/'], ['anxiety-overthinking', 'Anxiety can increase preparation, checking and work rather than slowing somebody down', '/work-anxiety/'], ['achievement-self-worth', 'being careful turns into needing to be beyond criticism', '/perfectionism-at-work/'], ['achievement-self-worth', 'People sometimes discover that they don’t know what to do with the space', '/what-should-i-do-with-my-life/'], ['anxiety-overthinking', 'keep returning to a decision that is already well researched', '/what-should-i-do-with-my-life/'], ['career-transition-therapy', 'less interested in the life attached to it than you expected', '/what-should-i-do-with-my-life/'], ['work-affecting-relationship', 'continue thinking about the company for the rest of the evening', '/cant-switch-off-from-work/'], ['work-affecting-relationship', 'Burnout often shows up in relationships before it shows up in performance', '/burnout-at-work/'], ['work-affecting-relationship', 'it can feel like you are not really there', '/emotionally-unavailable-husband/'], ['therapy-for-software-engineers', 'Professional coaching', '/professional-coaching/'], ['therapy-for-men', 'Agreeing can end an uncomfortable conversation quickly', '/people-pleasing-in-men/'], ['relationship-problems-men', 'Avoiding conflict can reduce tension in the moment and build resentment over time', '/people-pleasing-in-men/'], ['executive-burnout-therapy', 'You keep saying yes because dropping something feels irresponsible', '/people-pleasing-in-men/'],
+  const CONTEXT_LINKS = [['about', 'Registered Member', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'], ['faq', 'BACP therapist directory', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'], ['considering-therapy', 'BACP therapist directory', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'], ['individual-psychotherapy', 'BACP-registered psychotherapist', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'], ['couples-therapy', 'BACP-registered psychotherapist', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'], ['individual-psychotherapy', 'Functioning at work is a poor test of how the rest of your life is going', '/high-functioning-burnout/'], ['therapy-for-men-in-tech', 'the workday ends before the thinking does', '/cant-switch-off-from-work/'], ['considering-therapy', 'I can’t switch off', '/cant-switch-off-from-work/'], ['therapy-vs-coaching', 'whether to leave a job', '/my-job-gives-me-anxiety-should-i-quit/'], ['therapy-vs-coaching', 'still researching the same choice six months later', '/career-change-anxiety/'], ['executive-burnout-therapy', 'what it now costs to maintain the same output', '/high-functioning-burnout/'], ['executive-burnout-therapy', 'Short periods of fatigue usually improve when pressure drops and recovery improves', '/burnout-vs-stress-depression/'], ['career-transition-therapy', 'Six months later, the decision is still open', '/career-change-anxiety/'], ['career-transition-therapy', 'giving up a version of yourself that took years to build', '/career-change-at-40/'], ['anxiety-overthinking', 'Anxiety can increase preparation, checking and work rather than slowing somebody down', '/work-anxiety/'], ['achievement-self-worth', 'being careful turns into needing to be beyond criticism', '/perfectionism-at-work/'], ['achievement-self-worth', 'People sometimes discover that they don’t know what to do with the space', '/what-should-i-do-with-my-life/'], ['anxiety-overthinking', 'keep returning to a decision that is already well researched', '/what-should-i-do-with-my-life/'], ['career-transition-therapy', 'less interested in the life attached to it than you expected', '/what-should-i-do-with-my-life/'], ['work-affecting-relationship', 'continue thinking about the company for the rest of the evening', '/cant-switch-off-from-work/'], ['work-affecting-relationship', 'Burnout often shows up in relationships before it shows up in performance', '/burnout-at-work/'], ['work-affecting-relationship', 'it can feel like you are not really there', '/emotionally-unavailable-husband/'], ['therapy-for-software-engineers', 'Professional coaching', '/professional-coaching/'], ['therapy-for-men', 'Agreeing can end an uncomfortable conversation quickly', '/people-pleasing-in-men/'], ['relationship-problems-men', 'Avoiding conflict can reduce tension in the moment and build resentment over time', '/people-pleasing-in-men/'], ['executive-burnout-therapy', 'You keep saying yes because dropping something feels irresponsible', '/people-pleasing-in-men/'],
   // December 2026 SEO pass: wording that already describes a newer guide.
   ['home', 'A well-paid role can be difficult to leave when a family depends on the income', '/i-hate-my-job-but-it-pays-well/'], ['therapy-vs-coaching', 'Leaving a well-paid job', '/i-hate-my-job-but-it-pays-well/'], ['individual-psychotherapy', 'snapping at people you care about', '/why-do-i-snap-at-my-partner/'], ['achievement-self-worth', 'can feel good and still become the new normal very quickly', '/arrival-fallacy/'], ['achievement-self-worth', 'achievement gradually becomes one of the main ways they regulate how they feel about themselves', '/blog/who-are-you-if-you-are-not-crushing-it/'], ['therapy-for-software-engineers', 'keep monitoring after a capable colleague has taken over', '/hyper-responsibility-at-work/'], ['considering-therapy', 'understanding a pattern intellectually does not always change what happens', '/too-self-aware-for-therapy/'], ['considering-therapy', 'whether your current therapy is working', '/therapy-not-working/'],
   // The thinking behind my work: a phrase that already says what one
@@ -64,11 +65,14 @@
       const at = part.indexOf(phrase);
       if (id !== ctx.id || ctx.linked.has(phrase) || at < 0) continue;
       ctx.linked.add(phrase);
-      return [].concat(contextLinks(part.slice(0, at), ctx, key + 'a'), e('a', {
+      return [].concat(contextLinks(part.slice(0, at), ctx, key + 'a'), e('a', Object.assign({
         key: key + 'l',
         className: 'inl',
         href
-      }, phrase), contextLinks(part.slice(at + phrase.length), ctx, key + 'b'));
+      }, /^https?:/.test(href) ? {
+        target: '_blank',
+        rel: 'noopener noreferrer'
+      } : {}), phrase), contextLinks(part.slice(at + phrase.length), ctx, key + 'b'));
     }
     return [part];
   }
@@ -2559,6 +2563,20 @@
     for (const it of nav.items) for (const l of [it].concat(it.items || [])) if (l.href === href && l.label) return l.label;
     return fallback;
   }
+
+  // The byline's "BACP-registered psychotherapist" links to the register entry
+  // that proves it; the wording is the brief's.
+  function registered(line) {
+    const m = /^BACP-registered psychotherapist/i.exec(line || '');
+    if (!m) return line;
+    return [e('a', {
+      key: 'reg',
+      className: 'art-author__reg',
+      href: window.EXTERNAL.bacp,
+      target: '_blank',
+      rel: 'noopener noreferrer'
+    }, m[0]), line.slice(m[0].length)];
+  }
   function AuthorStrip({
     a
   }) {
@@ -2580,7 +2598,7 @@
       rel: 'author'
     }, a.name)), e('p', {
       className: 'art-author__line'
-    }, a.credential), e('p', {
+    }, registered(a.credential)), e('p', {
       className: 'art-author__line art-author__line--bg'
     }, a.background)));
   }
@@ -3849,6 +3867,8 @@
 .art-author__name a:hover{color:var(--green);border-bottom-color:currentColor}
 .art-author__line{margin-top:3px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
 .art-author__line--bg{color:var(--meta)}
+.art-author__reg{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--rule-2);text-underline-offset:3px}
+.art-author__reg:hover{color:var(--green);text-decoration-color:currentColor}
 @media (max-width:559px){.art-author{align-items:flex-start}}
 
 /* On this page: in the flow, numbered like the site's rows */

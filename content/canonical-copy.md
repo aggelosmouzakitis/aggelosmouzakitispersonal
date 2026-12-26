@@ -85,7 +85,7 @@ Confidentiality
 | # | Page | URL | SEO title | Meta description | H1 |
 |---:|---|---|---|---|---|
 | 1 | Homepage | / | Aggelos Mouzakitis \| Psychotherapist for Men in Tech & Business | Online psychotherapy primarily for men in tech, startups and demanding careers, with Aggelos Mouzakitis, BACP-registered psychotherapist. | Therapy for men in tech, startups and demanding careers. |
-| 2 | About | /about/ | About Aggelos Mouzakitis \| Psychotherapist & Tech Background | About Aggelos Mouzakitis, BACP-registered psychotherapist with integrative, EMDR and somatic training and 18+ years in technology, product and growth. | I spent most of my career in product and growth before I became a psychotherapist. |
+| 2 | About | /about/ | About Aggelos (Angelos) Mouzakitis \| Psychotherapist | About Aggelos (Angelos) Mouzakitis, BACP-registered psychotherapist with integrative, EMDR and somatic training and 18+ years in technology, product and growth. | I spent most of my career in product and growth before I became a psychotherapist. |
 | 3 | Work With Me | /work-with-me/ | Psychotherapy, Couples Therapy & Coaching \| Aggelos Mouzakitis | Online individual psychotherapy, couples therapy and professional coaching with Aggelos Mouzakitis, for relationships, burnout, anxiety and career decisions. | Three ways to work together. |
 | 4 | Individual Psychotherapy | /individual-psychotherapy/ | Online Individual Psychotherapy \| Aggelos Mouzakitis | Online individual psychotherapy for relationships, burnout, anxiety, difficult decisions and recurring patterns, with a BACP-registered psychotherapist. | Individual psychotherapy for the parts of life that aren't resolving on their own. |
 | 5 | Couples Therapy | /couples-therapy/ | Online Couples Therapy \| Conflict, Distance & Work Pressure | Online couples therapy for recurring conflict, emotional distance and relationships affected by work, pressure and major life changes. | Online couples therapy for recurring conflict, distance and relationship strain. |
@@ -227,8 +227,8 @@ If something is weighing on you, we can spend 30 minutes talking it through. I'l
 # 2. About
 
 **URL:** `/about/`  
-**SEO title:** About Aggelos Mouzakitis | Psychotherapist & Tech Background  
-**Meta description:** About Aggelos Mouzakitis, BACP-registered psychotherapist with integrative, EMDR and somatic training and 18+ years in technology, product and growth.
+**SEO title:** About Aggelos (Angelos) Mouzakitis | Psychotherapist  
+**Meta description:** About Aggelos (Angelos) Mouzakitis, BACP-registered psychotherapist with integrative, EMDR and somatic training and 18+ years in technology, product and growth.
 
 ## Hero
 
@@ -260,6 +260,8 @@ My clinical and academic background includes:
 - Somatic Shaking Practitioner
 - Clinical placement, Psychiatric Clinic - Metaxa Cancer Hospital
 - Registered Member - British Association for Counselling and Psychotherapy (BACP)
+
+I go by Aggelos. My official name is Angelos Mouzakitis, which is how I am listed with BACP.
 
 My psychotherapy training is integrative. Sessions are not organised around one model or a fixed sequence of exercises.
 
@@ -1914,7 +1916,7 @@ You do not have to believe in therapy as an idea. The first few sessions should 
 
 ### How to choose a therapist
 
-In the UK, anyone can call themselves a counsellor or psychotherapist, so start by checking that a therapist is registered with a professional body such as BACP or UKCP. After that, the most useful test is a first conversation about your actual problem.
+In the UK, anyone can call themselves a counsellor or psychotherapist, so start by checking that a therapist is registered with a professional body such as BACP or UKCP. You can check mine in the BACP therapist directory. After that, the most useful test is a first conversation about your actual problem.
 
 A therapist does not need to have worked in tech. A good therapist can understand a demanding job without having had one, and someone outside your industry may notice assumptions that you no longer see. It does help if you do not have to spend the first three sessions explaining what an on-call rota is.
 
@@ -2141,7 +2143,7 @@ Yes, within the professional and legal limits that apply. Those limits are expla
 Yes. Clinical supervision is a normal part of responsible psychotherapy practice and is handled confidentially.
 
 ### Are you BACP registered?
-Yes. I am a registered member of the British Association for Counselling and Psychotherapy.
+Yes. I am a registered member of the British Association for Counselling and Psychotherapy. You can check my entry in the BACP therapist directory, where I am listed under my official name, Angelos Mouzakitis.
 
 ### Is this a crisis service?
 No. I don't provide emergency psychiatric or crisis-response services. If you or somebody else is in immediate danger, use the appropriate emergency or crisis service where you are located.
