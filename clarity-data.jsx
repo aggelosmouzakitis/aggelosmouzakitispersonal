@@ -603,6 +603,41 @@ window.CLARITY_DATA['quit-your-job'] = {
     count: '20 questions',
     start: 'Start assessment →',
   },
+  // Below the start button on the opening screen only (ClarityAbout). Every
+  // statement describes this file's own questions and scoring ("high" is the
+  // 45 used by interpret()): change them together.
+  about: {
+    sections: [
+      { h: 'What does this quiz ask?', body: [
+        'There are 20 questions, and they take about five minutes. They cover three things.',
+        { list: [
+          ['What’s pushing you out', 'Your manager, the role, your workload, pay, whether the work means anything to you, whether it’s safe to speak up and where your career is heading.'],
+          ['What you’d go to instead', 'How specific your alternative is, whether you’ve tested it and how long you could manage financially without a job.'],
+          ['What could change the decision', 'What you’d give up by leaving, what you’ve already tried and whether you’re moving towards something or mainly trying to get away.'],
+        ] },
+        'Some questions change one thing and leave the rest alone. Imagine doing the same work for an excellent employer with a great manager. If that sounds appealing, the problem may be where you work rather than the work itself.',
+      ] },
+      { h: 'Will it tell you whether to quit?', body: [
+        'No. You get two scores out of 100. Change pressure shows how strongly your job is pushing you towards a change. Alternative readiness shows how developed your other option is. The combination is more useful than either score alone.',
+        { table: { label: 'What each combination of scores suggests', head: ['Your two scores', 'What they suggest'], rows: [
+          ['High pressure, low readiness', 'You have reasons to want a change, but the alternative needs work.'],
+          ['High pressure, high readiness', 'The job isn’t working, and your alternative is fairly well developed.'],
+          ['Low pressure, high readiness', 'Nothing is badly wrong. You may have found something you’d prefer.'],
+          ['Low pressure, low readiness', 'Neither the case for leaving nor the alternative is strong yet.'],
+        ], note: 'High means 45 or above.' } },
+        'It asks about your savings and what leaving would cost, but it can’t weigh them for you.',
+      ] },
+      { h: 'When shouldn’t you rely on a quiz?', body: [
+        'If you’re being bullied, harassed or pressured to do something unsafe, you don’t need a score before you act. If work is affecting your health, speak to your GP. My guide to [deciding whether to quit a job that makes you anxious](/my-job-gives-me-anxiety-should-i-quit/) can help with what to do next.',
+      ] },
+      { h: 'Who sees your answers?', body: [
+        'You don’t need an email address to start. You’ll be asked for one at the end to see your result. A copy of your answers and result comes to me, and I read them myself. I’m [Aggelos Mouzakitis](/about/), a BACP-registered psychotherapist.',
+      ] },
+      { h: 'Would you rather read first?', body: [
+        'I’ve written about [leaving a well-paid job you hate](/i-hate-my-job-but-it-pays-well/), [career change anxiety](/career-change-anxiety/) and [being bored at work](/bored-at-work/).',
+      ] },
+    ],
+  },
   // Result links: the related page and the free chat (the labels
   // are the Free Tools page's own, from the canonical copy).
   cta: { heading: 'Want another perspective?', links: [
@@ -1203,6 +1238,42 @@ window.CLARITY_DATA['burned-out'] = {
     note: 'This assessment is directional. It is not a clinical diagnosis.',
     count: '20 questions',
     start: 'Start assessment →',
+  },
+  // Below the start button on the opening screen only (ClarityAbout). Every
+  // statement describes this file's own questions, scoring and brackets:
+  // change them together.
+  about: {
+    sections: [
+      { h: 'What does this burnout self-test ask?', body: [
+        'There are 20 questions about the past six weeks, and they take about five minutes. They cover three things.',
+        { list: [
+          ['Strain from work', 'How drained you are after an ordinary day, whether you’ve become cynical or distant, how often the job asks for more than you have, how much control you’ve got and whether it’s harder to concentrate.'],
+          ['Other explanations', 'Whether you’re bored, capable of more than the role asks for or no longer interested in this kind of work, even with good management and reasonable hours.'],
+          ['Life outside work', 'Whether a few restful days bring your energy back, and whether you still enjoy the people and activities you usually do.'],
+        ] },
+      ] },
+      { h: 'How is the result worked out?', body: [
+        'You get a work strain score out of 100, based only on the first group of questions. Your most strained area counts for more than the average, so one serious problem isn’t hidden by four areas that are going well.',
+        { table: { short: true, label: 'What each work strain score suggests', head: ['Score', 'What it suggests'], rows: [
+          ['0–24', 'Little sign of strain from work'],
+          ['25–44', 'Some signs of strain'],
+          ['45–64', 'Strain that’s affecting your energy, focus or interest'],
+          ['65–79', 'A strong, consistent pattern of strain'],
+          ['80–100', 'A very strong pattern of strain'],
+        ] } },
+        'Boredom and loss of interest are scored separately. They can feel a lot like burnout, but if you’re exhausted you may need less to do, and if you’re bored you may need something harder.',
+      ] },
+      { h: 'What can’t it tell you?', body: [
+        'It can’t diagnose burnout, depression or anything else. The score bands are a guide, not clinical cut-offs.',
+        'Exhaustion and loss of interest can have causes that have nothing to do with your job. Speak to your GP if they persist or affect your daily life, whatever you score. If you’re having thoughts of suicide or self-harm, [get urgent help](/burnout-vs-stress-depression/#urgent-help) now.',
+      ] },
+      { h: 'Who sees your answers?', body: [
+        'You don’t need an email address to start. You’ll be asked for one at the end to see your result. A copy of your answers and result comes to me, and I read them myself. I’m [Aggelos Mouzakitis](/about/), a BACP-registered psychotherapist.',
+      ] },
+      { h: 'Would you rather read first?', body: [
+        'My guide to [burnout at work](/burnout-at-work/) covers the signs, causes and recovery. If you think it could be something else, compare [burnout, stress and depression](/burnout-vs-stress-depression/) or read about [telling boredom from burnout](/bored-at-work/).',
+      ] },
+    ],
   },
   cta: { heading: 'Want another perspective?', sub: 'For clinical concerns, speak to a professional.', links: [
     { label: 'Burnout & Can\u2019t Switch Off', href: '/executive-burnout-therapy/' },

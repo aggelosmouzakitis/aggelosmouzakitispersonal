@@ -922,6 +922,81 @@ function ClarityResult({
   }, data.cta.label)));
 }
 
+// ── What the tool asks, how it scores and what it cannot say ─────────────────
+// `data.about`, below the start button on the opening screen (never beside a
+// question or a result), so the page explains itself before anyone starts and
+// to crawlers. Text takes [links](/path/); a block is a paragraph, a `list` of
+// [label, text] rows or a `table`. Sizes are fluid, not `mob`, so the
+// prerendered page and the live one match at every width.
+var CL_ABOUT_CSS = ['.cl-about{margin-top:clamp(56px,7vw,80px);padding-top:clamp(40px,5vw,56px);border-top:1px solid rgba(23,25,25,.18)}', '.cl-about section+section{margin-top:clamp(44px,5vw,56px)}', '.cl-about h2{margin:0 0 16px;font-family:var(--font-heading);font-size:clamp(25px,calc(22px + .8vw),32px);font-weight:750;line-height:1.15;letter-spacing:-.025em;color:var(--heading);text-wrap:balance}', '.cl-about p{margin:0;font-size:clamp(17px,calc(16px + .14vw),18px);line-height:1.7;color:var(--body);text-wrap:pretty}', '.cl-about section>*+p{margin-top:18px}', '.cl-about p a{color:var(--green);font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}', '.cl-about p a:hover{color:var(--green-pressed)}', '.cl-about dl{margin:22px 0 0;border-top:1px solid var(--rule)}', '.cl-about dl>div{padding:16px 0;border-bottom:1px solid var(--rule)}', '.cl-about dt{font-size:17px;font-weight:700;line-height:1.4;color:var(--heading)}', '.cl-about dd{margin:4px 0 0;font-size:17px;line-height:1.6;color:var(--body)}', '@media (min-width:768px){.cl-about dl>div{display:grid;grid-template-columns:200px 1fr;gap:28px}.cl-about dd{margin:0}}', '.cl-about dl+p,.cl-about table+p{margin-top:24px}', '.cl-about table{width:100%;margin-top:22px;border-collapse:collapse;text-align:left;font-size:17px;line-height:1.5;color:var(--body)}', '.cl-about thead th{padding:0 16px 10px 0;border-bottom:2px solid var(--green);font-size:14px;font-weight:700;line-height:1.35;color:var(--heading);vertical-align:bottom}', '.cl-about tbody th,.cl-about td{padding:13px 16px 13px 0;border-bottom:1px solid var(--rule);vertical-align:top}', '.cl-about tbody th{width:42%;font-weight:700;color:var(--heading)}', '.cl-about .cl-about__short tbody th{width:1%;padding-right:32px;white-space:nowrap}', '.cl-about th:last-child,.cl-about td:last-child{padding-right:0}', '.cl-about .cl-about__note{margin-top:10px;font-size:15px;line-height:1.5;color:var(--meta)}', '.cl-about__start{margin-top:clamp(40px,5vw,52px)}'].join('');
+function clarityRich(text) {
+  return text.split(/(\[[^\]]+\]\([^)]+\))/).map(function (part, i) {
+    var m = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
+    return m ? React.createElement('a', {
+      key: i,
+      href: m[2]
+    }, m[1]) : part;
+  });
+}
+function ClarityAbout({
+  about,
+  start,
+  startLabel,
+  C
+}) {
+  var e = React.createElement;
+  var block = function (b, i) {
+    if (typeof b === 'string') return e('p', {
+      key: i
+    }, clarityRich(b));
+    if (b.list) return e('dl', {
+      key: i
+    }, b.list.map(function (r) {
+      return e('div', {
+        key: r[0]
+      }, e('dt', null, r[0]), e('dd', null, r[1]));
+    }));
+    var t = b.table;
+    return e(React.Fragment, {
+      key: i
+    }, e('table', {
+      'aria-label': t.label,
+      className: t.short ? 'cl-about__short' : null
+    }, e('thead', null, e('tr', null, t.head.map(function (h) {
+      return e('th', {
+        key: h,
+        scope: 'col'
+      }, h);
+    }))), e('tbody', null, t.rows.map(function (r, ri) {
+      return e('tr', {
+        key: ri
+      }, r.map(function (c, ci) {
+        return ci === 0 ? e('th', {
+          key: ci,
+          scope: 'row'
+        }, c) : e('td', {
+          key: ci
+        }, c);
+      }));
+    }))), t.note ? e('p', {
+      className: 'cl-about__note'
+    }, t.note) : null);
+  };
+  return e('div', {
+    className: 'cl-about'
+  }, e('style', null, CL_ABOUT_CSS), about.sections.map(function (s) {
+    return e('section', {
+      key: s.h
+    }, e('h2', null, s.h), s.body.map(block));
+  }), e('div', {
+    className: 'cl-about__start'
+  }, e('button', {
+    className: 'cta-btn',
+    style: C.cta,
+    onClick: start
+  }, startLabel)));
+}
+
 // ── Root component ────────────────────────────────────────────────────────────
 // Optional per-assessment hooks (all off unless the data sets them; the burnout
 // and career tools set none and run exactly as before):
@@ -1165,7 +1240,12 @@ function ClarityTool({
       className: 'cta-btn',
       style: C.cta,
       onClick: start
-    }, data.intro.start));
+    }, data.intro.start), data.about ? React.createElement(ClarityAbout, {
+      about: data.about,
+      start: start,
+      startLabel: data.intro.start,
+      C: C
+    }) : null);
   }
 
   // ---- Question screens ----
