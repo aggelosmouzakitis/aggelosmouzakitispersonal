@@ -557,6 +557,28 @@ const ARTICLES = [
     schemaImage: 'author',
     links: {},
   },
+  {
+    slug: 'sunday-scaries',
+    brief: 'content/articles/sunday-scaries.md',
+    // Europe/Dublin is on GMT (+00:00). The build time, provisionally: at
+    // release, change this to the actual time and re-run the pipeline.
+    published: '2026-12-26T20:22:00+00:00',
+    // "Omit `dateModified` on first publication": no schemaModified either.
+    modified: null,
+    category: 'Guide',
+    readTime: '13 min read',
+    authorImage: '/img/aggelos-about.webp',
+    authorImageSize: [840, 1050],
+    related: { label: 'Anxiety & Overthinking', href: '/anxiety-overthinking/' },
+    // Ordinary paragraphs only: no table, callout or notice.
+    callout: null,
+    // "including the headline, deck and FAQ, excluding contents, references
+    // and CTA"
+    wordCount: ['headline', 'deck', 'body'],
+    // "The author links to `/about/` and carries the portrait"
+    schemaImage: 'author',
+    links: {},
+  },
   // The four essays the canonical copy features on /blog/, brought back from
   // the archive at their original URLs (from-archive.js): text word for word,
   // first publication dates kept, the canonical entries made real.
