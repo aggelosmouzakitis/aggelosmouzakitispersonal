@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "new-job-anxiety",
+  "url": "/new-job-anxiety/",
+  "h1": "New job anxiety or the wrong job? How to tell the difference",
+  "deck": "Six weeks into your new job, the part of your working day you enjoy the most is when somebody from your old job needs your help.",
+  "category": "Guide",
+  "published": "2026-12-26T19:41:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "13 min read",
+  "related": {
+    "label": "Career Change & Decisions",
+    "href": "/career-transition-therapy/"
+  }
+}, {
   "id": "worrying-about-the-future",
   "url": "/worrying-about-the-future/",
   "h1": "Why it feels irresponsible to stop worrying about the future",
