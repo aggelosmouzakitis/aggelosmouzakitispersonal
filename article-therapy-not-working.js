@@ -19,7 +19,7 @@ window.SITE_ARTICLE_PAGES["therapy-not-working"] = {
   "deck": "At the end of your session your therapist asks how you’re feeling. “A lot better, actually.” You mean compared with five o’clock. Your therapist means compared with September.",
   "meta": {
     "category": "Article",
-    "published": "2026-12-26T22:23:00+00:00",
+    "published": "2026-12-26T22:34:00+00:00",
     "publishedLabel": "December 2026",
     "readTime": "13 min read"
   },
