@@ -17,7 +17,7 @@ window.SITE_ARTICLE_PAGES["new-job-anxiety"] = {
   "description": "Six weeks in and already missing your old job? How to tell whether you need more time, clearer expectations or a different job, and what to ask your manager.",
   "h1": "New job anxiety or the wrong job? How to tell the difference",
   "deck": "Six weeks into your new job, the part of your working day you enjoy the most is when somebody from your old job needs your help.",
-  "meta": {"category":"Guide","published":"2026-12-26T19:41:00+00:00","publishedLabel":"December 2026","readTime":"13 min read"},
+  "meta": {"category":"Guide","published":"2026-12-26T19:45:00+00:00","publishedLabel":"December 2026","readTime":"13 min read"},
   "author": {"name":"Aggelos Mouzakitis","href":"/about/","image":"/img/aggelos-about.webp","width":840,"height":1050,"alt":"Aggelos Mouzakitis, psychotherapist and author","credential":"BACP-registered psychotherapist · MSc Integrative Counselling & Psychotherapy","background":"18+ years in tech, product and growth"},
   "toc": {"label":"On this page","items":[{"label":"How can you tell if you’ve taken the wrong job?","id":"wrong-job"},{"label":"When your manager thinks you already know","id":"unclear-expectations"},{"label":"What you miss about your old job","id":"missing-your-old-job"},{"label":"How long does new job anxiety last?","id":"how-long"},{"label":"Would you take the job they’re offering you now?","id":"would-you-take-it-now"},{"label":"I hate my new job. Should I quit?","id":"should-i-quit"},{"label":"When reassurance from your manager wears off","id":"asking-for-help"},{"label":"Frequently asked questions","id":"frequently-asked-questions"},{"label":"References","id":"references"}]},
   "intro": [

@@ -19,7 +19,7 @@ window.SITE_ARTICLE_PAGES["new-job-anxiety"] = {
   "deck": "Six weeks into your new job, the part of your working day you enjoy the most is when somebody from your old job needs your help.",
   "meta": {
     "category": "Guide",
-    "published": "2026-12-26T19:41:00+00:00",
+    "published": "2026-12-26T19:45:00+00:00",
     "publishedLabel": "December 2026",
     "readTime": "13 min read"
   },
