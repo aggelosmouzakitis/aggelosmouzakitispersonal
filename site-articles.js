@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "hyper-responsibility-at-work",
+  "url": "/hyper-responsibility-at-work/",
+  "h1": "Why do I feel responsible for everything at work?",
+  "deck": "You’ve just told the colleague taking over from you that there’s no need to reply. You’ve spent the last ten minutes waiting for her to reply.",
+  "category": "Article",
+  "published": "2026-12-26T21:36:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "14 min read",
+  "related": {
+    "label": "Software Engineers",
+    "href": "/therapy-for-software-engineers/"
+  }
+}, {
   "id": "bored-at-work",
   "url": "/bored-at-work/",
   "h1": "Bored at work or burned out? Why you’ve lost interest in a job you used to like",
