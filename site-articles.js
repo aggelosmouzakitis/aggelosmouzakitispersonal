@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "i-hate-my-job-but-it-pays-well",
+  "url": "/i-hate-my-job-but-it-pays-well/",
+  "h1": "I hate my job but it pays well. What would make leaving worth it?",
+  "deck": "You’ll get the pay cut in writing. How much do you know about what you’re getting in return?",
+  "category": "Article",
+  "published": "2026-12-26T20:45:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "13 min read",
+  "related": {
+    "label": "Career Change & Decisions",
+    "href": "/career-transition-therapy/"
+  }
+}, {
   "id": "arrival-fallacy",
   "url": "/arrival-fallacy/",
   "h1": "The arrival fallacy and why success can feel more like relief than happiness",
