@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "bored-at-work",
+  "url": "/bored-at-work/",
+  "h1": "Bored at work or burned out? Why you’ve lost interest in a job you used to like",
+  "deck": "For two years you kept telling your boss you needed another two people. You got them. Between them they’ve taken about half the work off your hands, including most of the bits you liked.",
+  "category": "Article",
+  "published": "2026-12-26T21:21:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "13 min read",
+  "related": {
+    "label": "Career Change & Decisions",
+    "href": "/career-transition-therapy/"
+  }
+}, {
   "id": "why-do-i-snap-at-my-partner",
   "url": "/why-do-i-snap-at-my-partner/",
   "h1": "Why do I snap at my partner when I’m so patient at work?",
