@@ -604,9 +604,9 @@ const ARTICLES = [
   {
     slug: 'i-hate-my-job-but-it-pays-well',
     brief: 'content/articles/i-hate-my-job-but-it-pays-well.md',
-    // Europe/Dublin is on GMT (+00:00). The build time, provisionally: at
-    // release, change this to the actual time and re-run the pipeline.
-    published: '2026-12-26T20:45:00+00:00',
+    // Europe/Dublin is on GMT (+00:00). The actual release: if the page goes
+    // live at another time, change this and re-run the pipeline.
+    published: '2026-12-26T21:00:00+00:00',
     // First publication: no dateModified, no schemaModified.
     modified: null,
     category: 'Article',

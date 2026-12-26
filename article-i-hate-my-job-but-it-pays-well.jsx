@@ -17,7 +17,7 @@ window.SITE_ARTICLE_PAGES["i-hate-my-job-but-it-pays-well"] = {
   "description": "A therapist walks through a £400 monthly pay cut, when to wait for shares to vest and how to check if a new job will give you your weekends back.",
   "h1": "I hate my job but it pays well. What would make leaving worth it?",
   "deck": "You’ll get the pay cut in writing. How much do you know about what you’re getting in return?",
-  "meta": {"category":"Article","published":"2026-12-26T20:45:00+00:00","publishedLabel":"December 2026","readTime":"13 min read"},
+  "meta": {"category":"Article","published":"2026-12-26T21:00:00+00:00","publishedLabel":"December 2026","readTime":"13 min read"},
   "author": {"name":"Aggelos Mouzakitis","href":"/about/","image":"/img/aggelos-about.webp","width":840,"height":1050,"alt":"Aggelos Mouzakitis, psychotherapist and author","credential":"BACP-registered psychotherapist · MSc Integrative Counselling & Psychotherapy","background":"18+ years in tech, product and growth"},
   "toc": {"label":"On this page","items":[{"label":"How much of a pay cut can you afford?","id":"how-much-of-a-pay-cut"},{"label":"Should you wait until your shares vest?","id":"waiting-for-shares-to-vest"},{"label":"What does your employer get for the extra money?","id":"cost-of-staying"},{"label":"Would you take a pay cut for a better quality of life?","id":"pay-cut-for-quality-of-life"},{"label":"When you can afford to earn less and still can’t bring yourself to do it","id":"why-it-is-hard-to-leave"},{"label":"What would make another three months worth it?","id":"when-to-stop-waiting"},{"label":"Frequently asked questions","id":"frequently-asked-questions"},{"label":"References","id":"references"}]},
   "intro": [

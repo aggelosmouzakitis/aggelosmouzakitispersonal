@@ -19,7 +19,7 @@ window.SITE_ARTICLE_PAGES["i-hate-my-job-but-it-pays-well"] = {
   "deck": "You’ll get the pay cut in writing. How much do you know about what you’re getting in return?",
   "meta": {
     "category": "Article",
-    "published": "2026-12-26T20:45:00+00:00",
+    "published": "2026-12-26T21:00:00+00:00",
     "publishedLabel": "December 2026",
     "readTime": "13 min read"
   },
