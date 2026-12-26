@@ -13,7 +13,7 @@ window.SITE_ARTICLES = [{
   "h1": "The arrival fallacy and why success can feel more like relief than happiness",
   "deck": "It took you two years to get promoted. You were delighted for about an hour. By the time you got home you were mostly relieved you wouldn’t have to look for another job.",
   "category": "Article",
-  "published": "2026-12-26T20:31:00+00:00",
+  "published": "2026-12-26T20:37:00+00:00",
   "publishedLabel": "December 2026",
   "readTime": "12 min read",
   "related": {

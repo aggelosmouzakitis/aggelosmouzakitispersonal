@@ -17,7 +17,7 @@ window.SITE_ARTICLE_PAGES["arrival-fallacy"] = {
   "description": "Why do you feel empty after achieving a goal? A therapist explains the arrival fallacy, why a promotion can feel like relief and what to do next.",
   "h1": "The arrival fallacy and why success can feel more like relief than happiness",
   "deck": "It took you two years to get promoted. You were delighted for about an hour. By the time you got home you were mostly relieved you wouldn’t have to look for another job.",
-  "meta": {"category":"Article","published":"2026-12-26T20:31:00+00:00","publishedLabel":"December 2026","readTime":"12 min read"},
+  "meta": {"category":"Article","published":"2026-12-26T20:37:00+00:00","publishedLabel":"December 2026","readTime":"12 min read"},
   "author": {"name":"Aggelos Mouzakitis","href":"/about/","image":"/img/aggelos-about.webp","width":840,"height":1050,"alt":"Aggelos Mouzakitis, psychotherapist and author","credential":"BACP-registered psychotherapist · MSc Integrative Counselling & Psychotherapy","background":"18+ years in tech, product and growth"},
   "toc": {"label":"On this page","items":[{"label":"Why do I feel relieved instead of proud?","id":"relief-after-success"},{"label":"Did you get the job you wanted?","id":"the-job-you-wanted"},{"label":"How happy are you about the promotion?","id":"happiness-after-promotion"},{"label":"What was the promotion supposed to settle?","id":"conditional-self-worth"},{"label":"Why the next goal can look so appealing","id":"the-next-goal"},{"label":"What to do if you feel empty after achieving a goal","id":"what-to-do-after-achieving-a-goal"},{"label":"Frequently asked questions","id":"frequently-asked-questions"},{"label":"References","id":"references"}]},
   "intro": [
