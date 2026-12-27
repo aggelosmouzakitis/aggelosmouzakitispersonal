@@ -16,7 +16,7 @@ window.SITE_ARTICLES = [{
   "published": "2026-12-27T18:48:00+00:00",
   "publishedLabel": "December 2026",
   "readTime": "22 min read",
-  "modified": "2026-12-27T22:28:00+00:00",
+  "modified": "2026-12-27T22:43:00+00:00",
   "related": {
     "label": "Therapy for Men",
     "href": "/therapy-for-men/"

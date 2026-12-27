@@ -42,13 +42,9 @@ I find it difficult to reconcile some of these findings with the way we usually 
 
 We’re quite comfortable asking whether men are willing to be vulnerable. I’m less convinced we’ve spent enough time asking what happens when they’re vulnerable with someone who misunderstands them.
 
-## Ireland has helped 10,000 men reach out. What happens next?
+## When men do ask for help, what happens next?
 
-In November 2026, Ireland’s Minister for Mental Health announced that more than 10,000 men had engaged with the government’s free counselling initiative since September 2025.
-
-More than 31,000 counselling appointments had been offered. An additional €500,000 had been secured for 2027, bringing total investment across 2025–2027 to €6.5 million.
-
-I’m delighted to see money being spent on making therapy more accessible to men. I work as a psychotherapist in Ireland. I’d like to see considerably more of it.
+When a campaign or a new service persuades men to ask for help, it’s natural to count how many of them came forward.
 
 I’m also interested in what we ask those men once they’re there.
 
@@ -57,7 +53,17 @@ I’m also interested in what we ask those men once they’re there.
 - If they stopped attending, did their therapist know why?
 - And if they’re still attending, are they still talking about the thing that made them book the first appointment?
 
-These are some of the questions I think deserve considerably more attention as Ireland expands counselling services for men. They’re also questions I’d like those of us working in private practice to get better at asking.
+These are some of the questions I think deserve considerably more attention wherever counselling for men is being expanded. They’re also questions I’d like those of us working in private practice to get better at asking.
+
+### Ireland as one example
+
+In November 2026, Ireland’s Minister for Mental Health announced that more than 10,000 men had engaged with the government’s free counselling initiative since September 2025.
+
+More than 31,000 counselling appointments had been offered. An additional €500,000 had been secured for 2027, bringing total investment across 2025–2027 to €6.5 million.
+
+I’m delighted to see money being spent on making therapy more accessible to men. I’d like to see considerably more of it.
+
+The announcement tells us how many men came forward. The questions above are the ones I’d want to ask next, there or in any other country.
 
 Source for the Irish figures: [10,000 men avail of Minister Butler’s Free Counselling Initiative](https://www.gov.ie/en/department-of-health/press-releases/10000-men-avail-of-minister-butlers-free-counselling-initiative/), Department of Health, 19 November 2026. The announcement is policy context. It isn’t one of the 26 sources I reviewed, and none of the studies here looked at the men using this initiative.
 
@@ -441,7 +447,7 @@ Visible label: `On this page`.
 | Visible TOC item | Anchor ID |
 | --- | --- |
 | Men in therapy at a glance | `#key-findings` |
-| Ireland has helped 10,000 men reach out. What happens next? | `#ireland-men-counselling` |
+| When men do ask for help, what happens next? | `#when-men-ask-for-help` |
 | How many men go to therapy? | `#statistics` |
 | Why do some men avoid therapy? | `#why-men-avoid-therapy` |
 | Does therapy work for men? | `#therapy-effectiveness` |
@@ -461,6 +467,7 @@ Permanent: never change one once it is live. They are not in the contents.
 
 | Subsection | Anchor ID |
 | --- | --- |
+| Ireland as one example | `#ireland-men-counselling` |
 | Men and women in therapy compared | `#men-and-women-compared` |
 | What issues do men bring to therapy? | `#issues-men-bring` |
 | Was therapy designed for women? | `#was-therapy-designed-for-women` |
@@ -493,4 +500,4 @@ Every number a figure shows is in the text or the table beside it. Table caption
 
 ## PART 4 — QA
 
-Verify the Part 2 copy, fourteen contents links, fifteen subsection anchors, 26 references each cited in the text, five tables, the figures, five participant quotations with their source numbers and the author’s pull quote. The Irish announcement is policy context: it is linked where it is used and is not one of the 26.
+Verify the Part 2 copy, fourteen contents links, sixteen subsection anchors, 26 references each cited in the text, five tables, the figures, five participant quotations with their source numbers and the author’s pull quote. The Irish announcement is policy context: it is linked where it is used and is not one of the 26.

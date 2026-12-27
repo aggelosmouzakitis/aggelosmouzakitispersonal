@@ -795,7 +795,7 @@ const ARTICLES = [
     brief: 'content/articles/men-in-therapy.md',
     // Europe/Dublin is on GMT (+00:00). The actual release.
     published: '2026-12-27T18:48:00+00:00',
-    modified: '2026-12-27T22:28:00+00:00',
+    modified: '2026-12-27T22:43:00+00:00',
     category: 'Research review',
     readTime: '22 min read',
     authorImage: '/img/aggelos-about.webp',

@@ -23,7 +23,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     "published": "2026-12-27T18:48:00+00:00",
     "publishedLabel": "December 2026",
     "readTime": "22 min read",
-    "modified": "2026-12-27T22:28:00+00:00"
+    "modified": "2026-12-27T22:43:00+00:00"
   },
   "author": {
     "name": "Aggelos Mouzakitis",
@@ -41,8 +41,8 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "label": "Men in therapy at a glance",
       "id": "key-findings"
     }, {
-      "label": "Ireland has helped 10,000 men reach out. What happens next?",
-      "id": "ireland-men-counselling"
+      "label": "When men do ask for help, what happens next?",
+      "id": "when-men-ask-for-help"
     }, {
       "label": "How many men go to therapy?",
       "id": "statistics"
@@ -122,17 +122,11 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "text": "We’re quite comfortable asking whether men are willing to be vulnerable. I’m less convinced we’ve spent enough time asking what happens when they’re vulnerable with someone who misunderstands them."
     }]
   }, {
-    "h2": "Ireland has helped 10,000 men reach out. What happens next?",
-    "id": "ireland-men-counselling",
+    "h2": "When men do ask for help, what happens next?",
+    "id": "when-men-ask-for-help",
     "blocks": [{
       "t": "p",
-      "text": "In November 2026, Ireland’s Minister for Mental Health announced that more than 10,000 men had engaged with the government’s free counselling initiative since September 2025."
-    }, {
-      "t": "p",
-      "text": "More than 31,000 counselling appointments had been offered. An additional €500,000 had been secured for 2027, bringing total investment across 2025–2027 to €6.5 million."
-    }, {
-      "t": "p",
-      "text": "I’m delighted to see money being spent on making therapy more accessible to men. I work as a psychotherapist in Ireland. I’d like to see considerably more of it."
+      "text": "When a campaign or a new service persuades men to ask for help, it’s natural to count how many of them came forward."
     }, {
       "t": "p",
       "text": "I’m also interested in what we ask those men once they’re there."
@@ -141,10 +135,27 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "items": ["Did they understand what their therapist was trying to do?", "Did they feel comfortable disagreeing with them?", "If they stopped attending, did their therapist know why?", "And if they’re still attending, are they still talking about the thing that made them book the first appointment?"]
     }, {
       "t": "p",
-      "text": "These are some of the questions I think deserve considerably more attention as Ireland expands counselling services for men. They’re also questions I’d like those of us working in private practice to get better at asking."
+      "text": "These are some of the questions I think deserve considerably more attention wherever counselling for men is being expanded. They’re also questions I’d like those of us working in private practice to get better at asking."
     }, {
-      "t": "p",
-      "text": "Source for the Irish figures: [10,000 men avail of Minister Butler’s Free Counselling Initiative](https://www.gov.ie/en/department-of-health/press-releases/10000-men-avail-of-minister-butlers-free-counselling-initiative/), Department of Health, 19 November 2026. The announcement is policy context. It isn’t one of the 26 sources I reviewed, and none of the studies here looked at the men using this initiative."
+      "t": "sub",
+      "h3": "Ireland as one example",
+      "id": "ireland-men-counselling",
+      "blocks": [{
+        "t": "p",
+        "text": "In November 2026, Ireland’s Minister for Mental Health announced that more than 10,000 men had engaged with the government’s free counselling initiative since September 2025."
+      }, {
+        "t": "p",
+        "text": "More than 31,000 counselling appointments had been offered. An additional €500,000 had been secured for 2027, bringing total investment across 2025–2027 to €6.5 million."
+      }, {
+        "t": "p",
+        "text": "I’m delighted to see money being spent on making therapy more accessible to men. I’d like to see considerably more of it."
+      }, {
+        "t": "p",
+        "text": "The announcement tells us how many men came forward. The questions above are the ones I’d want to ask next, there or in any other country."
+      }, {
+        "t": "p",
+        "text": "Source for the Irish figures: [10,000 men avail of Minister Butler’s Free Counselling Initiative](https://www.gov.ie/en/department-of-health/press-releases/10000-men-avail-of-minister-butlers-free-counselling-initiative/), Department of Health, 19 November 2026. The announcement is policy context. It isn’t one of the 26 sources I reviewed, and none of the studies here looked at the men using this initiative."
+      }]
     }]
   }, {
     "h2": "How many men go to therapy?",
@@ -725,5 +736,5 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "href": "/contact/"
     }]
   },
-  "wordCount": 5305
+  "wordCount": 5350
 };
