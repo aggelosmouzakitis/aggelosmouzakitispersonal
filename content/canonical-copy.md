@@ -92,13 +92,13 @@ Confidentiality
 | 6 | Professional Coaching | /professional-coaching/ | Career Coaching for Tech Professionals \| Aggelos Mouzakitis | Career and leadership coaching for experienced people in tech, startups and business with a real decision to make: leaving, going independent or stepping up. | Professional coaching for a decision you actually have to make. |
 | 7 | Therapy vs Coaching | /therapy-vs-coaching/ | Therapy vs Coaching: Which Fits Your Situation? | Therapist, career coach, life coach or counsellor? How they differ, what each could ask about the same promotion offer and which one fits your situation. | Therapy or coaching? |
 | 8 | Men in Tech & Demanding Careers | /therapy-for-men-in-tech/ | Therapist for Men in Tech \| Online, UK & Europe | Online therapy for men in tech, business and demanding careers, from a BACP-registered psychotherapist with 18+ years in product and growth. | Therapy for men in tech, business and demanding careers. |
-| 9 | Founders & Business Owners | /therapy-for-founders/ | Therapist for Startup Founders & Entrepreneurs \| Online | Online psychotherapy for startup founders, entrepreneurs and business owners, with a BACP-registered therapist who built two startups himself. | Therapy for entrepreneurs, founders and business owners. |
-| 10 | Executives & Leaders | /therapy-for-executives/ | Executive Therapist \| Online Therapy for Senior Leaders | Confidential online psychotherapy for executives, directors and senior leaders, with a BACP-registered psychotherapist who spent 18+ years in technology. | Psychotherapy for executives and senior leaders. |
+| 9 | Founders & Business Owners | /therapy-for-founders/ | Therapist for Startup Founders \| Online, UK & Europe | Online therapy for startup founders and business owners in the UK and Europe, with a BACP-registered psychotherapist who built two startups. €100 or £90. | Therapy for entrepreneurs, founders and business owners. |
+| 10 | Executives & Leaders | /therapy-for-executives/ | Executive Therapist for Senior Leaders \| Online, UK & Europe | Confidential online therapy for executives and directors in the UK and Europe, with a BACP-registered psychotherapist who spent 18+ years in tech. €100 or £90. | Psychotherapy for executives and senior leaders. |
 | 11 | Greek-speaking Psychotherapy | /greek-speaking-psychotherapist/ | Greek-Speaking Psychotherapist Online \| Aggelos Mouzakitis | Online psychotherapy in Greek or English with a BACP-registered, Greek-speaking psychotherapist, for Greeks living abroad and people in international careers. | Online psychotherapy in Greek or English. |
 | 12 | Relationship Problems | /relationship-problems-men/ | Relationship Problems for Men \| Psychotherapy with Aggelos Mouzakitis | Psychotherapy for men dealing with recurring conflict, emotional distance, withdrawal, resentment, separation and difficult relationship patterns. | Individual psychotherapy for men dealing with relationship problems. |
 | 13 | Separation & Divorce | /separation-divorce-men/ | Therapy for Men Going Through Separation or Divorce \| Aggelos Mouzakitis | Online psychotherapy for men dealing with separation, divorce, relationship endings, anger, grief, difficult decisions and keeping the rest of life functioning. | Psychotherapy during separation, divorce or the end of a long relationship. |
 | 14 | When Work Is Affecting Your Relationship | /work-affecting-relationship/ | When Work Is Affecting Your Relationship \| Psychotherapy | Psychotherapy for when work, ambition, burnout or professional pressure is creating distance, conflict or resentment in a relationship. | When work is starting to damage the relationship. |
-| 15 | Burnout & Can't Switch Off | /executive-burnout-therapy/ | Burnout Therapist \| Therapy for Burnout & Work Stress | Online psychotherapy for burnout, exhaustion and difficulty switching off in tech and demanding careers, especially when rest alone is no longer solving the issue. | Therapy for burnout when you can't switch off. |
+| 15 | Burnout & Can't Switch Off | /executive-burnout-therapy/ | Burnout Therapist \| Online Therapy, UK & Europe | Online burnout therapy in the UK and Europe for people in tech and demanding careers. What sessions are like, whether therapy helps and what it costs. | Therapy for burnout when you can't switch off. |
 | 16 | Career Change & Decisions | /career-transition-therapy/ | Therapy for Career Change & Difficult Career Decisions | Psychotherapy for career change, job loss and difficult career decisions when work, identity, fear and self-worth have become difficult to separate. | Therapy for career change and difficult career decisions. |
 | 17 | Anxiety & Overthinking | /anxiety-overthinking/ | Therapy for Anxiety & Overthinking \| Aggelos Mouzakitis | Online psychotherapy for anxiety, overthinking, constant scenario-running and difficult decisions, particularly for men in tech and demanding careers. | Therapy for anxiety and overthinking. |
 | 18 | Achievement, Failure & Self-Worth | /achievement-self-worth/ | Therapy for Achievement, Perfectionism & Self-Worth \| Aggelos Mouzakitis | Psychotherapy for people whose self-worth has become closely tied to achievement, performance, comparison, perfectionism or fear of failure. | Psychotherapy for achievement, perfectionism and self-worth. |
@@ -937,8 +937,8 @@ If something is weighing on you, we can spend 30 minutes talking it through. I'l
 # 9. Founders & Business Owners
 
 **URL:** `/therapy-for-founders/`  
-**SEO title:** Therapist for Startup Founders & Entrepreneurs | Online  
-**Meta description:** Online psychotherapy for startup founders, entrepreneurs and business owners, with a BACP-registered therapist who built two startups himself.
+**SEO title:** Therapist for Startup Founders | Online, UK & Europe  
+**Meta description:** Online therapy for startup founders and business owners in the UK and Europe, with a BACP-registered psychotherapist who built two startups. €100 or £90.
 
 ## Hero
 
@@ -952,6 +952,16 @@ Therapy can help when that overlap starts creating problems in the company, at h
 
 **Book a free chat →**  
 *30 minutes · Confidential · No obligation to continue*
+
+## What brings founders to therapy
+
+You might recognise one of these:
+
+- You have known for three weeks that you will have to let people go, and you are still the one running Monday's meeting.
+- You no longer trust your co-founder, and replacing them would mean telling investors why.
+- You are raising money while privately unsure you want to do this for another five years.
+- The company sold. You wanted it to, and you have no idea what to do with a Tuesday.
+- Your partner has stopped asking how work was.
 
 ## Ownership changes the stakes
 
@@ -998,6 +1008,18 @@ Before psychotherapy, I ran a consultancy for seven years, built two startups an
 
 That experience is useful context, but therapy is not startup advice. The operating environment can be understood without turning the session into a strategy meeting.
 
+## What a first session might look like
+
+Imagine you have eight months of money left. On Monday you told the team there was nothing to worry about. You have slept about four hours a night since.
+
+I would start with Monday. What did you say, what did you leave out and what did you do when you got back to your desk? The eight months are real, so we would take them seriously. I would not spend the session looking for a hidden reason why you are worried about running out of money.
+
+I would also want to know who else has the real number. If the answer is nobody, we would look at what you expect to happen if you tell someone. You may have good reasons. You may also have been keeping things to yourself since long before there was a company.
+
+You would not leave with a plan for the business. You might leave with a clearer idea of what belongs to the eight months and what you have been adding to them on your own.
+
+This is an invented example. A real first session starts wherever you are.
+
 ## Therapy or coaching?
 
 If you need to evaluate a business or career decision, Professional Coaching may be enough.
@@ -1034,6 +1056,9 @@ I confirm whether I can work with you based on your location and circumstances b
 
 ## Common questions
 
+### Do I need to be in crisis to start?
+No. You can come because something keeps costing you more than it should, even if the company is doing well.
+
 ### Will my board, investors or co-founder know I am in therapy?
 I do not provide reports to your board, investors or co-founder. Sessions are confidential within the professional and legal limits that apply, which I explain before ongoing work begins.
 
@@ -1042,6 +1067,12 @@ Yes. Runway, hiring, a difficult board meeting or a dispute with a co-founder ar
 
 ### My co-founder relationship is the main problem. Can therapy help with that?
 Individual psychotherapy can focus heavily on a co-founder relationship. That can include trust, resentment, how decisions get made and whether you want to continue working together.
+
+### How much does therapy for founders cost?
+Individual sessions are €100 or £90 and usually last 50–60 minutes. The first 30-minute chat is free.
+
+### Do you work with founders across the UK and Europe?
+Yes, online. The UK is the main focus of the practice, and I also work with founders in Ireland, Greece and elsewhere in Europe. I confirm that I can work with you based on where you are located before ongoing therapy begins.
 
 ### What about my partner?
 Partners live with the company too. If both of you want the relationship itself to be the focus, Couples Therapy is a separate service.
@@ -1061,8 +1092,8 @@ If something is weighing on you, we can spend 30 minutes talking it through. I'l
 # 10. Executives & Leaders
 
 **URL:** `/therapy-for-executives/`  
-**SEO title:** Executive Therapist | Online Therapy for Senior Leaders  
-**Meta description:** Confidential online psychotherapy for executives, directors and senior leaders, with a BACP-registered psychotherapist who spent 18+ years in technology.
+**SEO title:** Executive Therapist for Senior Leaders | Online, UK & Europe  
+**Meta description:** Confidential online therapy for executives and directors in the UK and Europe, with a BACP-registered psychotherapist who spent 18+ years in tech. €100 or £90.
 
 ## Hero
 
@@ -1076,6 +1107,16 @@ Much of the day may involve editing what you say, carrying information other peo
 
 **Book a free chat →**  
 *30 minutes · Confidential · No obligation to continue*
+
+## What brings senior leaders to therapy
+
+You might recognise one of these:
+
+- You know who is about to lose their job, and you are having lunch with them on Thursday.
+- You got the role you wanted and you miss the one you had.
+- Somebody else was promoted in September. It is now March and you are still going over it.
+- You have been made redundant after fifteen years, and everyone keeps telling you something better will come along.
+- You can chair a difficult board meeting, and you cannot tell your partner you are unhappy.
 
 ## The job changes with seniority
 
@@ -1116,6 +1157,27 @@ Leaving a senior role is rarely just a question of whether the job is enjoyable.
 There is nothing irrational about finding that difficult.
 
 **Career change & decisions →**
+
+## What a first session might look like
+
+Imagine you are leading a restructure. There are twelve names on a list, and you have known them for a month. You cannot tell your team, and you have told your partner you are just tired.
+
+I would ask what the past week was like. Who did you avoid? What did you say when somebody asked you directly? What were you thinking about at dinner? Some of what you are carrying comes with the job, and I would not treat it as a personal failing.
+
+Then we might look at the part that is yours. Perhaps you have decided that a good leader would not find this hard. Perhaps you stopped telling people how you are several promotions ago.
+
+You would not leave with a different list. You might leave having said it out loud once, to somebody with no stake in it.
+
+This is an invented example. A real first session starts wherever you are.
+
+## Therapy or executive coaching?
+
+Coaching suits a decision or a situation that can stay at work: whether to take a role, how to handle a difficult peer or what to do in your first three months. Therapy gives us more room when the same difficulty follows you home, or from one job to the next.
+
+You do not have to decide before we speak. Describe what is happening and I will tell you which I think fits.
+
+**Professional coaching →**  
+**Therapy vs coaching →**
 
 ## Discretion
 
@@ -1162,6 +1224,15 @@ No. I also work with directors, senior managers and other experienced profession
 
 ### Is this executive coaching?
 No. This page is about psychotherapy. Professional Coaching is a separate service for bounded professional decisions.
+
+### How much does executive therapy cost?
+Individual sessions are €100 or £90 and usually last 50–60 minutes. The first 30-minute chat is free.
+
+### How long does executive therapy last?
+There is no standard duration. I normally work weekly for at least the first few months, and then we review it together. You can stop whenever you choose.
+
+### Do you work with executives across the UK and Europe?
+Yes, online. The UK is the main focus of the practice, and I also work with senior leaders in Ireland, Greece and elsewhere in Europe. I confirm that I can work with you based on where you are located before ongoing therapy begins.
 
 ### What if the issue has nothing to do with work?
 That is fine. Seniority explains part of the context I know well. It does not determine what you bring.
@@ -1529,8 +1600,8 @@ If something is weighing on you, we can spend 30 minutes talking it through. I'l
 # 15. Burnout & Can't Switch Off
 
 **URL:** `/executive-burnout-therapy/`  
-**SEO title:** Burnout Therapist | Therapy for Burnout & Work Stress  
-**Meta description:** Online psychotherapy for burnout, exhaustion and difficulty switching off in tech and demanding careers, especially when rest alone is no longer solving the issue.
+**SEO title:** Burnout Therapist | Online Therapy, UK & Europe  
+**Meta description:** Online burnout therapy in the UK and Europe for people in tech and demanding careers. What sessions are like, whether therapy helps and what it costs.
 
 ## Hero
 
@@ -1599,6 +1670,56 @@ Therapy looks at the role, sleep, workload, relationships, how responsibility is
 
 Sometimes the main conclusion is practical and external. Sometimes the same pattern has followed you across several jobs. Often both are relevant.
 
+## What a first session might look like
+
+Imagine you are still meeting every deadline. Last Tuesday you finished work at seven, opened the laptop again at ten and were short with your partner in between.
+
+I would ask about Tuesday. What made you open it? What did you expect to find? What did you do once you had checked? I would ask the same kind of questions about the job. How many people are doing the work, who decides what gets dropped and what happened the last time you said no?
+
+We would be trying to find out which of the two is doing more of the damage. If three people have left and nobody has been replaced, learning to relax will not get you very far. If the work has eased and you are still opening the laptop at ten, there is something else to look at.
+
+This is an invented example. A real first session starts wherever you are.
+
+## Does therapy help with burnout?
+
+It can. How much depends on what is causing it. Therapy can help you notice when you are taking on too much, say no before you resent it and stop treating rest as something you have to earn. It cannot give your team more people.
+
+The research is encouraging but limited. A 2025 review pooled eleven studies of structured programmes for healthcare workers, most of them based on mindfulness, and found less exhaustion and less detachment from the work. Results varied a great deal from one study to the next. Those programmes are more structured than the way I work, and healthcare is a different kind of job.
+
+My guide to burnout at work covers how long recovery can take and what to look for along the way.
+
+## My background
+
+I am a BACP-registered psychotherapist with an MSc in Integrative Counselling & Psychotherapy from the University of Derby. Before psychotherapy, I spent more than 18 years in product and growth, including seven years running a consultancy.
+
+Tight deadlines, understaffed teams and being reachable at all hours are familiar to me. I try not to assume they are normal.
+
+**About me →**
+
+## Practicalities
+
+**Format**  
+Online by video
+
+**Sessions**  
+Usually 50–60 minutes
+
+**Frequency**  
+Normally weekly at first
+
+**Languages**  
+English or Greek
+
+**Fee**  
+€100 or £90 per session
+
+**Free chat**  
+30 minutes, no obligation to continue
+
+I confirm whether I can work with you based on your location and circumstances before ongoing therapy begins.
+
+**Fees and practicalities →**
+
 ## Continue with
 
 **Psychotherapy for men in tech →**  
@@ -1612,6 +1733,15 @@ Short periods of fatigue usually improve when pressure drops and recovery improv
 
 ### Do I need to take time off first?
 No. Leave, workload changes or medical support may also be relevant, but they do not need to happen before therapy begins.
+
+### Can I start therapy while I am still working?
+Yes. Sessions are online and normally weekly at first. If you are too unwell to work, speak to your GP as well.
+
+### How much does burnout therapy cost?
+Individual sessions are €100 or £90 and usually last 50–60 minutes. The first 30-minute chat is free.
+
+### Do you offer burnout therapy across the UK and Europe?
+Yes, online. The UK is the main focus of the practice, and I also work with people in Ireland, Greece and elsewhere in Europe. I confirm that I can work with you based on where you are located before ongoing therapy begins.
 
 ### Is this only for executives?
 No. I work with founders, managers, senior individual contributors and other professionals in demanding careers.

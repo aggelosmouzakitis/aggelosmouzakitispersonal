@@ -43,7 +43,8 @@
   // subject: [page id, exact phrase, href], each linked once on its page. The
   // canonical wording is untouched (only an <a> is added around the phrase);
   // scripts/seo/seo-check.js proves every phrase is on its page, once.
-  // The one external target is the BACP therapist directory entry.
+  // External targets: the BACP therapist directory entry, and the study behind
+  // a research claim on PubMed.
   // CONTEXT_LINKS:BEGIN
   const CONTEXT_LINKS = [
     ['about', 'Registered Member', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
@@ -51,6 +52,9 @@
     ['considering-therapy', 'BACP therapist directory', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
     ['individual-psychotherapy', 'BACP-registered psychotherapist', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
     ['couples-therapy', 'BACP-registered psychotherapist', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
+    ['executive-burnout-therapy', 'BACP-registered psychotherapist', 'https://www.bacp.co.uk/therapists/423885/angelos-mouzakitis/'],
+    ['executive-burnout-therapy', 'A 2025 review pooled eleven studies', 'https://pubmed.ncbi.nlm.nih.gov/41464322/'],
+    ['executive-burnout-therapy', 'how long recovery can take', '/burnout-at-work/#how-long-burnout-recovery-takes'],
     ['individual-psychotherapy', 'Functioning at work is a poor test of how the rest of your life is going', '/high-functioning-burnout/'],
     ['therapy-for-men-in-tech', 'the workday ends before the thinking does', '/cant-switch-off-from-work/'],
     ['considering-therapy', 'I can’t switch off', '/cant-switch-off-from-work/'],

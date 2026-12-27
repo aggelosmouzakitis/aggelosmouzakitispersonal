@@ -320,8 +320,8 @@ async function main() {
       const ext = /^https?:/.test(href);
       const n = html.split(`<a class="inl" href="${href}"${ext ? ' target="_blank" rel="noopener noreferrer"' : ''}>${phrase}</a>`).length - 1;
       if (n !== 1) err(page.url, `contextual link "${phrase}" → ${href} appears ${n} times, expected once`);
-      // The only external target is the BACP register entry (site-meta.js).
-      if (ext) { if (href !== BACP_ENTRY) err(page.url, `contextual link to an unapproved external page: ${href}`); continue; }
+      // External targets: the BACP register entry (site-meta.js) or a study on PubMed.
+      if (ext) { if (href !== BACP_ENTRY && !/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/\d+\/$/.test(href)) err(page.url, `contextual link to an unapproved external page: ${href}`); continue; }
       const [target, anchor] = href.split('#');
       const dest = PAGES.find((x) => x.url === target);
       if (!dest) { err(page.url, `contextual link target ${href} is not a published page`); continue; }

@@ -1458,8 +1458,8 @@ window.SITE_COPY = {
       "name": "Founders & Business Owners",
       "url": "/therapy-for-founders/",
       "type": "audience",
-      "seoTitle": "Therapist for Startup Founders & Entrepreneurs | Online",
-      "metaDescription": "Online psychotherapy for startup founders, entrepreneurs and business owners, with a BACP-registered therapist who built two startups himself.",
+      "seoTitle": "Therapist for Startup Founders | Online, UK & Europe",
+      "metaDescription": "Online therapy for startup founders and business owners in the UK and Europe, with a BACP-registered psychotherapist who built two startups. €100 or £90.",
       "hero": {
         "eyebrow": "FOUNDERS & BUSINESS OWNERS",
         "h1": "Therapy for entrepreneurs, founders and business owners.",
@@ -1481,6 +1481,16 @@ window.SITE_COPY = {
         }]
       },
       "sections": [{
+        "h2": "What brings founders to therapy",
+        "id": "what-brings-founders-to-therapy",
+        "blocks": [{
+          "t": "p",
+          "text": "You might recognise one of these:"
+        }, {
+          "t": "list",
+          "items": ["You have known for three weeks that you will have to let people go, and you are still the one running Monday’s meeting.", "You no longer trust your co-founder, and replacing them would mean telling investors why.", "You are raising money while privately unsure you want to do this for another five years.", "The company sold. You wanted it to, and you have no idea what to do with a Tuesday.", "Your partner has stopped asking how work was."]
+        }]
+      }, {
         "h2": "Ownership changes the stakes",
         "id": "ownership-changes-the-stakes",
         "blocks": [{
@@ -1565,6 +1575,25 @@ window.SITE_COPY = {
           "text": "That experience is useful context, but therapy is not startup advice. The operating environment can be understood without turning the session into a strategy meeting."
         }]
       }, {
+        "h2": "What a first session might look like",
+        "id": "what-a-first-session-might-look-like",
+        "blocks": [{
+          "t": "p",
+          "text": "Imagine you have eight months of money left. On Monday you told the team there was nothing to worry about. You have slept about four hours a night since."
+        }, {
+          "t": "p",
+          "text": "I would start with Monday. What did you say, what did you leave out and what did you do when you got back to your desk? The eight months are real, so we would take them seriously. I would not spend the session looking for a hidden reason why you are worried about running out of money."
+        }, {
+          "t": "p",
+          "text": "I would also want to know who else has the real number. If the answer is nobody, we would look at what you expect to happen if you tell someone. You may have good reasons. You may also have been keeping things to yourself since long before there was a company."
+        }, {
+          "t": "p",
+          "text": "You would not leave with a plan for the business. You might leave with a clearer idea of what belongs to the eight months and what you have been adding to them on your own."
+        }, {
+          "t": "p",
+          "text": "This is an invented example. A real first session starts wherever you are."
+        }]
+      }, {
         "h2": "Therapy or coaching?",
         "id": "therapy-or-coaching",
         "blocks": [{
@@ -1625,6 +1654,13 @@ window.SITE_COPY = {
         "id": "common-questions",
         "blocks": [{
           "t": "sub",
+          "h3": "Do I need to be in crisis to start?",
+          "blocks": [{
+            "t": "p",
+            "text": "No. You can come because something keeps costing you more than it should, even if the company is doing well."
+          }]
+        }, {
+          "t": "sub",
           "h3": "Will my board, investors or co-founder know I am in therapy?",
           "blocks": [{
             "t": "p",
@@ -1643,6 +1679,20 @@ window.SITE_COPY = {
           "blocks": [{
             "t": "p",
             "text": "Individual psychotherapy can focus heavily on a co-founder relationship. That can include trust, resentment, how decisions get made and whether you want to continue working together."
+          }]
+        }, {
+          "t": "sub",
+          "h3": "How much does therapy for founders cost?",
+          "blocks": [{
+            "t": "p",
+            "text": "Individual sessions are €100 or £90 and usually last 50–60 minutes. The first 30-minute chat is free."
+          }]
+        }, {
+          "t": "sub",
+          "h3": "Do you work with founders across the UK and Europe?",
+          "blocks": [{
+            "t": "p",
+            "text": "Yes, online. The UK is the main focus of the practice, and I also work with founders in Ireland, Greece and elsewhere in Europe. I confirm that I can work with you based on where you are located before ongoing therapy begins."
           }]
         }, {
           "t": "sub",
@@ -1679,8 +1729,8 @@ window.SITE_COPY = {
       "name": "Executives & Leaders",
       "url": "/therapy-for-executives/",
       "type": "audience",
-      "seoTitle": "Executive Therapist | Online Therapy for Senior Leaders",
-      "metaDescription": "Confidential online psychotherapy for executives, directors and senior leaders, with a BACP-registered psychotherapist who spent 18+ years in technology.",
+      "seoTitle": "Executive Therapist for Senior Leaders | Online, UK & Europe",
+      "metaDescription": "Confidential online therapy for executives and directors in the UK and Europe, with a BACP-registered psychotherapist who spent 18+ years in tech. €100 or £90.",
       "hero": {
         "eyebrow": "EXECUTIVES & LEADERS",
         "h1": "Psychotherapy for executives and senior leaders.",
@@ -1702,6 +1752,16 @@ window.SITE_COPY = {
         }]
       },
       "sections": [{
+        "h2": "What brings senior leaders to therapy",
+        "id": "what-brings-senior-leaders-to-therapy",
+        "blocks": [{
+          "t": "p",
+          "text": "You might recognise one of these:"
+        }, {
+          "t": "list",
+          "items": ["You know who is about to lose their job, and you are having lunch with them on Thursday.", "You got the role you wanted and you miss the one you had.", "Somebody else was promoted in September. It is now March and you are still going over it.", "You have been made redundant after fifteen years, and everyone keeps telling you something better will come along.", "You can chair a difficult board meeting, and you cannot tell your partner you are unhappy."]
+        }]
+      }, {
         "h2": "The job changes with seniority",
         "id": "the-job-changes-with-seniority",
         "blocks": [{
@@ -1773,6 +1833,44 @@ window.SITE_COPY = {
           "items": [{
             "label": "Career change & decisions",
             "href": "/career-transition-therapy/"
+          }]
+        }]
+      }, {
+        "h2": "What a first session might look like",
+        "id": "what-a-first-session-might-look-like",
+        "blocks": [{
+          "t": "p",
+          "text": "Imagine you are leading a restructure. There are twelve names on a list, and you have known them for a month. You cannot tell your team, and you have told your partner you are just tired."
+        }, {
+          "t": "p",
+          "text": "I would ask what the past week was like. Who did you avoid? What did you say when somebody asked you directly? What were you thinking about at dinner? Some of what you are carrying comes with the job, and I would not treat it as a personal failing."
+        }, {
+          "t": "p",
+          "text": "Then we might look at the part that is yours. Perhaps you have decided that a good leader would not find this hard. Perhaps you stopped telling people how you are several promotions ago."
+        }, {
+          "t": "p",
+          "text": "You would not leave with a different list. You might leave having said it out loud once, to somebody with no stake in it."
+        }, {
+          "t": "p",
+          "text": "This is an invented example. A real first session starts wherever you are."
+        }]
+      }, {
+        "h2": "Therapy or executive coaching?",
+        "id": "therapy-or-executive-coaching",
+        "blocks": [{
+          "t": "p",
+          "text": "Coaching suits a decision or a situation that can stay at work: whether to take a role, how to handle a difficult peer or what to do in your first three months. Therapy gives us more room when the same difficulty follows you home, or from one job to the next."
+        }, {
+          "t": "p",
+          "text": "You do not have to decide before we speak. Describe what is happening and I will tell you which I think fits."
+        }, {
+          "t": "ctas",
+          "items": [{
+            "label": "Professional coaching",
+            "href": "/professional-coaching/"
+          }, {
+            "label": "Therapy vs coaching",
+            "href": "/therapy-vs-coaching/"
           }]
         }]
       }, {
@@ -1854,6 +1952,27 @@ window.SITE_COPY = {
           "blocks": [{
             "t": "p",
             "text": "No. This page is about psychotherapy. Professional Coaching is a separate service for bounded professional decisions."
+          }]
+        }, {
+          "t": "sub",
+          "h3": "How much does executive therapy cost?",
+          "blocks": [{
+            "t": "p",
+            "text": "Individual sessions are €100 or £90 and usually last 50–60 minutes. The first 30-minute chat is free."
+          }]
+        }, {
+          "t": "sub",
+          "h3": "How long does executive therapy last?",
+          "blocks": [{
+            "t": "p",
+            "text": "There is no standard duration. I normally work weekly for at least the first few months, and then we review it together. You can stop whenever you choose."
+          }]
+        }, {
+          "t": "sub",
+          "h3": "Do you work with executives across the UK and Europe?",
+          "blocks": [{
+            "t": "p",
+            "text": "Yes, online. The UK is the main focus of the practice, and I also work with senior leaders in Ireland, Greece and elsewhere in Europe. I confirm that I can work with you based on where you are located before ongoing therapy begins."
           }]
         }, {
           "t": "sub",
@@ -2497,8 +2616,8 @@ window.SITE_COPY = {
       "name": "Burnout & Can’t Switch Off",
       "url": "/executive-burnout-therapy/",
       "type": "problem",
-      "seoTitle": "Burnout Therapist | Therapy for Burnout & Work Stress",
-      "metaDescription": "Online psychotherapy for burnout, exhaustion and difficulty switching off in tech and demanding careers, especially when rest alone is no longer solving the issue.",
+      "seoTitle": "Burnout Therapist | Online Therapy, UK & Europe",
+      "metaDescription": "Online burnout therapy in the UK and Europe for people in tech and demanding careers. What sessions are like, whether therapy helps and what it costs.",
       "hero": {
         "eyebrow": "BURNOUT & CAN’T SWITCH OFF",
         "h1": "Therapy for burnout when you can’t switch off.",
@@ -2612,6 +2731,85 @@ window.SITE_COPY = {
           "text": "Sometimes the main conclusion is practical and external. Sometimes the same pattern has followed you across several jobs. Often both are relevant."
         }]
       }, {
+        "h2": "What a first session might look like",
+        "id": "what-a-first-session-might-look-like",
+        "blocks": [{
+          "t": "p",
+          "text": "Imagine you are still meeting every deadline. Last Tuesday you finished work at seven, opened the laptop again at ten and were short with your partner in between."
+        }, {
+          "t": "p",
+          "text": "I would ask about Tuesday. What made you open it? What did you expect to find? What did you do once you had checked? I would ask the same kind of questions about the job. How many people are doing the work, who decides what gets dropped and what happened the last time you said no?"
+        }, {
+          "t": "p",
+          "text": "We would be trying to find out which of the two is doing more of the damage. If three people have left and nobody has been replaced, learning to relax will not get you very far. If the work has eased and you are still opening the laptop at ten, there is something else to look at."
+        }, {
+          "t": "p",
+          "text": "This is an invented example. A real first session starts wherever you are."
+        }]
+      }, {
+        "h2": "Does therapy help with burnout?",
+        "id": "does-therapy-help-with-burnout",
+        "blocks": [{
+          "t": "p",
+          "text": "It can. How much depends on what is causing it. Therapy can help you notice when you are taking on too much, say no before you resent it and stop treating rest as something you have to earn. It cannot give your team more people."
+        }, {
+          "t": "p",
+          "text": "The research is encouraging but limited. A 2025 review pooled eleven studies of structured programmes for healthcare workers, most of them based on mindfulness, and found less exhaustion and less detachment from the work. Results varied a great deal from one study to the next. Those programmes are more structured than the way I work, and healthcare is a different kind of job."
+        }, {
+          "t": "p",
+          "text": "My guide to burnout at work covers how long recovery can take and what to look for along the way."
+        }]
+      }, {
+        "h2": "My background",
+        "id": "my-background",
+        "blocks": [{
+          "t": "p",
+          "text": "I am a BACP-registered psychotherapist with an MSc in Integrative Counselling & Psychotherapy from the University of Derby. Before psychotherapy, I spent more than 18 years in product and growth, including seven years running a consultancy."
+        }, {
+          "t": "p",
+          "text": "Tight deadlines, understaffed teams and being reachable at all hours are familiar to me. I try not to assume they are normal."
+        }, {
+          "t": "ctas",
+          "items": [{
+            "label": "About me",
+            "href": "/about/"
+          }]
+        }]
+      }, {
+        "h2": "Practicalities",
+        "id": "practicalities",
+        "blocks": [{
+          "t": "pairs",
+          "items": [{
+            "a": "Format",
+            "b": "Online by video"
+          }, {
+            "a": "Sessions",
+            "b": "Usually 50–60 minutes"
+          }, {
+            "a": "Frequency",
+            "b": "Normally weekly at first"
+          }, {
+            "a": "Languages",
+            "b": "English or Greek"
+          }, {
+            "a": "Fee",
+            "b": "€100 or £90 per session"
+          }, {
+            "a": "Free chat",
+            "b": "30 minutes, no obligation to continue"
+          }]
+        }, {
+          "t": "p",
+          "text": "I confirm whether I can work with you based on your location and circumstances before ongoing therapy begins."
+        }, {
+          "t": "ctas",
+          "items": [{
+            "label": "Fees and practicalities",
+            "href": "/fees-and-practicalities/"
+          }]
+        }]
+      }, {
         "h2": "Continue with",
         "id": "continue-with",
         "blocks": [{
@@ -2643,6 +2841,27 @@ window.SITE_COPY = {
           "blocks": [{
             "t": "p",
             "text": "No. Leave, workload changes or medical support may also be relevant, but they do not need to happen before therapy begins."
+          }]
+        }, {
+          "t": "sub",
+          "h3": "Can I start therapy while I am still working?",
+          "blocks": [{
+            "t": "p",
+            "text": "Yes. Sessions are online and normally weekly at first. If you are too unwell to work, speak to your GP as well."
+          }]
+        }, {
+          "t": "sub",
+          "h3": "How much does burnout therapy cost?",
+          "blocks": [{
+            "t": "p",
+            "text": "Individual sessions are €100 or £90 and usually last 50–60 minutes. The first 30-minute chat is free."
+          }]
+        }, {
+          "t": "sub",
+          "h3": "Do you offer burnout therapy across the UK and Europe?",
+          "blocks": [{
+            "t": "p",
+            "text": "Yes, online. The UK is the main focus of the practice, and I also work with people in Ireland, Greece and elsewhere in Europe. I confirm that I can work with you based on where you are located before ongoing therapy begins."
           }]
         }, {
           "t": "sub",
