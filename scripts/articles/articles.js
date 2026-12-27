@@ -96,6 +96,11 @@
 //               attribution (“…” — who). One ending " · <invented>" is
 //               fiction, labelled as such in its text and its styling; any
 //               other must end with the number of the study it comes from.
+//   pull        the attribution of the author's own pull quotes: a block quote
+//               ending " — <pull>" is set as one, apart from the participants'.
+//   opening     { paragraphs, listing }: how many paragraphs open the article
+//               under its H1 (default 1, the deck), and how many of them the
+//               listing on /blog/ shows (default 1).
 //   scripts     plain scripts the page loads besides site-header.js.
 //   inLanguage  for BlogPosting (default en-GB, as the guides' briefs ask).
 //   schemaImage 'none' when the brief rules out the author portrait as the
@@ -790,7 +795,7 @@ const ARTICLES = [
     brief: 'content/articles/men-in-therapy.md',
     // Europe/Dublin is on GMT (+00:00). The actual release.
     published: '2026-12-27T18:48:00+00:00',
-    modified: null,
+    modified: '2026-12-27T22:28:00+00:00',
     category: 'Research review',
     readTime: '22 min read',
     authorImage: '/img/aggelos-about.webp',
@@ -799,6 +804,8 @@ const ARTICLES = [
     citations: true,
     stats: 'Men in therapy at a glance',
     voices: { invented: 'Fictional' },
+    pull: 'Aggelos Mouzakitis, psychotherapist and author of this review',
+    opening: { paragraphs: 4, listing: 2 },
     scripts: ['site-research.js'],
     // The brief has no CTA of its own: the Writing page's close.
     close: 'writing',

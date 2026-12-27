@@ -2551,7 +2551,7 @@
       className: 'art-meta__cat'
     }, labels[0]), ' · ', labels.slice(1).map(l => l + ' · ').join('') || null, e('time', {
       dateTime: meta.published
-    }, meta.publishedLabel), ' · ', meta.readTime, meta.modified ? e(React.Fragment, null, ' · Updated ', e('time', {
+    }, meta.publishedLabel), ' · ', meta.readTime, meta.modifiedLabel ? e(React.Fragment, null, ' · Updated ', e('time', {
       dateTime: meta.modified
     }, meta.modifiedLabel)) : null);
   }
@@ -2951,12 +2951,30 @@
     }, ' — '), inlineMd(by))));
   }
 
+  // The author's own words, as a pull quote: signed, and set nothing like a
+  // participant's quotation (no ground, no source number).
+  function PullQuote({
+    b
+  }) {
+    return e('blockquote', {
+      className: 'art-pull'
+    }, e('p', {
+      className: 'p'
+    }, e('span', {
+      className: 'art-pull__q'
+    }, inlineMd(b.text.slice(0, b.by))), e('span', {
+      className: 'art-pull__by'
+    }, e('span', {
+      className: 'sp-vh'
+    }, ' — '), b.text.slice(b.by).replace(/^ — /, ''))));
+  }
+
   // Quotations that follow one another are set side by side.
   function groupVoices(blocks) {
     const out = [];
     blocks.forEach(b => {
       const last = out[out.length - 1];
-      if (b.t !== 'quote' || !b.by) out.push(b);else if (last && last.t === 'voices') last.items.push(b);else out.push({
+      if (b.t !== 'quote' || !b.by || b.own) out.push(b);else if (last && last.t === 'voices') last.items.push(b);else out.push({
         t: 'voices',
         items: [b]
       });
@@ -2998,6 +3016,10 @@
             id: b.id
           }, inlineMd(b.text));
         case 'quote':
+          if (b.own) return e(PullQuote, {
+            key: i,
+            b
+          });
           return e('blockquote', {
             key: i,
             className: 'art-quote'
@@ -3035,7 +3057,8 @@
             key: i,
             className: 'art-sub'
           }, e('h3', {
-            className: 'h3'
+            className: 'h3',
+            id: b.id
           }, b.h3), e('div', {
             className: 'flow'
           }, e(ArticleBlocks, {
@@ -3066,7 +3089,10 @@
       id: 'page-title'
     }, a.h1), e('p', {
       className: 'lead art-deck'
-    }, inlineMd(a.deck)), e(AuthorStrip, {
+    }, inlineMd(a.deck)), (a.deckMore || []).map((t, i) => e('p', {
+      key: i,
+      className: 'lead art-deck'
+    }, inlineMd(t))), e(AuthorStrip, {
       a: a.author
     }), a.toc ? e(ArticleToc, {
       toc: a.toc
@@ -4355,10 +4381,25 @@ ${TABLE_CSS}
 .art-voice__q{font-family:var(--font-heading);font-size:clamp(19px,calc(17.8px + .3vw),21.5px);font-weight:600;line-height:1.42;letter-spacing:-.01em;color:var(--heading);text-wrap:pretty}
 .art-voice__by{display:block;font-size:15px;line-height:1.4;color:var(--ink-2)}
 
+/* The author's pull quote */
+.art-pull{margin:0}
+.flow>.art-pull{margin-top:clamp(52px,6vw,76px)}
+.flow>.art-pull+*{margin-top:clamp(52px,6vw,76px)}
+.art-pull::before{content:"";display:block;width:64px;margin-bottom:26px;border-top:3px solid var(--green)}
+.art .art-pull .p{max-width:none}
+.art-pull__q{display:block;font-family:var(--font-heading);font-size:clamp(26px,calc(20px + 1.6vw),39px);font-weight:700;line-height:1.24;letter-spacing:-.022em;color:var(--heading);text-wrap:pretty}
+.art-pull__by{display:block;margin-top:20px;font-size:15px;line-height:1.45;color:var(--ink-2)}
+
+/* The key findings, when their number is odd: the first takes the full width. */
+.art-stats li:first-child:nth-last-child(odd){grid-column:1/-1}
+
+/* A subsection someone has linked to */
+.art h3[id]{scroll-margin-top:28px}
+
 /* The contents, kept in reach (site-research.js) */
 .art-rail,.art-bar{display:none}
 @media (min-width:1280px){
-  .art-rail{display:block;position:fixed;z-index:20;top:72px;left:max(20px,calc(50% - 640px));width:208px;opacity:0;visibility:hidden;transition:opacity 200ms,visibility 200ms}
+  .art-rail{display:block;position:fixed;z-index:20;top:clamp(20px,7vh,72px);max-height:calc(100vh - 40px);overflow-y:auto;scrollbar-width:none;left:max(20px,calc(50% - 640px));width:208px;opacity:0;visibility:hidden;transition:opacity 200ms,visibility 200ms}
   .art-rail.is-on{opacity:1;visibility:visible}
   .art-rail p{margin:0 0 10px;font-size:13px;font-weight:700;line-height:1.3;color:var(--meta)}
   .art-rail ol{margin:0;padding:0;list-style:none;border-left:1px solid var(--rule-2)}
@@ -4371,7 +4412,7 @@ ${TABLE_CSS}
   .art-bar.is-on{transform:none;visibility:visible}
   .art-bar span{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:15px;font-weight:600;color:var(--heading)}
   .art-bar a{flex:none;display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:650;color:var(--green)}
-  .art h2[id],.art-refs li[id]{scroll-margin-top:62px}
+  .art h2[id],.art h3[id],.art-refs li[id]{scroll-margin-top:62px}
 }
 
 /* Marks draw themselves when they arrive; complete without the script */

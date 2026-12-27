@@ -381,7 +381,11 @@ function extract(a) {
       // An attributed quotation (articles.js voices): “…” — who said it. One
       // whose attribution ends with the invented label is fiction and is drawn
       // as such; any other must carry the number of the study it comes from.
-      if (a.voices) {
+      // The author's own words, set as a pull quote (articles.js pull): it
+      // ends with their attribution, never with a study's number.
+      const own = a.pull ? block.text.lastIndexOf(' — ' + a.pull) : -1;
+      if (own > 0 && block.text.endsWith(a.pull)) Object.assign(block, { by: own, own: true });
+      else if (a.voices) {
         const at = block.text.indexOf('” — ');
         if (at < 0) fail(slug, `quotation without an attribution: ${b.md.slice(0, 60)}`);
         block.by = at + 1;
@@ -441,8 +445,12 @@ function extract(a) {
   }
 
   // The deck, then the introduction.
+  // An opening of several paragraphs (articles.js opening): the first is the
+  // deck, the rest follow it in the same setting, above the author strip.
   const deck = intro.shift();
   if (!deck || deck.t !== 'p') fail(slug, 'no deck under the H1');
+  const deckMore = intro.splice(0, ((a.opening || {}).paragraphs || 1) - 1);
+  if (deckMore.some((b) => b.t !== 'p')) fail(slug, 'the opening holds more than paragraphs');
   if (deckFull && deck.text !== smart(deckFull)) fail(slug, 'the deck differs from the one quoted in Part 3');
   if (deckStart && !deck.text.startsWith(smart(deckStart))) fail(slug, 'the deck does not begin as Part 3 says');
   if (deckSentences && sentencesOf(deck.text).length !== deckSentences) fail(slug, `the deck is not the ${deckSentences}-sentence deck Part 3 describes`);
@@ -476,6 +484,18 @@ function extract(a) {
     // The key findings: this section's list is drawn as statement cards.
     if (a.stats && s.h2 === smart(a.stats)) (s.blocks.find((b) => b.t === 'ul') || fail(slug, `no list in "${a.stats}" for the statement cards`)).role = 'stats';
   });
+
+  // H3s that can be linked to: the ids Part 3 gives them, every H3 or none.
+  const subIds = new Map(idRows((notes['Subsection anchors'] || '').split('\n').map((l) => l.trim())).map((t) => [t.label, t.id]));
+  if (subIds.size) {
+    const h3s = sections.flatMap((s) => s.blocks.filter((b) => b.t === 'sub'));
+    h3s.forEach((q) => {
+      const id = subIds.get(q.h3) || fail(slug, `no Part 3 anchor for the subsection "${q.h3}"`);
+      if (used.has(id)) fail(slug, `duplicate anchor #${id}`);
+      used.add(q.id = id);
+    });
+    if (h3s.length !== subIds.size) fail(slug, 'Part 3 gives an anchor for a subsection the article does not have');
+  }
 
   // Citations: the numbered references carry the ids (ref-1 …) the markers
   // link to, and every marker names a reference that exists.
@@ -646,7 +666,9 @@ function extract(a) {
   if (a.modified) {
     if (Date.parse(a.modified) <= Date.parse(a.published)) fail(slug, 'modified must be later than published');
     meta.modified = a.modified;
-    meta.modifiedLabel = monthOf(a.modified, 'modified');
+    // (Not shown when it would only repeat the month of publication.)
+    const label = monthOf(a.modified, 'modified');
+    if (label !== meta.publishedLabel) meta.modifiedLabel = label;
   }
 
   // wordCount over what the brief counts (articles.js wordCount); never the
@@ -659,7 +681,7 @@ function extract(a) {
   const sectionText = (s) => [s.h2].concat(...s.blocks.map(textOf));
   const counted = [].concat(
     scope.has('headline') ? [h1.md] : [],
-    scope.has('deck') ? [deck.text] : [],
+    scope.has('deck') ? [deck].concat(deckMore).map((b) => b.text) : [],
     scope.has('body') ? [].concat(...intro.map(textOf), ...sections.filter((s) => s.kind !== 'references').map(sectionText)) : [],
     scope.has('references') ? [].concat(...sections.filter((s) => s.kind === 'references').map(sectionText)) : []);
   const wordCount = counted.reduce((n, t) => n + words(plain(t)), 0);
@@ -671,6 +693,7 @@ function extract(a) {
     description: smart(spec['Meta description']),
     h1: smart(h1.md),
     deck: deck.text,
+    ...(deckMore.length ? { deckMore: deckMore.map((b) => b.text) } : {}),
     meta,
     author,
     toc: toc.length ? { label: tocLabel, items: toc } : null,
@@ -683,7 +706,7 @@ function extract(a) {
   // The listing on /blog/. An essay brought back fills the canonical Featured
   // entry it was listed under (`listing`, that entry's title) rather than
   // adding one of its own.
-  const entry = Object.assign({ id: slug, url, h1: page.h1, deck: page.deck, category: meta.category },
+  const entry = Object.assign({ id: slug, url, h1: page.h1, deck: [page.deck].concat(page.deckMore || []).slice(0, (a.opening || {}).listing || 1).join(' '), category: meta.category },
     meta.type ? { type: meta.type } : {}, meta.labels ? { labels: meta.labels } : {},
     { published: meta.published, publishedLabel: meta.publishedLabel, readTime: meta.readTime },
     meta.modified ? { modified: meta.modified, modifiedLabel: meta.modifiedLabel } : {},
@@ -697,7 +720,7 @@ function extract(a) {
 function serialise(page) {
   const j = (v) => JSON.stringify(v);
   const blockLines = (list, ind) => '[\n' + list.map((b) => ind + '  ' + (b.t === 'sub'
-    ? j({ t: 'sub', h3: b.h3 }).slice(0, -1) + ', "blocks": ' + blockLines(b.blocks, ind + '  ') + '}'
+    ? j({ t: 'sub', h3: b.h3, ...(b.id ? { id: b.id } : {}) }).slice(0, -1) + ', "blocks": ' + blockLines(b.blocks, ind + '  ') + '}'
     : j(b))).join(',\n') + '\n' + ind + ']';
   const lines = [];
   for (const [k, v] of Object.entries(page)) {

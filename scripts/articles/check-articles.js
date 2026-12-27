@@ -293,6 +293,7 @@ async function checkArticle(browser, a) {
       tocLabel: t(tocLabel),
       toc: qa('nav.art-toc li a').map((x) => [x.getAttribute('href'), t(x)]),
       h2s: qa('article.art h2').map((x) => [x.id, t(x)]),
+      h3s: qa('article.art h3[id]').map((x) => [x.id, t(x)]),
       cta: { eyebrow: t(q('.art-cta .close__label')), h2: q('.art-cta h2') && [q('.art-cta h2').id, t(q('.art-cta h2'))], links: qa('.art-cta a').map((x) => [x.getAttribute('href'), t(x).replace(/\s*→$/, '')]) },
       close: q('main section.close:not(.art-cta)') && { label: t(q('main section.close:not(.art-cta) .close__label')),
         text: qa('main section.close:not(.art-cta) .close__text').map(t).join(' '),
@@ -306,6 +307,7 @@ async function checkArticle(browser, a) {
       refs: refsSec ? refsSec.querySelectorAll('ol > li').length : 0,
       refIds: refsSec ? [...refsSec.querySelectorAll('ol > li')].map((li) => li.id || null) : [],
       voices: qa('.art-voice').map((x) => ({ text: t(x), invented: x.matches('.art-voice--invented'), cited: !!x.querySelector('a.art-cite') })),
+      pulls: qa('.art-pull .art-pull__by').map((x) => t(x).replace(/^— /, '')),
       cites: qa('article.art a.art-cite').map((x) => [x.getAttribute('href'), t(x)]),
       words: {
         headline: words(h1),
@@ -331,15 +333,17 @@ async function checkArticle(browser, a) {
   if (!s.order) err(slug, 'header order is not breadcrumb → metadata → H1 → deck → author → TOC → introduction');
   eq('breadcrumb', s.crumbs, [['/blog/', 'Writing']]);
   const metaLine = (art.meta.labels || [art.meta.category, art.meta.type].filter(Boolean)).concat(art.meta.publishedLabel, art.meta.readTime).join(' · ') +
-    (art.meta.modified ? ` · Updated ${art.meta.modifiedLabel}` : '');
+    (art.meta.modifiedLabel ? ` · Updated ${art.meta.modifiedLabel}` : '');
   eq('metadata line', s.meta, metaLine);
-  eq('metadata dates', s.times, [art.meta.published].concat(art.meta.modified ? [art.meta.modified] : []));
+  eq('metadata dates', s.times, [art.meta.published].concat(art.meta.modifiedLabel ? [art.meta.modified] : []));
   eq('author image', s.img, [art.author.image, art.author.alt]);
   eq('author name', s.authorLink, [art.author.href, art.author.name]);
   eq('author lines', s.authorLines, [art.author.credential, art.author.background]);
   eq('TOC label', s.tocLabel, art.toc ? art.toc.label : null);
   eq('TOC', s.toc, art.toc ? art.toc.items.map((it) => ['#' + it.id, it.label]) : []);
   eq('H2 ids', s.h2s, art.sections.map((x) => [x.id, x.h2]));
+  // Subsections that can be linked to (Part 3, Subsection anchors).
+  eq('H3 ids', s.h3s, art.sections.flatMap((x) => x.blocks.filter((b) => b.t === 'sub' && b.id).map((b) => [b.id, b.h3])));
   if (art.cta) {
     // Every link in the band, in order: its actions, and any link inside one
     // of its paragraphs ("… · [Fees and practicalities](/fees-and-practicalities/)").
@@ -355,10 +359,11 @@ async function checkArticle(browser, a) {
     eq('CTA', s.cta.links, []);
   }
   // The booking links the brief itself has (its CTA's, usually one), or the
-  // Writing page close's for an essay.
+  // Writing page close's for an essay, plus any the article's own text gives.
   const bookings = art.cta
     ? (splitParts(fs.readFileSync(path.join(ROOT, a.brief), 'utf8'), slug)['2'].match(/\]\((?:https:\/\/aggelosmouzakitis\.com)?\/contact\/\)/g) || []).length
-    : art.close.actions.filter((it) => it.href === '/contact/').length;
+    : art.close.actions.filter((it) => it.href === '/contact/').length +
+      (JSON.stringify([art.intro, art.sections]).match(/\]\(\/contact\/\)/g) || []).length;
   eq('booking links in the content', s.booking, bookings);
   eq('duplicate ids', s.dupIds, []);
   const tbl = [];
@@ -391,10 +396,13 @@ async function checkArticle(browser, a) {
   // Attributed quotations: every invented one says so in its own words (not
   // only in its styling), and every other one links to the study it is from.
   if (a.voices) {
-    const quotes = art.sections.flatMap((x) => x.blocks.flatMap((b) => (b.t === 'sub' ? b.blocks : [b]))).filter((b) => b.t === 'quote');
+    const quotes = art.sections.flatMap((x) => x.blocks.flatMap((b) => (b.t === 'sub' ? b.blocks : [b]))).filter((b) => b.t === 'quote' && !b.own);
     eq('quotations', [s.voices.length, s.voices.filter((v) => v.invented).length], [quotes.length, quotes.filter((b) => b.invented).length]);
     s.voices.forEach((v) => { if (v.invented !== v.text.endsWith(a.voices.invented) || v.invented === v.cited) err(slug, `quotation mislabelled: ${v.text.slice(0, 80)}`); });
   }
+
+  // The author's own pull quotes: signed, and never set as a participant's.
+  eq('pull quotes', s.pulls, art.sections.flatMap((x) => x.blocks.flatMap((b) => (b.t === 'sub' ? b.blocks : [b]))).filter((b) => b.own).map(() => a.pull));
 
   // Head and structured data.
   eq('title', s.title, art.title);

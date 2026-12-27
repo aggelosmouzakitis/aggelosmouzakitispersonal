@@ -16,12 +16,14 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
   "title": "Men in therapy: a review of the research on what helps",
   "description": "A review of 26 published sources on men in therapy: how many go, whether it works, what help they want and why some leave without saying why.",
   "h1": "Men in therapy: a research review of what they want, what helps and why some leave",
-  "deck": "A man can like his therapist, find the sessions helpful and quietly decide there’s very little point discussing the thing he went to therapy for. How would his therapist ever find out?",
+  "deck": "For years, we’ve been asking why men won’t open up.",
+  "deckMore": ["As a psychotherapist, I’m increasingly interested in a slightly more uncomfortable question. What happens when they do?", "I reviewed 26 published sources on men’s experiences of therapy, including what they expect from their therapists, what they find helpful, what they keep to themselves and why some decide to leave.", "One possibility particularly interests me. A man can like his therapist, benefit from the sessions and quietly give up on discussing the very thing he went to therapy for."],
   "meta": {
     "category": "Research review",
     "published": "2026-12-27T18:48:00+00:00",
     "publishedLabel": "December 2026",
-    "readTime": "22 min read"
+    "readTime": "22 min read",
+    "modified": "2026-12-27T22:28:00+00:00"
   },
   "author": {
     "name": "Aggelos Mouzakitis",
@@ -38,6 +40,9 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     "items": [{
       "label": "Men in therapy at a glance",
       "id": "key-findings"
+    }, {
+      "label": "Ireland has helped 10,000 men reach out. What happens next?",
+      "id": "ireland-men-counselling"
     }, {
       "label": "How many men go to therapy?",
       "id": "statistics"
@@ -63,6 +68,12 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "label": "What I’d change about the way we ask for feedback",
       "id": "what-needs-to-change"
     }, {
+      "label": "Can you give up on therapy without actually leaving?",
+      "id": "giving-up-without-leaving"
+    }, {
+      "label": "What I think therapists owe men",
+      "id": "what-therapists-owe-men"
+    }, {
       "label": "How I reviewed the evidence",
       "id": "methodology"
     }, {
@@ -72,10 +83,10 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
   },
   "intro": [{
     "t": "p",
-    "text": "**This is a review of existing research.** It brings together 26 published sources, including surveys, interview studies and reviews that combine the results of many studies. I didn’t collect any of the data myself. The figures and the participants’ words come from the studies cited beside them, and the interpretation is mine."
+    "text": "**This is a review of existing research.** The sources include surveys, interview studies and reviews that combine the results of many studies. I didn’t collect any of the data myself. The figures and the participants’ words come from the studies cited beside them, and the interpretation is mine."
   }, {
     "t": "p",
-    "text": "I also looked at who gets included in psychotherapy trials, and at what happens when researchers combine the results of those trials. I’m particularly interested in men whose work has a lot to do with how they feel about themselves."
+    "text": "I also looked at who gets included in psychotherapy trials, and at what happens when researchers combine the results of those trials. I’m most interested in men whose work has a lot to do with how they feel about themselves."
   }, {
     "t": "fig",
     "id": "sources",
@@ -101,11 +112,39 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     "id": "key-findings",
     "blocks": [{
       "t": "ul",
-      "items": ["**73%** of UK men who’d tried therapy said it helped. The figure for women was the same. [[1]](#ref-1)", "**52%** of men who wanted treatment expected to feel embarrassed or ashamed about going. So did 53% of those who didn’t want it. [[2]](#ref-2)", "**64 of 92** men, at the very least, wanted both practical skills and help expressing their feelings. [[3]](#ref-3)", "**855** of 1,907 Australian men had at some point left therapy early without discussing it with their therapist. [[4]](#ref-4)"],
+      "items": ["**855** of 1,907 Australian men surveyed had at some point stopped attending therapy prematurely without discussing the decision with their therapist. They volunteered for an online survey, so this isn’t a national estimate. [[4]](#ref-4)", "**54.9%** of the 855 men who left without discussing it gave a lack of connection or mutual understanding as their main reason. [[4]](#ref-4)", "**73%** of men in a UK survey who’d tried therapy found it helpful. The figure for women was identical. [[1]](#ref-1)", "**64 of 92** male outpatients in a Canadian study, at the very least, wanted both practical coping skills and help expressing their emotions. That minimum is my calculation from the published totals. [[3]](#ref-3)", "**52%** of men who wanted treatment expected to feel embarrassed or ashamed about going, compared with 53% of those who didn’t want it. This was a separate survey of 778 men with a mental health concern. [[2]](#ref-2)"],
       "role": "stats"
     }, {
       "t": "p",
-      "text": "What I’d most like to know is how often a man reaches a similar conclusion about [one particular subject, such as his job](#work-and-identity), and carries on coming every week. I couldn’t find a reliable estimate for that."
+      "text": "I find it difficult to reconcile some of these findings with the way we usually talk about men and therapy."
+    }, {
+      "t": "p",
+      "text": "We’re quite comfortable asking whether men are willing to be vulnerable. I’m less convinced we’ve spent enough time asking what happens when they’re vulnerable with someone who misunderstands them."
+    }]
+  }, {
+    "h2": "Ireland has helped 10,000 men reach out. What happens next?",
+    "id": "ireland-men-counselling",
+    "blocks": [{
+      "t": "p",
+      "text": "In November 2026, Ireland’s Minister for Mental Health announced that more than 10,000 men had engaged with the government’s free counselling initiative since September 2025."
+    }, {
+      "t": "p",
+      "text": "More than 31,000 counselling appointments had been offered. An additional €500,000 had been secured for 2027, bringing total investment across 2025–2027 to €6.5 million."
+    }, {
+      "t": "p",
+      "text": "I’m delighted to see money being spent on making therapy more accessible to men. I work as a psychotherapist in Ireland. I’d like to see considerably more of it."
+    }, {
+      "t": "p",
+      "text": "I’m also interested in what we ask those men once they’re there."
+    }, {
+      "t": "ul",
+      "items": ["Did they understand what their therapist was trying to do?", "Did they feel comfortable disagreeing with them?", "If they stopped attending, did their therapist know why?", "And if they’re still attending, are they still talking about the thing that made them book the first appointment?"]
+    }, {
+      "t": "p",
+      "text": "These are some of the questions I think deserve considerably more attention as Ireland expands counselling services for men. They’re also questions I’d like those of us working in private practice to get better at asking."
+    }, {
+      "t": "p",
+      "text": "Source for the Irish figures: [10,000 men avail of Minister Butler’s Free Counselling Initiative](https://www.gov.ie/en/department-of-health/press-releases/10000-men-avail-of-minister-butlers-free-counselling-initiative/), Department of Health, 19 November 2026. The announcement is policy context. It isn’t one of the 26 sources I reviewed, and none of the studies here looked at the men using this initiative."
     }]
   }, {
     "h2": "How many men go to therapy?",
@@ -116,6 +155,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "Men and women in therapy compared",
+      "id": "men-and-women-compared",
       "blocks": [{
         "t": "table",
         "head": ["What the survey measured", "Men", "Women"],
@@ -138,6 +178,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "What issues do men bring to therapy?",
+      "id": "issues-men-bring",
       "blocks": [{
         "t": "p",
         "text": "Anxiety was the most common reason for first seeking help in a survey of 2,009 Australian men who’d used mental health services. It featured particularly strongly among younger men. Older men were more likely than younger men to mention difficulties involving family, relationships or work. [[8]](#ref-8)"
@@ -187,6 +228,11 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "p",
       "text": "I think someone considering spending €150 a week is entitled to a specific answer. [What happens in a first session](/considering-therapy/) is something we can explain even when we have very little idea how long the work will take."
+    }, {
+      "t": "quote",
+      "text": "“Why won’t men talk?” is a very comfortable question for a therapist to ask. “What did I say the last time he tried?” is considerably less comfortable. — Aggelos Mouzakitis, psychotherapist and author of this review",
+      "by": 151,
+      "own": true
     }]
   }, {
     "h2": "Does therapy work for men?",
@@ -199,10 +245,11 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "text": "A review covering 409 trials of CBT for depression found that, in comparisons with usual care or a waiting list, people receiving CBT improved more on average. A separate analysis went back to the individual results of 1,766 patients across 14 randomised trials comparing CBT with antidepressants. The researchers found no evidence that gender predicted who improved more or who did better with one treatment over the other. [[10]](#ref-10) [[11]](#ref-11)"
     }, {
       "t": "p",
-      "text": "That’s a much narrower claim than saying every kind of therapy works equally well for everyone. It’s also a different question from whether somebody liked their therapist."
+      "text": "That’s a much narrower claim than saying every kind of therapy works equally well for everyone. It’s also a different question from whether somebody liked their therapist, or told a survey that therapy had helped."
     }, {
       "t": "sub",
       "h3": "Was therapy designed for women?",
+      "id": "was-therapy-designed-for-women",
       "blocks": [{
         "t": "p",
         "text": "There’s a legitimate concern about how well men are represented in the research. James Knox and colleagues examined 110 reports of randomised trials of psychotherapy or lifestyle interventions for depression. Men accounted for **26% of the 24,397 participants**. Even among the 90 studies open to both men and women, men made up 31%. [[12]](#ref-12)"
@@ -246,6 +293,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "How many wanted both practical help and emotional work?",
+      "id": "practical-and-emotional-help",
       "blocks": [{
         "t": "p",
         "text": "There were 92 men in the study. If 79 wanted help expressing their feelings, that leaves at most 13 other men. Even if all 13 wanted practical coping skills, at least 64 of the 77 who wanted those skills also wanted help expressing their feelings."
@@ -287,6 +335,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "When the counsellor is the one trying to fix things",
+      "id": "when-counsellors-give-advice",
       "blocks": [{
         "t": "p",
         "text": "Rebecca Feo and Amanda LeCouteur studied actual conversations on an Australian men’s relationship counselling helpline. The callers often got on with telling the story of what had gone wrong. The counsellors repeatedly moved towards offering advice and information, even when the men hadn’t asked for either. [[13]](#ref-13)"
@@ -322,12 +371,13 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "How much does industry experience matter?",
+      "id": "industry-experience",
       "blocks": [{
         "t": "p",
-        "text": "In the 2026 Founder Mental Health Survey, 37 founders answered a question about what had stopped them seeking mental health support. Twenty-three selected lack of time, 14 selected cost and 11 said they couldn’t find someone who understood founders. Three selected concerns about stigma or how investors or employees might react. People could choose several reasons. [[15]](#ref-15)"
+        "text": "In the 2026 Founder Mental Health Survey, 37 founders answered a question about what had stopped them seeking mental health support. Twenty-three selected lack of time, 14 selected cost, 14 hadn’t known where to start and 13 hadn’t thought their problems were serious enough. Eleven couldn’t find someone who understood founders. Three selected concerns about stigma or how investors or employees might react. People could choose several reasons. [[15]](#ref-15)"
       }, {
         "t": "p",
-        "text": "Those are small numbers from a self-selected survey that included men and women. They tell us that finding someone familiar with the work mattered to some founders. They tell us very little about whether a former founder would have been any good as their therapist."
+        "text": "Those are small numbers from a self-selected survey that included men and women. They tell us that finding someone who understood founders mattered to some of them. They tell us very little about whether a former founder would have been any good as their therapist."
       }, {
         "t": "p",
         "text": "In a separate study of music industry professionals, one participant explained what they appreciated about seeing a counsellor familiar with the industry."
@@ -351,6 +401,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "What if the thing you want to change is also what makes you good at your job?",
+      "id": "good-at-your-job",
       "blocks": [{
         "t": "p",
         "text": "Imagine a freelance designer who wants to stop agreeing to impossible deadlines. He knows exactly how he became the first person three agencies call when a project goes wrong. Imagine a consultant, too, who’d like to feel less anxious about where the next contract is coming from. He suspects he’d turn down quite a bit of work if he did."
@@ -386,6 +437,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "When two people have had a perfectly good session",
+      "id": "a-perfectly-good-session",
       "blocks": [{
         "t": "p",
         "text": "Imagine a product manager who’s been preparing to start his own company for three years. He’s good at explaining what he’d like to build, and the therapist asks intelligent questions about it. At one point he opens his laptop to show her how he’s divided up the market."
@@ -402,6 +454,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "What do men dislike about therapy?",
+      "id": "what-men-dislike",
       "blocks": [{
         "t": "p",
         "text": "In interviews with 18 men who’d left therapy early, the main complaints concerned their relationship with the therapist, the way the therapist worked and how difficult it had been to build trust. Those men were selected precisely because they’d left, which makes them a useful group to ask about what can go wrong and a poor guide to what every man will dislike. [[20]](#ref-20)"
@@ -428,6 +481,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "Reasons for leaving among the 855 men who stopped without discussing it",
+      "id": "reasons-for-leaving",
       "blocks": [{
         "t": "table",
         "head": ["Main reason reported", "Men", "Share of the 855"],
@@ -447,7 +501,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
         "text": "The men in [Seidler and colleagues’ 2021 study](https://doi.org/10.1177/15579883211014776) volunteered for an online survey. There was no comparison group of women. The first category covers many kinds of misunderstanding, with no separate figure for work. [[4]](#ref-4)"
       }, {
         "t": "p",
-        "text": "An Australian study by Minjoo Kwon and colleagues asked men who’d used mental health services more broadly what had put them off. Two of them put it like this. [[23]](#ref-23)"
+        "text": "An Australian survey by Minjoo Kwon and colleagues asked 73 men who’d used mental health services more broadly about their experiences. Two of them described what had put them off. [[23]](#ref-23)"
       }, {
         "t": "quote",
         "text": "“Psychiatrist and social workers went by my ‘notes’ and seemed to have made up their minds without any input from me.” — Participant 10, Kwon and colleagues [[23]](#ref-23)",
@@ -466,6 +520,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "When the reason someone gives you is true",
+      "id": "when-the-reason-is-true",
       "blocks": [{
         "t": "p",
         "text": "Imagine a founder who’s spent six weeks wondering whether he’s getting much out of therapy. He likes his therapist. He’d love to hear a bit more of what the man thinks."
@@ -488,7 +543,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     "id": "what-needs-to-change",
     "blocks": [{
       "t": "p",
-      "text": "In the same Australian study, some men wanted the professional to take the initiative in addressing problems with their care. One participant explained why he’d left. Another had a suggestion about who should do the asking. [[23]](#ref-23)"
+      "text": "In Kwon and colleagues’ survey of Australian men who’d used mental health services, some wanted the professional to take the initiative in addressing problems with their care. One participant explained why he’d left. Another had a suggestion about who should do the asking. [[23]](#ref-23)"
     }, {
       "t": "quote",
       "text": "“I ended it because people were no longer responding to my needs or listening to me…” — Participant 1, Kwon and colleagues [[23]](#ref-23)",
@@ -512,6 +567,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "Explain what each of us is going to contribute",
+      "id": "explaining-the-work",
       "blocks": [{
         "t": "p",
         "text": "If you’ve come to see me because you spend all weekend replaying critical feedback from your manager, I should be able to explain why I’m asking about a ten-minute conversation you had with him on Friday, what I’m listening for and what we might learn from going through it together."
@@ -522,6 +578,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "Ask about a particular moment, with time left to change it",
+      "id": "asking-about-a-moment",
       "blocks": [{
         "t": "p",
         "text": "I’d ask about something that actually happened between us while there’s still time to revisit it."
@@ -539,6 +596,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     }, {
       "t": "sub",
       "h3": "Make the first correction count",
+      "id": "first-correction",
       "blocks": [{
         "t": "p",
         "text": "If I’ve misunderstood your job, a useful apology will get us through the next two minutes. Whether I’ve remembered the correction next Tuesday will probably tell you more about the value of making another one."
@@ -552,26 +610,66 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
         "t": "p",
         "text": "If you’re still deciding whether to stay, I’ve written about [what to ask when therapy isn’t working](/therapy-not-working/)."
       }]
+    }]
+  }, {
+    "h2": "Can you give up on therapy without actually leaving?",
+    "id": "giving-up-without-leaving",
+    "blocks": [{
+      "t": "p",
+      "text": "A man can give up on the conversation he went to therapy for without missing a single appointment."
     }, {
-      "t": "sub",
-      "h3": "The question I’d most like to put to men who are still going",
-      "blocks": [{
-        "t": "p",
-        "text": "A study that recruits people who’ve left therapy is going to miss the man who’s still paying, still getting something out of the sessions and has quietly revised his opinion about what he can use them for."
-      }, {
-        "t": "p",
-        "text": "Perhaps he’s sleeping through the night again. Perhaps he’s getting on much better with his son. Perhaps he’s decided he’ll have to live with the fact that he chose those eight names on the spreadsheet."
-      }, {
-        "t": "p",
-        "text": "There are plenty of good reasons a subject might disappear from therapy. It might be resolved. Something more urgent might have happened. He might want to keep it private. Those possibilities are precisely why I’d want to ask."
-      }, {
-        "t": "p",
-        "text": "**“Is there anything you came here hoping to talk about that you’ve since decided there’s very little point trying to explain to me?”**",
-        "role": "key"
-      }, {
-        "t": "p",
-        "text": "If the answer is yes, I’d like to know what happened the last time he tried."
-      }]
+      "t": "p",
+      "text": "He might still like his therapist. He might be sleeping better, arguing less with his partner and finding the sessions genuinely useful."
+    }, {
+      "t": "p",
+      "text": "He’s simply reached the conclusion that there’s very little point trying to explain one particular thing to this particular person."
+    }, {
+      "t": "p",
+      "text": "If you asked him whether therapy was helping, he might quite honestly say yes."
+    }, {
+      "t": "p",
+      "text": "If you asked his therapist, you might get the same answer."
+    }, {
+      "t": "p",
+      "text": "I’m interested in what both of those answers could be missing."
+    }, {
+      "t": "p",
+      "text": "Take the engineering manager I asked you to imagine earlier. Perhaps he’s sleeping through the night again. Perhaps he’s getting on much better with his son. Perhaps he’s decided he’ll have to live with the fact that he chose [those eight names on the spreadsheet](#work-and-identity)."
+    }, {
+      "t": "p",
+      "text": "A study that recruits people who’ve left therapy is going to miss him. I couldn’t find a reliable estimate of how often this happens. It’s one of the questions I’d most like to see investigated, and I’ve set out [how I’d test it](#testing-the-question) further down."
+    }, {
+      "t": "p",
+      "text": "There are plenty of good reasons a subject might disappear from therapy. It might be resolved. Something more urgent might have happened. He might want to keep it private. Those possibilities are precisely why I’d want to ask."
+    }, {
+      "t": "p",
+      "text": "**“Is there anything you came here hoping to talk about that you’ve since decided there’s very little point trying to explain to me?”**",
+      "role": "key"
+    }, {
+      "t": "p",
+      "text": "If the answer is yes, I’d like to know what happened the last time he tried."
+    }]
+  }, {
+    "h2": "What I think therapists owe men",
+    "id": "what-therapists-owe-men",
+    "blocks": [{
+      "t": "p",
+      "text": "We’ve spent years telling men that asking for help takes courage. I agree."
+    }, {
+      "t": "p",
+      "text": "But if a man has found a therapist, booked an appointment, paid for it, turned up and explained something he’s spent years keeping to himself, I think he’s done a fairly substantial amount of the work we’ve been asking him to do."
+    }, {
+      "t": "p",
+      "text": "He’s also entitled to expect something from the person he’s paying."
+    }, {
+      "t": "p",
+      "text": "An explanation of how they intend to help. Some indication that they’ve understood what he’s asking for. A willingness to reconsider their approach when he tells them something isn’t working."
+    }, {
+      "t": "p",
+      "text": "And, occasionally, the ability to hear that they’ve got something completely wrong without turning his objection into another interesting thing to analyse about him."
+    }, {
+      "t": "p",
+      "text": "I think we could spend a little more time talking about that side of the relationship."
     }]
   }, {
     "h2": "How I reviewed the evidence",
@@ -581,7 +679,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "text": "This is a **narrative review**, a form of secondary research. It combines published surveys and interviews with meta-research, systematic reviews and meta-analyses, and adds no new data. The survey responses and interviews belong to the cited studies. I didn’t recruit or interview a new group of men for this page."
     }, {
       "t": "ul",
-      "items": ["**Surveys** tell us how people in a particular sample answered questions about attending therapy, what they wanted and why they left.", "**Interviews and recorded conversations** help explain what people meant by their answers. A memorable account can’t establish how common an experience is.", "**Meta-research** examines how research itself is conducted. The review of who was recruited into depression trials and whose results were reported separately is an example.", "**Systematic reviews and meta-analyses** bring together evidence from multiple studies. I used them to examine treatment outcomes, preparation for therapy, feedback and how misunderstandings get resolved."]
+      "items": ["**Surveys** tell us how people in a particular sample answered questions about attending therapy, what they wanted and why they left. They can’t show what caused what.", "**Interviews and recorded conversations** help explain what people meant by their answers. A memorable account can’t establish how common an experience is.", "**Meta-research** examines how research itself is conducted. The review of who was recruited into depression trials and whose results were reported separately is an example.", "**Systematic reviews and meta-analyses** bring together evidence from multiple studies. I used them to examine treatment outcomes, preparation for therapy, feedback and how misunderstandings get resolved."]
     }, {
       "t": "p",
       "text": "I reviewed English-language sources available by 27 December 2026 through web searches of PubMed and PubMed Central records, journal and university websites, and public reports from professional bodies and national statistics agencies. Searches combined terms for men, counselling and psychotherapy with terms including *treatment preferences*, *help-seeking*, *non-disclosure*, *dropout*, *therapeutic alliance*, *work* and *treatment outcomes*. I prioritised studies that asked clients directly, reported who answered and made the relevant question or result available. I also looked for evidence that challenged the idea that men prefer advice or benefit less from therapy."
@@ -592,8 +690,12 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "t": "p",
       "text": "I work mainly with men, many of them in technology and business. That influenced the examples I chose."
     }, {
+      "t": "p",
+      "text": "If you’ve found a mistake, or you’d like to ask about a source or a finding, you can reach me through the [contact page](/contact/). There’s more about my training and background on the [about page](/about/)."
+    }, {
       "t": "sub",
       "h3": "How I’d test the unanswered question",
+      "id": "testing-the-question",
       "blocks": [{
         "t": "p",
         "text": "I’d ask clients privately at the start of therapy which problems they hoped to discuss. A few sessions later I’d show them their own list and ask which problems still mattered, which they’d brought up and what had happened to the ones they’d stopped mentioning. I’d ask those questions before asking about satisfaction with the therapist."
@@ -608,7 +710,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     "kind": "references",
     "blocks": [{
       "t": "ol",
-      "items": ["British Association for Counselling and Psychotherapy and YouGov (2025). [Men’s attitudes to therapy and how they differ from women’s](https://www.bacp.co.uk/news/news-from-bacp/2025/9-june-men-s-attitudes-to-therapy-and-how-they-differ-to-women-s/). UK Public Perceptions Survey, including the breakdown among people who’d attended.", "Seidler et al. (2020). [What gets in the way? Men’s perspectives of barriers to mental health services](https://doi.org/10.1177/0020764019886336). *International Journal of Social Psychiatry*, Table 1. The two columns used here are the groups who did and didn’t want treatment.", "Kealy et al. (2021). [Challenging assumptions about what men want](https://doi.org/10.1037/pro0000321). *Professional Psychology: Research and Practice*, Table 1. The calculation uses the counts in the agreement column and the full sample of 92.", "Seidler et al. (2021). [Men’s dropout from mental health services](https://pmc.ncbi.nlm.nih.gov/articles/PMC8165839/). *American Journal of Men’s Health*. See the definition of dropout and the results for previous experiences of treatment.", "Briones and Villarroel (2026). [Mental health treatment among adults in the United States, 2024](https://www.cdc.gov/nchs/products/databriefs/db564.htm). US National Center for Health Statistics, Data Brief 564, Figure 1. Counselling or therapy is reported separately from medication.", "British Association for Counselling and Psychotherapy and YouGov (2026). [UK Public Perceptions Survey](https://www.bacp.co.uk/about-us/about-bacp/bacp-public-perceptions-survey/). See “Experiences and attitudes around counselling”.", "Irish Association for Counselling and Psychotherapy and Ipsos B&A (2025). [Counselling, psychotherapy and mental wellbeing](https://iacp.ie/uploads/ed/Policies%20and%20Resources/IACP%20General%20Public%20Report%202025.pdf#page=32). Question 8e, slide 54. The totals combine 46% and 28% for men, and 58% and 24% for women.", "Seidler et al. (2022). [Australian men’s initial pathways into mental health services](https://pubmed.ncbi.nlm.nih.gov/34328689/). *Health Promotion Journal of Australia*.", "Millar (2003). [Men’s experience of considering counselling](https://doi.org/10.1080/14733140312331384588). *Counselling and Psychotherapy Research*. Written questionnaires and follow-up interviews.", "Cuijpers et al. (2023). [Cognitive behaviour therapy for depression compared with control conditions and other treatments](https://doi.org/10.1002/wps.21069). *World Psychiatry*. Meta-analysis of 409 trials across several kinds of comparison.", "Cuijpers et al. (2014). [Gender as a predictor and moderator of treatment outcome for adult depression](https://pubmed.ncbi.nlm.nih.gov/25407584/). *Depression and Anxiety*. Individual patient data from 14 randomised trials.", "Knox et al. (published online 2022). [Male involvement in randomised trials testing psychotherapy or behavioural interventions for depression](https://pmc.ncbi.nlm.nih.gov/articles/PMC9735062/). *Current Psychology*. See Table 2 and research questions 1 and 6.", "Feo and LeCouteur (2013). [“I just want to talk”](https://doi.org/10.1080/08164649.2012.759310). *Australian Feminist Studies*. Analysis of conversations on a men’s telephone counselling service.", "Seidler et al. (2018). [Men in and out of treatment for depression](https://doi.org/10.1111/ap.12331). *Australian Psychologist*. Interviews with 20 men.", "[Founder Mental Health Survey, US results (2026)](https://www.foundermental.health/us/2026/results). Section 11, “What got in the way?” Multi-select question, 37 respondents. The online report can change as responses are added.", "Jepson et al. (2025). [Exploring the mental health challenges of music industry professionals](https://doi.org/10.1177/20592043251394824). *Music & Science*. Interviews and focus groups. The quotation is on page 10, in the discussion of industry-specific counselling.", "Hebert et al. (2014). [Positive beliefs about worry](https://doi.org/10.1016/j.paid.2013.08.009). *Personality and Individual Differences*. Evaluation of the Why Worry-II questionnaire.", "Blanchard and Farber (2016). [Lying in psychotherapy](https://doi.org/10.1080/09515070.2015.1085365). *Counselling Psychology Quarterly*. Online survey of 547 adult psychotherapy clients.", "DePaulo (2019). [The many things people lie to therapists about](https://www.psychologytoday.com/us/blog/living-single/201905/the-many-things-people-lie-to-therapists-about). *Psychology Today*. Secondary account of the item-level percentages for the same 547 clients in source 18.", "Springer and Bedi (2021). [Why do men drop out of counselling or psychotherapy?](https://doi.org/10.1037/men0000350). *Psychology of Men & Masculinities*. Interviews with 18 men in the US and Canada.", "Levitt and Morrill (2023). [Silences in psychotherapy](https://pubmed.ncbi.nlm.nih.gov/37023283/). *Psychotherapy*. Review of 33 quantitative and qualitative studies.", "Westmacott et al. (2010). [Client and therapist views of why psychotherapy ends](https://pmc.ncbi.nlm.nih.gov/articles/PMC2924572/). *Psychotherapy Research*. Parallel accounts from clients and therapists.", "Kwon, Lawn and Kaine (2023). [Understanding men’s engagement and disengagement when seeking support for mental health](https://pmc.ncbi.nlm.nih.gov/articles/PMC9996733/). *American Journal of Men’s Health*. Quotation from participant 1, question 19.", "Swift, Penix and Li (2023). [A meta-analysis of the effects of role induction in psychotherapy](https://pubmed.ncbi.nlm.nih.gov/36913268/). *Psychotherapy*.", "de Jong et al. (2021). [Using progress feedback to improve outcomes and reduce dropout](https://pubmed.ncbi.nlm.nih.gov/33721605/). *Clinical Psychology Review*. Multilevel meta-analysis of 58 studies.", "Margetts, Elahi and Bowe (2026). [A systematic review and thematic synthesis of experiences of alliance ruptures within psychotherapy](https://doi.org/10.1111/bjc.70079). *British Journal of Clinical Psychology*. See the findings on acknowledgement, dialogue and collaboration."],
+      "items": ["British Association for Counselling and Psychotherapy and YouGov (2025). [Men’s attitudes to therapy and how they differ from women’s](https://www.bacp.co.uk/news/news-from-bacp/2025/9-june-men-s-attitudes-to-therapy-and-how-they-differ-to-women-s/). UK Public Perceptions Survey, including the breakdown among people who’d attended.", "Seidler et al. (2020). [What gets in the way? Men’s perspectives of barriers to mental health services](https://doi.org/10.1177/0020764019886336). *International Journal of Social Psychiatry*, Table 1. The two columns used here are the groups who did and didn’t want treatment.", "Kealy et al. (2021). [Challenging assumptions about what men want](https://doi.org/10.1037/pro0000321). *Professional Psychology: Research and Practice*, Table 1. The calculation uses the counts in the agreement column and the full sample of 92.", "Seidler et al. (2021). [Men’s dropout from mental health services](https://pmc.ncbi.nlm.nih.gov/articles/PMC8165839/). *American Journal of Men’s Health*. See the definition of dropout and the results for previous experiences of treatment.", "Briones and Villarroel (2026). [Mental health treatment among adults: United States, 2024](https://www.cdc.gov/nchs/products/databriefs/db564.htm). US National Center for Health Statistics, Data Brief 564, Figure 1. Counselling or therapy is reported separately from medication.", "British Association for Counselling and Psychotherapy and YouGov (2026). [UK Public Perceptions Survey](https://www.bacp.co.uk/about-us/about-bacp/bacp-public-perceptions-survey/). See “Experiences and attitudes around counselling”.", "Irish Association for Counselling and Psychotherapy and Ipsos B&A (2025). [Counselling, psychotherapy and mental wellbeing](https://iacp.ie/uploads/ed/Policies%20and%20Resources/IACP%20General%20Public%20Report%202025.pdf#page=32). Question 8e, slide 54. The totals combine 46% and 28% for men, and 58% and 24% for women.", "Seidler et al. (2022). [Australian men’s initial pathways into mental health services](https://pubmed.ncbi.nlm.nih.gov/34328689/). *Health Promotion Journal of Australia*.", "Millar (2003). [Men’s experience of considering counselling](https://doi.org/10.1080/14733140312331384588). *Counselling and Psychotherapy Research*. Written questionnaires and follow-up interviews.", "Cuijpers et al. (2023). [Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression](https://doi.org/10.1002/wps.21069). *World Psychiatry*. Meta-analysis of 409 trials across several kinds of comparison.", "Cuijpers et al. (2014). [Gender as predictor and moderator of outcome in cognitive behavior therapy and pharmacotherapy for adult depression](https://pubmed.ncbi.nlm.nih.gov/25407584/). *Depression and Anxiety*. Individual patient data from 14 randomised trials.", "Knox et al. (published online 2022). [Male involvement in randomised trials testing psychotherapy or behavioural interventions for depression](https://pmc.ncbi.nlm.nih.gov/articles/PMC9735062/). *Current Psychology*. See Table 2 and research questions 1 and 6.", "Feo and LeCouteur (2013). [“I just want to talk”](https://doi.org/10.1080/08164649.2012.759310). *Australian Feminist Studies*. Analysis of conversations on a men’s telephone counselling service.", "Seidler et al. (2018). [Men in and out of treatment for depression](https://doi.org/10.1111/ap.12331). *Australian Psychologist*. Interviews with 20 men.", "[Founder Mental Health Survey, US results (2026)](https://www.foundermental.health/us/2026/results). Section 11, “What got in the way?” Multi-select question, 37 respondents. The online report can change as responses are added.", "Jepson et al. (2025). [Exploring the mental health challenges of music industry professionals](https://doi.org/10.1177/20592043251394824). *Music & Science*. Interviews and focus groups. The quotation is on page 10, in the discussion of industry-specific counselling.", "Hebert et al. (2014). [Positive beliefs about worry](https://doi.org/10.1016/j.paid.2013.08.009). *Personality and Individual Differences*. Evaluation of the Why Worry-II questionnaire.", "Blanchard and Farber (2016). [Lying in psychotherapy](https://doi.org/10.1080/09515070.2015.1085365). *Counselling Psychology Quarterly*. Online survey of 547 adult psychotherapy clients.", "DePaulo (2019). [The many things people lie to therapists about](https://www.psychologytoday.com/us/blog/living-single/201905/the-many-things-people-lie-to-therapists-about). *Psychology Today*. Secondary account of the item-level percentages for the same 547 clients in source 18.", "Springer and Bedi (2021). [Why do men drop out of counseling/psychotherapy?](https://doi.org/10.1037/men0000350). *Psychology of Men & Masculinities*. Interviews with 18 men in the US and Canada.", "Levitt and Morrill (2023). [Silences in psychotherapy](https://pubmed.ncbi.nlm.nih.gov/37023283/). *Psychotherapy*. Review of 33 quantitative and qualitative studies.", "Westmacott et al. (2010). [Client and therapist views of contextual factors related to termination from psychotherapy](https://pmc.ncbi.nlm.nih.gov/articles/PMC2924572/). *Psychotherapy Research*. Parallel accounts from clients and therapists.", "Kwon, Lawn and Kaine (2023). [Understanding men’s engagement and disengagement when seeking support for mental health](https://pmc.ncbi.nlm.nih.gov/articles/PMC9996733/). *American Journal of Men’s Health*. Online survey including 73 men. The quotations are from participants 10 and 13 (question 17), 1 (question 19) and 12 (question 31).", "Swift, Penix and Li (2023). [A meta-analysis of the effects of role induction in psychotherapy](https://pubmed.ncbi.nlm.nih.gov/36913268/). *Psychotherapy*.", "de Jong et al. (2021). [Using progress feedback to improve outcomes and reduce dropout](https://pubmed.ncbi.nlm.nih.gov/33721605/). *Clinical Psychology Review*. Multilevel meta-analysis of 58 studies.", "Margetts, Elahi and Bowe (2026). [A systematic review and thematic synthesis of qualitative literature on the experiences of alliance ruptures within psychotherapy](https://doi.org/10.1111/bjc.70079). *British Journal of Clinical Psychology*. See the findings on acknowledgement, dialogue and collaboration."],
       "cites": true
     }]
   }],
@@ -623,5 +725,5 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "href": "/contact/"
     }]
   },
-  "wordCount": 4589
+  "wordCount": 5305
 };

@@ -11,11 +11,12 @@ window.SITE_ARTICLES = [{
   "id": "men-in-therapy",
   "url": "/men-in-therapy/",
   "h1": "Men in therapy: a research review of what they want, what helps and why some leave",
-  "deck": "A man can like his therapist, find the sessions helpful and quietly decide there’s very little point discussing the thing he went to therapy for. How would his therapist ever find out?",
+  "deck": "For years, we’ve been asking why men won’t open up. As a psychotherapist, I’m increasingly interested in a slightly more uncomfortable question. What happens when they do?",
   "category": "Research review",
   "published": "2026-12-27T18:48:00+00:00",
   "publishedLabel": "December 2026",
   "readTime": "22 min read",
+  "modified": "2026-12-27T22:28:00+00:00",
   "related": {
     "label": "Therapy for Men",
     "href": "/therapy-for-men/"
