@@ -13,9 +13,9 @@ window.SITE_ARTICLE_PAGES = window.SITE_ARTICLE_PAGES || {};
 window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
   "id": "men-in-therapy",
   "url": "/men-in-therapy/",
-  "title": "Men in therapy: what they want, what helps and why some leave",
+  "title": "Men in therapy: research on what helps and why some leave",
   "description": "How many men go to therapy? Does it work? What surveys, interviews and reviews tell us about the help men want and the reasons some leave without saying why.",
-  "h1": "Men in therapy: what they want, what helps and why some leave",
+  "h1": "Men in therapy: a research review of what they want, what helps and why some leave",
   "deck": "A man can like his therapist, find the sessions helpful and quietly decide there’s very little point discussing the thing he went to therapy for. How would his therapist ever find out?",
   "meta": {
     "category": "Research",
@@ -620,5 +620,5 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "href": "/contact/"
     }]
   },
-  "wordCount": 4532
+  "wordCount": 4536
 };

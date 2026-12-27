@@ -13,9 +13,9 @@ window.SITE_ARTICLE_PAGES = window.SITE_ARTICLE_PAGES || {};
 window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
   "id": "men-in-therapy",
   "url": "/men-in-therapy/",
-  "title": "Men in therapy: what they want, what helps and why some leave",
+  "title": "Men in therapy: research on what helps and why some leave",
   "description": "How many men go to therapy? Does it work? What surveys, interviews and reviews tell us about the help men want and the reasons some leave without saying why.",
-  "h1": "Men in therapy: what they want, what helps and why some leave",
+  "h1": "Men in therapy: a research review of what they want, what helps and why some leave",
   "deck": "A man can like his therapist, find the sessions helpful and quietly decide there’s very little point discussing the thing he went to therapy for. How would his therapist ever find out?",
   "meta": {"category":"Research","published":"2026-12-27T18:48:00+00:00","publishedLabel":"December 2026","readTime":"22 min read"},
   "author": {"name":"Aggelos Mouzakitis","href":"/about/","image":"/img/aggelos-about.webp","width":840,"height":1050,"alt":"Aggelos Mouzakitis, psychotherapist and author","credential":"BACP-registered psychotherapist · MSc Integrative Counselling & Psychotherapy","background":"18+ years in tech, product and growth"},
@@ -194,5 +194,5 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
   ],
   "cta": null,
   "close": {"label":"Contact","heading":"Let’s talk.","text":"If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch.","note":"30 minutes · Confidential · No obligation to continue","actions":[{"label":"Book a free chat","href":"/contact/"}]},
-  "wordCount": 4532
+  "wordCount": 4536
 };

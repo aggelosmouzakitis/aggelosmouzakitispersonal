@@ -84,6 +84,24 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .on-dark .tlink{color:var(--bone)}
 .on-dark .tlink:hover{color:var(--sage)}
 
+/* The bar above the header (ResearchBar): one link, on sage. Its button is
+   forest, so green stays with the call to action. */
+.rbar{background:var(--sage-bg);color:var(--heading);font-family:var(--font-body)}
+.rbar__in{display:flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding-block:9px}
+.rbar__mark{flex:none;width:24px;height:20px;fill:var(--forest)}
+.rbar__mark .is-on{fill:var(--green)}
+.rbar__text{font-size:15.5px;font-weight:500;line-height:1.35;text-wrap:balance}
+.rbar__label{margin-right:12px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green-pressed);white-space:nowrap}
+.rbar__cta{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;margin-left:10px;padding:0 14px;background:var(--forest);color:var(--bone);font-size:13px;font-weight:700;line-height:1;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;transition:background 180ms,gap 180ms}
+.rbar__in:hover .rbar__cta{background:var(--green-pressed);gap:11px}
+@media (max-width:859px){
+  .rbar__in{justify-content:space-between;gap:16px;padding-block:11px}
+  .rbar__mark,.rbar__cta-text{display:none}
+  .rbar__label{display:block;margin:0 0 3px;font-size:12px}
+  .rbar__text{font-size:15px;text-wrap:pretty}
+  .rbar__cta{width:40px;min-height:40px;margin:0;padding:0;font-size:17px}
+}
+
 /* Header */
 .hdr{position:relative;z-index:50;background:var(--forest);border-bottom:1px solid var(--rule-forest);font-family:var(--font-body)}
 .hdr__in{min-height:74px;display:flex;align-items:center;gap:24px}
@@ -205,6 +223,30 @@ function withSeparators(items) {
   return out;
 }
 
+// ─── RESEARCH BAR ────────────────────────────────────────────────────────────
+// The bar above the header on every page, promoting one piece of research:
+// one link, the whole line. Not on the page it leads to. It scrolls away with
+// the header and is kept out of search snippets (data-nosnippet). 404.html,
+// which loads no bundle, carries its own copy: change both.
+const RESEARCH = {
+  href: '/men-in-therapy/',
+  label: 'New research review',
+  text: 'What men want from therapy, what helps and why some leave',
+  cta: 'Read the research',
+};
+function ResearchBar() {
+  if (currentPath() === RESEARCH.href) return null;
+  return ce('div', { className: 'rbar', 'data-nosnippet': '' },
+    ce('a', { className: 'wrap rbar__in', href: RESEARCH.href },
+      ce('svg', { className: 'rbar__mark', viewBox: '0 0 24 20', 'aria-hidden': 'true', focusable: 'false' },
+        ce('path', { d: 'M0 11h4v9H0zM6.67 6h4v14h-4zM20 8h4v12h-4z' }),
+        ce('path', { className: 'is-on', d: 'M13.33 0h4v20h-4z' })),
+      ce('span', { className: 'rbar__text' },
+        ce('span', { className: 'rbar__label' }, RESEARCH.label), ' ', RESEARCH.text), ' ',
+      ce('span', { className: 'rbar__cta' },
+        ce('span', { className: 'rbar__cta-text' }, RESEARCH.cta), ce('span', { 'aria-hidden': 'true' }, '→'))));
+}
+
 // ─── HEADER ──────────────────────────────────────────────────────────────────
 // Desktop (≥1080px): Home · About · Services ▾ · Resources ▾ · FAQ and the
 // outlined Book a free chat. Services and Resources are disclosure buttons
@@ -302,6 +344,7 @@ function SiteHeader({ section }) {
 
   return ce('header', { className: 'hdr', ref: rootRef },
     ce('a', { className: 'skip-link', href: '#main' }, 'Skip to content'),
+    ce(ResearchBar),
     ce('div', { className: 'wrap hdr__in' },
       ce('a', { href: '/', className: 'hdr__brand', 'aria-label': 'Aggelos Mouzakitis, home' }, 'Aggelos', ce('span', null, '.')),
       desktop,

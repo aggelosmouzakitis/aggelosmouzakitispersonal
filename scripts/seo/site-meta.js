@@ -261,7 +261,7 @@ function faqOf(c) {
 const PAGE_TYPE = { about: 'ProfilePage', contact: 'ContactPage', 'free-tools': 'CollectionPage', blog: 'CollectionPage' };
 // A page whose H1 changed after its share card was published gets a new card
 // file: /img/* is served immutable, so the old URL keeps the old picture.
-const OG_FILE = { 'free-tools': 'free-tools-2', contact: 'contact-3', undisguised: 'undisguised-2' };
+const OG_FILE = { 'free-tools': 'free-tools-2', contact: 'contact-3', undisguised: 'undisguised-2', 'men-in-therapy': 'men-in-therapy-2' };
 
 // The free tools in the order /free-tools/ shows them (the Work & Life Check
 // first, the entry point) — the ItemList and llms.txt use the same order.
@@ -373,9 +373,9 @@ function articlePage(a) {
     article: { publishedTime: art.meta.published, modifiedTime: art.meta.modified || null, section: art.meta.category },
     ogTitle: art.title,
     ogDescription: art.description,
-    ogImage: abs('/img/og/v2/' + a.slug + '.png'),
+    ogImage: abs('/img/og/v2/' + (OG_FILE[a.slug] || a.slug) + '.png'),
     ogImageAlt: art.h1,
-    og: { key: a.slug, label: labels[0], title: art.h1 },
+    og: { key: OG_FILE[a.slug] || a.slug, label: labels[0], title: art.h1 },
     bundles: [ARTICLE_REGISTRY.dataBundle(a)],
     schema: [posting, breadcrumb],
   };

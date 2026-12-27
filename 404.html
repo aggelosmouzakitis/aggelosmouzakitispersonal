@@ -40,7 +40,7 @@
      and button follow the site's Direction v4 rules (site-chrome.jsx). -->
 <style>
 :root{
-  --paper:#FFFFFF;--bone:#F3F0E8;--forest:#16231E;--green:#047857;--green-pressed:#03654A;--sage:#8FBFA7;
+  --paper:#FFFFFF;--bone:#F3F0E8;--forest:#16231E;--green:#047857;--green-pressed:#03654A;--sage:#8FBFA7;--sage-bg:#DAE4D8;
   --heading:#14201C;--body:#2C312C;--rule-forest:rgba(243,240,232,0.16);
   --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --font-heading:"Inter Tight","Inter",system-ui,sans-serif;
@@ -57,6 +57,22 @@ a:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 .read{width:min(760px,calc(100% - 2 * var(--gutter)));margin-inline:auto}
 .skip-link{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;background:var(--paper);color:var(--heading);font:600 15px/1 var(--font-body);border:2px solid var(--green)}
 .skip-link:focus{top:12px}
+/* The research bar: a copy of ResearchBar and its CSS (site-chrome.jsx). */
+.rbar{background:var(--sage-bg);color:var(--heading);font-family:var(--font-body)}
+.rbar__in{display:flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding-block:9px}
+.rbar__mark{flex:none;width:24px;height:20px;fill:var(--forest)}
+.rbar__mark .is-on{fill:var(--green)}
+.rbar__text{font-size:15.5px;font-weight:500;line-height:1.35;text-wrap:balance}
+.rbar__label{margin-right:12px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green-pressed);white-space:nowrap}
+.rbar__cta{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;margin-left:10px;padding:0 14px;background:var(--forest);color:var(--bone);font-size:13px;font-weight:700;line-height:1;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;transition:background 180ms,gap 180ms}
+.rbar__in:hover .rbar__cta{background:var(--green-pressed);gap:11px}
+@media (max-width:859px){
+  .rbar__in{justify-content:space-between;gap:16px;padding-block:11px}
+  .rbar__mark,.rbar__cta-text{display:none}
+  .rbar__label{display:block;margin:0 0 3px;font-size:12px}
+  .rbar__text{font-size:15px;text-wrap:pretty}
+  .rbar__cta{width:40px;min-height:40px;margin:0;padding:0;font-size:17px}
+}
 .hdr{position:relative;z-index:50;background:var(--forest);border-bottom:1px solid var(--rule-forest)}
 .hdr__in{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .hdr__brand{display:inline-flex;align-items:center;min-height:44px;color:var(--bone);font-family:var(--font-heading);font-size:25px;font-weight:750;line-height:1;letter-spacing:-0.035em;white-space:nowrap}
@@ -77,6 +93,7 @@ h1{max-width:16ch;font-family:var(--font-display);font-weight:400;font-size:clam
 <body>
 <header class="hdr">
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="rbar" data-nosnippet><a class="wrap rbar__in" href="/men-in-therapy/"><svg class="rbar__mark" viewBox="0 0 24 20" aria-hidden="true" focusable="false"><path d="M0 11h4v9H0zM6.67 6h4v14h-4zM20 8h4v12h-4z"></path><path class="is-on" d="M13.33 0h4v20h-4z"></path></svg><span class="rbar__text"><span class="rbar__label">New research review</span> What men want from therapy, what helps and why some leave</span> <span class="rbar__cta"><span class="rbar__cta-text">Read the research</span><span aria-hidden="true">→</span></span></a></div>
   <div class="wrap hdr__in">
     <a href="/" class="hdr__brand" aria-label="Aggelos Mouzakitis, home">Aggelos<span>.</span></a>
     <a href="/contact/" class="hdr__cta">Book a free chat<span aria-hidden="true">→</span></a>

@@ -10,7 +10,7 @@
 window.SITE_ARTICLES = [{
   "id": "men-in-therapy",
   "url": "/men-in-therapy/",
-  "h1": "Men in therapy: what they want, what helps and why some leave",
+  "h1": "Men in therapy: a research review of what they want, what helps and why some leave",
   "deck": "A man can like his therapist, find the sessions helpful and quietly decide there’s very little point discussing the thing he went to therapy for. How would his therapist ever find out?",
   "category": "Research",
   "published": "2026-12-27T18:48:00+00:00",

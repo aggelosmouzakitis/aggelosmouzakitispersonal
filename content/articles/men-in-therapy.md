@@ -2,11 +2,11 @@
 
 URL: `/men-in-therapy/`
 
-Title tag: `Men in therapy: what they want, what helps and why some leave`
+Title tag: `Men in therapy: research on what helps and why some leave`
 
 Meta description: `How many men go to therapy? Does it work? What surveys, interviews and reviews tell us about the help men want and the reasons some leave without saying why.`
 
-H1: `Men in therapy: what they want, what helps and why some leave`
+H1: `Men in therapy: a research review of what they want, what helps and why some leave`
 
 Primary query: `men in therapy`
 
@@ -14,7 +14,7 @@ Estimated reading time: 22 minutes.
 
 ## PART 2 — ARTICLE
 
-# Men in therapy: what they want, what helps and why some leave
+# Men in therapy: a research review of what they want, what helps and why some leave
 
 A man can like his therapist, find the sessions helpful and quietly decide there’s very little point discussing the thing he went to therapy for. How would his therapist ever find out?
 
