@@ -85,6 +85,18 @@
 //               give each a path to its service page. A phrase that recurs
 //               takes a third element, the longer text that holds it once
 //               ([phrase, href, within]); only the phrase is linked.
+//   figures     how each figure of the article (![alt](figure:id "caption") in
+//               Part 2) is drawn, by id: { type, … } (site-pages.jsx,
+//               ArticleFigure). The numbers drawn are the ones its caption and
+//               the text beside it give.
+//   table.chart draws a table as a chart, from its own cells: { type: 'bars' |
+//               'pairs' | 'dots' | 'donut', col(s) }. The table stays a table.
+//   stats       the H2 of the section whose list is drawn as statement cards.
+//   voices      { invented }: every block quote is a quotation with its
+//               attribution (“…” — who). One ending " · <invented>" is
+//               fiction, labelled as such in its text and its styling; any
+//               other must end with the number of the study it comes from.
+//   scripts     plain scripts the page loads besides site-header.js.
 //   inLanguage  for BlogPosting (default en-GB, as the guides' briefs ask).
 //   schemaImage 'none' when the brief rules out the author portrait as the
 //               article's image; 'author' when the brief keeps it to the
@@ -770,6 +782,49 @@ const ARTICLES = [
     // or invitation.
     wordCount: ['headline', 'deck', 'body'],
     // Portrait on the Person node.
+    schemaImage: 'author',
+    links: {},
+  },
+  {
+    slug: 'men-in-therapy',
+    brief: 'content/articles/men-in-therapy.md',
+    // Provisional (build time): set to the actual release and re-run the
+    // pipeline when the page goes live.
+    published: '2026-12-27T20:00:00+00:00',
+    modified: null,
+    category: 'Research',
+    readTime: '22 min read',
+    authorImage: '/img/aggelos-about.webp',
+    authorImageSize: [840, 1050],
+    related: { label: 'Therapy for Men', href: '/therapy-for-men/' },
+    citations: true,
+    stats: 'Men in therapy at a glance',
+    voices: { invented: 'Invented voice' },
+    scripts: ['site-research.js'],
+    // The brief has no CTA of its own: the Writing page's close.
+    close: 'writing',
+    figures: {
+      // 26 sources, as the reference list has them.
+      sources: { type: 'sources', groups: [
+        { n: 12, label: 'surveys and questionnaires' },
+        { n: 6, label: 'studies of what people said' },
+        { n: 7, label: 'reviews and pooled analyses' },
+        { n: 1, label: 'secondary article' },
+      ] },
+      'trial-men': { type: 'waffle', on: 26, of: 100, key: ['Men', 'Everyone else'] },
+      // 79 + 77 − 92 = 64: the least two answers from 92 men can overlap.
+      overlap: { type: 'overlap', of: 92, a: { n: 79, label: 'wanted help expressing feelings' }, b: { n: 77, label: 'wanted practical skills' }, both: 'wanted both, at the very least' },
+      pretended: { type: 'statement' },
+    },
+    tables: [
+      { caption: 'Men and women in therapy, in four surveys', captionFrom: 'brief', captionHidden: true, narrow: 'fit', chart: { type: 'pairs', cols: [1, 2] } },
+      { caption: 'Embarrassment barely differed between the two groups. Doubt about therapy did.', captionFrom: 'brief', narrow: 'fit', chart: { type: 'dots', cols: [1, 2] } },
+      { caption: 'Most wanted emotional work and practical skills. Fewer wanted advice.', captionFrom: 'brief', narrow: 'fit', chart: { type: 'bars', cols: [2] } },
+      { caption: 'Why 855 men stopped without discussing it', captionFrom: 'brief', captionHidden: true, narrow: 'fit', chart: { type: 'donut', cols: [1], of: 855, unit: 'men' } },
+      { caption: 'Questions about a particular moment', captionFrom: 'brief', captionHidden: true, narrow: 'stack' },
+    ],
+    callout: null,
+    wordCount: ['headline', 'deck', 'body'],
     schemaImage: 'author',
     links: {},
   },

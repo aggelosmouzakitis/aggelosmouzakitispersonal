@@ -99,6 +99,7 @@ function articleRecipe(a) {
     live: false,
     emailjs: false,
     bundles: [dataBundle(a)],
+    scripts: a.scripts || [],
     render: `renderArticlePage(${JSON.stringify(a.slug)});`,
   };
 }

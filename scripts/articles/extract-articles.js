@@ -137,7 +137,8 @@ function fieldsOf(text) {
 }
 
 // Markdown blocks: headings, paragraphs (lines joined), lists, pipe tables,
-// block quotes, thematic breaks.
+// block quotes, thematic breaks, figures (![alt](figure:id "caption"), on a
+// line of its own; articles.js `figures` says how each is drawn).
 function blocksOf(md, slug) {
   const out = [];
   let para = null;
@@ -157,6 +158,7 @@ function blocksOf(md, slug) {
     if (!line.trim()) { flush(); continue; }
     if ((m = line.match(/^(#{1,6})\s+(.+)$/))) { flush(); out.push({ t: 'h', level: m[1].length, md: m[2].trim() }); continue; }
     if (/^(?:-{3,}|\*{3,}|_{3,})$/.test(line)) { flush(); out.push({ t: 'hr' }); continue; }
+    if ((m = line.match(/^!\[([^\]]*)\]\(figure:([a-z0-9-]+) "(.+)"\)$/))) { flush(); out.push({ t: 'fig', alt: m[1], id: m[2], md: m[3] }); continue; }
     if ((m = line.match(/^[-*] (.+)$/))) {
       if (!list || list.t !== 'ul') { flush(); list = { t: 'ul', items: [] }; }
       list.items.push(m[1].trim());
@@ -369,10 +371,26 @@ function extract(a) {
       const t = text(b.md, 'p');
       if (!t) continue; // a paragraph that was only a pointer to an unresolved link
       block = { t: 'p', text: t };
+      // With figures: a paragraph that is one question, wholly in bold, is the
+      // article's key line, set as a statement.
+      if (a.figures && /^\*\*“[^*]+\?”\*\*$/.test(t)) block.role = 'key';
     } else if (b.t === 'ul' || b.t === 'ol') {
       block = { t: b.t, items: b.items.map((it) => text(it, 'list')) };
     } else if (b.t === 'quote') {
       block = { t: 'quote', text: text(b.md, 'quote') };
+      // An attributed quotation (articles.js voices): “…” — who said it. One
+      // whose attribution ends with the invented label is fiction and is drawn
+      // as such; any other must carry the number of the study it comes from.
+      if (a.voices) {
+        const at = block.text.indexOf('” — ');
+        if (at < 0) fail(slug, `quotation without an attribution: ${b.md.slice(0, 60)}`);
+        block.by = at + 1;
+        if (block.text.endsWith(' · ' + a.voices.invented)) block.invented = true;
+        else if (!/\]\(#ref-\d+\)$/.test(block.text)) fail(slug, `quotation neither labelled "${a.voices.invented}" nor given a source: ${b.md.slice(0, 60)}`);
+      }
+    } else if (b.t === 'fig') {
+      const draw = (a.figures || {})[b.id] || fail(slug, `figure "${b.id}" is not in articles.js figures`);
+      block = Object.assign({ t: 'fig', id: b.id, alt: smart(b.alt), caption: text(b.md, 'figure') }, draw);
     } else {
       const rows = b.rows.map(cellsOf);
       if (rows.length < 3 || !rows[1].every((c) => /^:?-{3,}:?$/.test(c))) fail(slug, 'malformed table');
@@ -430,7 +448,7 @@ function extract(a) {
   if (deckSentences && sentencesOf(deck.text).length !== deckSentences) fail(slug, `the deck is not the ${deckSentences}-sentence deck Part 3 describes`);
   if (introStart && !(intro[0] && plain(intro[0].text).startsWith(smart(introStart)))) fail(slug, 'the introduction does not begin as Part 3 says');
   if (introCount && intro.filter((b) => b.t === 'p').length !== introCount) fail(slug, `the introduction has ${intro.length} paragraphs; Part 3 says ${introCount}`);
-  if (intro.some((b) => !['p', 'quote', 'hr'].includes(b.t))) fail(slug, 'the introduction holds more than paragraphs');
+  if (intro.some((b) => !['p', 'quote', 'hr', 'fig'].includes(b.t))) fail(slug, 'the introduction holds more than paragraphs');
 
   // Sections ↔ the TOC table: same headings, same order; ids from the table.
   // A curated TOC lists some of the H2s, in their order, and Part 3 gives the
@@ -455,6 +473,8 @@ function extract(a) {
     if (s.blocks.length && subs.length === s.blocks.length && subs.every((q) => /\?$/.test(q.h3))) s.kind = 'faq';
     if (s.blocks.length === 1 && s.blocks[0].t === 'ol') s.kind = 'references';
     if (a.notice && s.h2 === smart(a.notice)) s.kind = 'notice';
+    // The key findings: this section's list is drawn as statement cards.
+    if (a.stats && s.h2 === smart(a.stats)) (s.blocks.find((b) => b.t === 'ul') || fail(slug, `no list in "${a.stats}" for the statement cards`)).role = 'stats';
   });
 
   // Citations: the numbered references carry the ids (ref-1 …) the markers
@@ -558,6 +578,8 @@ function extract(a) {
     const suffix = tables.length > 1 ? '-' + (n + 1) : '';
     if (suffix) t.captionId = 'art-table-caption' + suffix;
     if (cfg.rowHeaders === false) t.rowHeaders = false;
+    // A chart drawn from the table's own cells (site-pages.jsx, TableChart).
+    if (cfg.chart) t.chart = cfg.chart;
     const before = list[i - 1];
     const after = list[i + 1];
     if (cfg.caption && (cfg.captionFrom || 'paragraph') === 'paragraph') {
@@ -631,7 +653,7 @@ function extract(a) {
   // breadcrumb, metadata line, author block, TOC or CTA.
   const scope = new Set(a.wordCount || ['headline', 'deck', 'body', 'references']);
   // (A visually hidden caption is an accessible name, not article text.)
-  const textOf = (b) => (b.t === 'p' || b.t === 'quote' ? [b.text] : b.t === 'hr' ? []
+  const textOf = (b) => (b.t === 'p' || b.t === 'quote' ? [b.text] : b.t === 'hr' || b.t === 'fig' ? []
     : b.t === 'sub' ? [b.h3].concat(...b.blocks.map(textOf))
       : b.t === 'table' ? [b.captionHidden ? '' : b.caption || ''].concat(b.head, ...b.rows) : b.items);
   const sectionText = (s) => [s.h2].concat(...s.blocks.map(textOf));

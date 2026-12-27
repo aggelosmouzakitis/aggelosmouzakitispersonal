@@ -8,6 +8,19 @@
 // placeholders are left out with their pointers.
 
 window.SITE_ARTICLES = [{
+  "id": "men-in-therapy",
+  "url": "/men-in-therapy/",
+  "h1": "Men in therapy: what they want, what helps and why some leave",
+  "deck": "A man can like his therapist, find the sessions helpful and quietly decide there’s very little point discussing the thing he went to therapy for. How would his therapist ever find out?",
+  "category": "Research",
+  "published": "2026-12-27T20:00:00+00:00",
+  "publishedLabel": "December 2026",
+  "readTime": "22 min read",
+  "related": {
+    "label": "Therapy for Men",
+    "href": "/therapy-for-men/"
+  }
+}, {
   "id": "therapy-not-working",
   "url": "/therapy-not-working/",
   "h1": "Therapy isn’t working. What should I ask before trying someone else?",

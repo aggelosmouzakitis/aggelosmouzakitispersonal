@@ -2636,6 +2636,9 @@
   function ArticleTable({
     t
   }) {
+    if (t.chart) return e(ChartTable, {
+      t
+    });
     const scroll = t.narrow === 'scroll';
     const captionId = t.captionId || 'art-table-caption';
     const name = t.caption ? captionId : t.labelledBy;
@@ -2686,14 +2689,312 @@
     }, table) : table;
   }
 
+  // ── Figures (articles.js figures, table.chart, voices, stats) ──────────────
+  // A chart drawn from a table's own cells. The table stays a real table — its
+  // numbers in columns, its first column the row headers — and the marks sit
+  // under each row's label on one 0–100 scale, hidden from assistive
+  // technology, which reads the cells. So a chart can never disagree with its
+  // numbers, and every value is readable without colour or hover.
+  const pct = cell => parseFloat(cell.replace(/[^\d.]/g, ''));
+  function ChartTable({
+    t
+  }) {
+    const {
+      type,
+      cols
+    } = t.chart;
+    const two = cols.length === 2;
+    const swatch = i => e('span', {
+      className: 'fig-sw fig-sw--' + i,
+      'aria-hidden': 'true'
+    });
+    const mark = r => {
+      const v = cols.map(c => pct(r[c]));
+      if (type === 'dots') {
+        const [lo, hi] = v[0] < v[1] ? v : [v[1], v[0]];
+        return e('span', {
+          className: 'fig-track fig-track--dots',
+          'aria-hidden': 'true'
+        }, e('span', {
+          className: 'fig-span',
+          style: {
+            left: lo + '%',
+            width: hi - lo + '%'
+          }
+        }), e('span', {
+          className: 'fig-dot fig-dot--1',
+          style: {
+            left: v[1] + '%'
+          }
+        }), e('span', {
+          className: 'fig-dot fig-dot--0',
+          style: {
+            left: v[0] + '%'
+          }
+        }));
+      }
+      return e('span', {
+        className: 'fig-bars',
+        'aria-hidden': 'true'
+      }, v.map((x, i) => e('span', {
+        key: i,
+        className: 'fig-track'
+      }, e('span', {
+        className: 'fig-bar fig-bar--' + i,
+        style: {
+          width: x + '%'
+        }
+      }))));
+    };
+    const donut = type === 'donut';
+    const table = e('table', {
+      className: 'art-table art-table--fit fig-table',
+      role: 'table'
+    }, e('caption', {
+      id: t.captionId,
+      className: t.captionHidden ? 'sp-vh' : undefined
+    }, inlineMd(t.caption)), e('colgroup', null, t.head.map((h, i) => e('col', {
+      key: i,
+      className: i ? 'art-table__ev' : 'art-table__key'
+    }))), e('thead', {
+      role: 'rowgroup'
+    }, e('tr', {
+      role: 'row'
+    }, t.head.map((h, i) => e('th', {
+      key: i,
+      scope: 'col',
+      role: 'columnheader'
+    }, two && cols.includes(i) ? swatch(cols.indexOf(i)) : null, inlineMd(h))))), e('tbody', {
+      role: 'rowgroup'
+    }, t.rows.map((r, i) => e('tr', {
+      key: i,
+      role: 'row'
+    }, r.map((c, j) => j ? e('td', {
+      key: j,
+      role: 'cell',
+      'data-label': plainMd(t.head[j])
+    }, inlineMd(c)) : e('th', {
+      key: j,
+      scope: 'row',
+      role: 'rowheader',
+      'data-label': plainMd(t.head[0])
+    }, donut ? e('span', {
+      className: 'fig-sw fig-slice--' + i,
+      'aria-hidden': 'true'
+    }) : null, inlineMd(c), donut ? null : mark(r)))))));
+    return e('div', {
+      className: 'fig fig--' + type,
+      'data-fig': ''
+    }, donut ? e(Donut, {
+      t
+    }) : null, table);
+  }
+
+  // The main reason each man gave: one whole, so a donut. The slices follow
+  // the rows, clockwise from the top; a 2px gap parts them.
+  function Donut({
+    t
+  }) {
+    const {
+      of,
+      unit,
+      cols
+    } = t.chart;
+    const R = 78;
+    const C = 2 * Math.PI * R;
+    let at = 0;
+    const slices = t.rows.map((r, i) => {
+      const n = pct(r[cols[0]]);
+      const len = C * n / of;
+      const s = e('circle', {
+        key: i,
+        className: 'fig-slice fig-slice--' + i,
+        cx: 100,
+        cy: 100,
+        r: R,
+        style: {
+          strokeDasharray: Math.max(len - 2, 1.5).toFixed(2) + ' ' + C.toFixed(2),
+          strokeDashoffset: (-at).toFixed(2)
+        }
+      });
+      at += len;
+      return s;
+    });
+    return e('svg', {
+      className: 'fig-donut',
+      viewBox: '0 0 200 200',
+      'aria-hidden': 'true'
+    }, e('g', {
+      transform: 'rotate(-90 100 100)'
+    }, slices), e('text', {
+      className: 'fig-donut__n',
+      x: 100,
+      y: 106,
+      textAnchor: 'middle'
+    }, of), e('text', {
+      className: 'fig-donut__u',
+      x: 100,
+      y: 126,
+      textAnchor: 'middle'
+    }, unit));
+  }
+
+  // The figures that are not tables; each caption is the brief's.
+  function ArticleFigure({
+    b
+  }) {
+    const caption = e('figcaption', {
+      className: 'fig__cap'
+    }, inlineMd(b.caption));
+    const wrap = (...kids) => e('figure', {
+      className: 'fig fig--' + b.type,
+      id: 'fig-' + b.id,
+      'data-fig': ''
+    }, ...kids);
+    const key = (cls, label) => e('span', {
+      className: 'fig-key'
+    }, e('span', {
+      className: 'fig-sw ' + cls
+    }), label);
+    if (b.type === 'statement') return wrap(caption);
+    if (b.type === 'waffle') {
+      return wrap(e('svg', {
+        className: 'fig-waffle',
+        viewBox: '0 0 500 100',
+        role: 'img',
+        'aria-label': b.alt
+      }, Array.from({
+        length: b.of
+      }, (_, i) => e('circle', {
+        key: i,
+        className: i < b.on ? 'is-on' : undefined,
+        cx: 10 + Math.floor(i / 5) * 25.2,
+        cy: 10 + i % 5 * 20,
+        r: 7.6
+      }))), e('div', {
+        className: 'fig-keys',
+        'aria-hidden': 'true'
+      }, key('fig-sw--0', b.key[0]), key('fig-sw--rest', b.key[1])), caption);
+    }
+    if (b.type === 'overlap') {
+      const w = n => 100 * n / b.of + '%';
+      const both = b.a.n + b.b.n - b.of;
+      const row = (o, i, left) => e('div', {
+        className: 'fig-ov__row'
+      }, e('span', {
+        className: 'fig-ov__label',
+        style: i ? {
+          paddingLeft: w(left)
+        } : undefined
+      }, e('b', null, o.n), ' ' + o.label), e('span', {
+        className: 'fig-ov__bar fig-ov__bar--' + i,
+        style: {
+          left: w(left),
+          width: w(o.n)
+        }
+      }));
+      return wrap(e('div', {
+        role: 'img',
+        'aria-label': b.alt,
+        className: 'fig-ov'
+      }, e('div', {
+        'aria-hidden': 'true'
+      }, row(b.a, 0, 0), row(b.b, 1, b.of - b.b.n), e('div', {
+        className: 'fig-ov__both',
+        style: {
+          marginLeft: w(b.of - b.b.n),
+          width: w(both)
+        }
+      }, e('b', null, both), e('span', null, b.both)))), caption);
+    }
+    if (b.type === 'sources') {
+      return wrap(e('div', {
+        role: 'img',
+        'aria-label': b.alt,
+        className: 'fig-src'
+      }, b.groups.map((g, i) => e('div', {
+        key: i,
+        className: 'fig-src__g',
+        'aria-hidden': 'true'
+      }, e('span', {
+        className: 'fig-src__n'
+      }, g.n), e('span', {
+        className: 'fig-src__l'
+      }, g.label), e('span', {
+        className: 'fig-src__sq'
+      }, Array.from({
+        length: g.n
+      }, (_, k) => e('i', {
+        key: k
+      })))))), caption);
+    }
+    return null;
+  }
+
+  // A quotation with its attribution. An invented one says so twice: in its
+  // own words (the attribution ends "· Invented voice", so the label goes
+  // wherever the quotation is copied or read aloud) and in its card.
+  function ArticleVoice({
+    b
+  }) {
+    const tail = ' · ';
+    const by = b.text.slice(b.by).replace(/^ — /, '');
+    const cut = b.invented ? by.lastIndexOf(tail) : -1;
+    return e('blockquote', {
+      className: 'art-voice art-voice--' + (b.invented ? 'invented' : 'study')
+    }, e('p', {
+      className: 'p'
+    }, e('span', {
+      className: 'art-voice__q'
+    }, inlineMd(b.text.slice(0, b.by))), e('span', {
+      className: 'art-voice__by'
+    }, e('span', {
+      className: 'sp-vh'
+    }, ' — '), cut < 0 ? inlineMd(by) : [e('span', {
+      key: 'w'
+    }, by.slice(0, cut)), e('span', {
+      key: 's',
+      className: 'sp-vh'
+    }, tail), e('span', {
+      key: 't',
+      className: 'art-voice__tag'
+    }, by.slice(cut + tail.length))])));
+  }
+
+  // Quotations that follow one another are set side by side.
+  function groupVoices(blocks) {
+    const out = [];
+    blocks.forEach(b => {
+      const last = out[out.length - 1];
+      if (b.t !== 'quote' || !b.by) out.push(b);else if (last && last.t === 'voices') last.items.push(b);else out.push({
+        t: 'voices',
+        items: [b]
+      });
+    });
+    return out;
+  }
+
   // `refs`: the numbered list is the References (the editorial reference
   // treatment); any other numbered list is a numbered list in the text.
   function ArticleBlocks({
     blocks,
     refs
   }) {
-    return blocks.map((b, i) => {
+    return groupVoices(blocks).map((b, i) => {
       switch (b.t) {
+        case 'voices':
+          return e('div', {
+            key: i,
+            className: 'art-voices' + (b.items.length > 1 ? ' art-voices--pair' : '')
+          }, b.items.map((v, j) => e(ArticleVoice, {
+            key: j,
+            b: v
+          })));
+        case 'fig':
+          return e(ArticleFigure, {
+            key: i,
+            b
+          });
         case 'p':
           if (b.role === 'callout') return e('div', {
             key: i,
@@ -2703,7 +3004,7 @@
           }, inlineMd(b.text)));
           return e('p', {
             key: i,
-            className: 'p',
+            className: b.role === 'key' ? 'p art-key' : 'p',
             id: b.id
           }, inlineMd(b.text));
         case 'quote':
@@ -2721,7 +3022,7 @@
         case 'ul':
           return e('ul', {
             key: i,
-            className: 'art-list'
+            className: b.role === 'stats' ? 'art-stats' : 'art-list'
           }, b.items.map((it, j) => e('li', {
             key: j
           }, inlineMd(it))));
@@ -2864,6 +3165,9 @@
     });
     return out;
   }
+
+  // Only an article that has figures carries their styles.
+  const hasFigures = a => /"t":"fig"|"chart":/.test(JSON.stringify([a.intro, a.sections]));
   function ArticleSite({
     id
   }) {
@@ -2871,7 +3175,7 @@
     if (!a) return null;
     return e(React.Fragment, null, e(window.ChromeStyles), e('style', {
       dangerouslySetInnerHTML: {
-        __html: CSS + ARTICLE_CSS
+        __html: CSS + ARTICLE_CSS + (hasFigures(a) ? FIGURE_CSS : '')
       }
     }),
     // An article sits on the blog: the header marks Writing as its section.
@@ -3933,6 +4237,159 @@ ${TABLE_CSS}
 .art-cta .art-a{color:var(--bone);text-decoration-color:rgba(243,240,232,.55)}
 .art-cta .art-a:hover{color:var(--sage)}
 .art-cta .close__actions+.art-cta__p{margin-top:36px}
+`;
+
+  // Figures: only on an article that has them (hasFigures). Green is men (or
+  // the group a chart is about), ochre women; both were checked together for
+  // colour-blind separation and contrast on white. Every mark sits beside its
+  // name and number, so nothing depends on telling the colours apart.
+  const FIGURE_CSS = `
+.pg{--fig-a:#047857;--fig-b:#C8791F;--fig-rest:#CFC8B4;--fig-track:#EFEBE1;--fig-ground:#F6F3EB}
+.flow>.fig,.flow>.art-voices{margin-top:36px}
+.flow>.fig+*,.flow>.art-voices+*{margin-top:36px}
+.fig{margin-inline:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.fig__cap{max-width:38em;margin-top:18px;font-size:15.5px;line-height:1.5;color:var(--ink-2);text-wrap:pretty}
+.fig-sw{display:inline-block;flex:none;width:11px;height:11px;margin-right:7px;border-radius:50%;background:var(--fig-a)}
+.fig-sw--1{background:var(--fig-b)}
+.fig-sw--rest{background:var(--fig-rest)}
+
+/* Key findings as statements */
+.art-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,4vw,48px);margin:0;padding:0;list-style:none;border-top:3px solid var(--green)}
+.art-stats li{padding:26px 0 28px;border-bottom:1px solid var(--rule);font-size:17px;line-height:1.55;color:var(--body);text-wrap:pretty}
+.flow>.art-stats+*{margin-top:30px}
+.art-stats strong{display:block;margin-bottom:10px;font-family:var(--font-heading);font-size:clamp(46px,calc(36px + 2.6vw),68px);font-weight:800;line-height:.98;letter-spacing:-.045em;color:var(--green)}
+@media (max-width:619px){.art-stats{grid-template-columns:minmax(0,1fr)}}
+
+/* A chart is its own table: marks under each row's label, numbers beside */
+.fig--pairs,.fig--dots,.fig--bars,.fig--donut{padding-top:22px;border-top:3px solid var(--heading)}
+.fig .art-table.fig-table{table-layout:auto}
+.fig .fig-table col.art-table__ev{width:auto}
+.fig-table caption{margin-bottom:18px;font-family:var(--font-heading);font-size:clamp(20px,calc(18.6px + .35vw),23px);font-weight:750;line-height:1.25;letter-spacing:-.015em}
+.fig-table thead th{padding-bottom:10px;border-bottom:1px solid var(--rule-2);font-family:var(--font-body);font-size:15px;font-weight:650;line-height:1.35;color:var(--ink-2)}
+.fig-table thead th+th,.fig-table td{width:5.6em;padding-left:14px;text-align:right}
+.fig-table thead th .fig-sw{display:block;margin:0 0 6px auto}
+.fig-table tbody th{width:auto;padding:15px 0 17px;font-size:16px;font-weight:550;line-height:1.4}
+.fig-table tbody td{padding-block:15px 17px;font-size:17px;font-weight:650;line-height:1.35;color:var(--heading);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fig--bars tbody td:nth-child(2){font-size:15px;font-weight:450;line-height:1.5;color:var(--meta)}
+.fig-table tbody tr{transition:background-color 160ms}
+@media (hover:hover){.fig-table tbody tr:hover{background:var(--fig-ground)}}
+.fig-bars{display:grid;gap:3px;margin-top:10px}
+.fig-track{position:relative;display:block;height:12px;background:var(--fig-track);border-radius:0 3px 3px 0}
+.fig--bars .fig-track{height:14px}
+.fig-bar{display:block;height:100%;background:var(--fig-a);border-radius:0 4px 4px 0;transform-origin:0 50%}
+.fig-bar--1{background:var(--fig-b)}
+
+/* Two groups on one line: how far apart they are */
+.fig-track--dots{height:4px;margin:18px 8px 6px;border-radius:2px}
+.fig-span{position:absolute;top:0;height:100%;background:#A9ADA4}
+.fig-dot{position:absolute;top:50%;width:15px;height:15px;margin:-7.5px 0 0 -7.5px;border-radius:50%;background:var(--fig-a);box-shadow:0 0 0 2px #fff}
+.fig-dot--1{width:16px;height:16px;margin:-8px 0 0 -8px;background:#fff;border:3.5px solid var(--ink-2)}
+.fig--dots .fig-sw--1{background:#fff;border:3px solid var(--ink-2)}
+
+/* Narrow screens: the marks take the row's full width, under its numbers */
+@media (max-width:679px){
+  .fig--pairs tbody tr,.fig--bars tbody tr,.fig--dots tbody tr{position:relative}
+  .fig--pairs tbody th,.fig--pairs tbody td{padding-bottom:58px}
+  .fig--bars tbody th,.fig--bars tbody td{padding-bottom:44px}
+  .fig--dots tbody th,.fig--dots tbody td{padding-bottom:42px}
+  .fig-table .fig-bars{position:absolute;left:0;right:0;bottom:18px;margin:0}
+  .fig-table .fig-track--dots{position:absolute;left:0;right:0;bottom:22px;margin:0 8px}
+  .fig-table thead th+th,.fig-table td{width:4.2em;padding-left:10px}
+}
+
+/* One whole: the donut, its table as the key */
+.fig--donut{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:0 clamp(28px,4vw,48px);align-items:center}
+.fig-donut{display:block;width:100%;max-width:250px;margin-inline:auto}
+.fig-slice{fill:none;stroke:var(--fig-a);stroke-width:42;transition:opacity 160ms}
+.fig-slice--1{stroke:#4C8F74;background:#4C8F74}.fig-slice--2{stroke:#93B8A6;background:#93B8A6}.fig-slice--3{stroke:#C9BFA6;background:#C9BFA6}.fig-slice--4{stroke:#8A8D84;background:#8A8D84}
+.fig-donut__n{font-family:var(--font-heading);font-size:38px;font-weight:800;letter-spacing:-.04em;fill:var(--heading)}
+.fig-donut__u{font-family:var(--font-body);font-size:14px;font-weight:600;fill:var(--meta)}
+.fig--donut tbody th{padding-block:12px;font-size:16px}
+.fig--donut tbody td{padding-block:12px}
+.fig--donut thead th+th,.fig--donut td{width:4.6em}
+.fig--donut tbody td:nth-child(2){font-weight:450;color:var(--meta)}
+.fig--donut tbody th{position:relative;padding-left:24px}
+.fig--donut tbody .fig-sw{position:absolute;left:0;top:17px;width:13px;height:13px;margin:0;border-radius:3px}
+.fig-sw.fig-slice--0{background:var(--fig-a)}
+@media (hover:hover){.fig--donut:has(tbody tr:hover) .fig-slice[cx]{opacity:.22}
+.fig--donut:has(tbody tr:nth-child(1):hover) .fig-slice--0[cx],.fig--donut:has(tbody tr:nth-child(2):hover) .fig-slice--1[cx],.fig--donut:has(tbody tr:nth-child(3):hover) .fig-slice--2[cx],.fig--donut:has(tbody tr:nth-child(4):hover) .fig-slice--3[cx],.fig--donut:has(tbody tr:nth-child(5):hover) .fig-slice--4[cx]{opacity:1}}
+@media (max-width:679px){.fig--donut{grid-template-columns:minmax(0,1fr);gap:8px}.fig-donut{max-width:220px;margin-block:0 14px}}
+
+/* 26 in 100 */
+.fig--waffle,.fig--overlap,.fig--sources{padding:clamp(22px,3vw,30px) clamp(18px,3vw,30px);background:var(--fig-ground)}
+.fig-waffle{display:block;width:100%;height:auto;overflow:visible}
+.fig-waffle circle{fill:var(--fig-rest)}
+.fig-waffle .is-on{fill:var(--fig-a)}
+.fig-keys{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:18px;font-size:15px;font-weight:600;color:var(--ink-2)}
+.fig-key{display:inline-flex;align-items:center}
+
+/* The least two answers can overlap: 92 men, one tick each */
+.fig-ov__row{position:relative;margin-bottom:14px}
+.fig-ov__label{display:block;margin-bottom:6px;font-size:15px;line-height:1.35;color:var(--ink-2)}
+.fig-ov__label b{font-size:18px;font-weight:750;color:var(--heading)}
+.fig-ov__bar{position:relative;display:block;height:26px;background:var(--fig-a);border-radius:3px}
+.fig-ov__bar--1{background:#4C8F74}
+.fig-ov__both{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:0 10px;margin-top:4px;padding-top:12px;border:solid var(--heading);border-width:2px 0 0;position:relative;text-align:center;font-size:15px;line-height:1.35;color:var(--ink-2)}
+.fig-ov__both::before,.fig-ov__both::after{content:"";position:absolute;top:-10px;width:2px;height:10px;background:var(--heading)}
+.fig-ov__both::before{left:0}.fig-ov__both::after{right:0}
+.fig-ov__both b{font-family:var(--font-heading);font-size:clamp(40px,7vw,56px);font-weight:800;line-height:1;letter-spacing:-.045em;color:var(--green)}
+
+/* What the page is built on */
+.fig-src__g{display:grid;grid-template-columns:2.1em minmax(0,1fr) auto;gap:0 14px;align-items:center;padding:11px 0;border-top:1px solid var(--rule)}
+.fig-src__g:first-child{border-top:0;padding-top:0}
+.fig-src__n{font-family:var(--font-heading);font-size:30px;font-weight:800;line-height:1;letter-spacing:-.04em;color:var(--green);text-align:right}
+.fig-src__l{font-size:16px;font-weight:600;line-height:1.35;color:var(--heading)}
+.fig-src__sq{display:grid;grid-template-columns:repeat(12,14px);gap:4px}
+.fig-src__sq i{height:14px;background:var(--fig-a);border-radius:2px}
+@media (max-width:619px){.fig-src__g{grid-template-columns:2.1em minmax(0,1fr)}.fig-src__sq{grid-column:2;margin-top:7px;grid-template-columns:repeat(12,minmax(0,14px));gap:3px}}
+
+/* One number worth stopping for */
+.fig--statement{padding:clamp(26px,4vw,40px) clamp(22px,4vw,40px);background:var(--forest)}
+.fig--statement .fig__cap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(20px,4vw,36px);align-items:center;max-width:none;margin:0;font-family:var(--font-heading);font-size:clamp(20px,calc(17.5px + .7vw),25px);font-weight:600;line-height:1.35;letter-spacing:-.012em;color:var(--bone)}
+.fig--statement strong{grid-row:1/span 9;font-size:clamp(68px,13vw,118px);font-weight:800;line-height:.9;letter-spacing:-.055em;color:var(--sage)}
+@media (max-width:519px){.fig--statement .fig__cap{grid-template-columns:minmax(0,1fr);gap:14px}.fig--statement strong{grid-row:auto}}
+
+/* The article's key question */
+.flow>.art-key{margin-block:34px;padding:clamp(28px,4vw,42px) clamp(22px,4vw,42px);background:var(--forest)}
+.art .p.art-key{max-width:none}
+.art-key strong{font-family:var(--font-heading);font-size:clamp(23px,calc(19px + 1.15vw),33px);font-weight:700;line-height:1.28;letter-spacing:-.02em;color:var(--bone)}
+
+/* Quotations: a person in a study, or an invented voice */
+.art-voices{display:grid;gap:16px}
+.art-voices--pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:679px){.art-voices--pair{grid-template-columns:minmax(0,1fr)}}
+.art-voice{display:flex;margin:0;padding:22px 24px 20px}
+.art-voice--study{border-left:3px solid var(--green);background:var(--fig-ground)}
+.art-voice--invented{border:1.5px dashed #A3A79C;border-radius:3px}
+.art .art-voice .p{display:flex;flex-direction:column;justify-content:space-between;gap:16px;max-width:none;width:100%}
+.art-voice__q{font-family:var(--font-heading);font-size:clamp(19px,calc(17.8px + .3vw),21.5px);font-weight:600;line-height:1.42;letter-spacing:-.01em;color:var(--heading);text-wrap:pretty}
+.art-voice__by{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:15px;line-height:1.4;color:var(--ink-2)}
+.art-voice--study .art-voice__by{display:block}
+.art-voice__tag{padding:3px 9px 4px;border-radius:2px;background:#F6E7D2;font-size:13px;font-weight:700;line-height:1.3;color:#6B3D08}
+
+/* The contents, kept in reach (site-research.js) */
+.art-rail,.art-bar{display:none}
+@media (min-width:1280px){
+  .art-rail{display:block;position:fixed;z-index:20;top:72px;left:max(20px,calc(50% - 640px));width:208px;opacity:0;visibility:hidden;transition:opacity 200ms,visibility 200ms}
+  .art-rail.is-on{opacity:1;visibility:visible}
+  .art-rail p{margin:0 0 10px;font-size:13px;font-weight:700;line-height:1.3;color:var(--meta)}
+  .art-rail ol{margin:0;padding:0;list-style:none;border-left:1px solid var(--rule-2)}
+  .art-rail a{display:block;margin-left:-1px;padding:6px 0 6px 14px;border-left:2px solid transparent;font-size:14px;line-height:1.35;color:var(--meta);transition:color 160ms}
+  .art-rail a:hover{color:var(--green)}
+  .art-rail a[aria-current]{border-left-color:var(--green);font-weight:650;color:var(--heading)}
+}
+@media (max-width:1279px){
+  .art-bar{display:flex;align-items:center;gap:14px;position:fixed;z-index:40;top:0;left:0;right:0;height:46px;padding-inline:var(--gutter);background:#fff;border-bottom:1px solid var(--rule);transform:translateY(-101%);visibility:hidden;transition:transform 200ms,visibility 200ms}
+  .art-bar.is-on{transform:none;visibility:visible}
+  .art-bar span{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:15px;font-weight:600;color:var(--heading)}
+  .art-bar a{flex:none;display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:650;color:var(--green)}
+  .art h2[id],.art-refs li[id]{scroll-margin-top:62px}
+}
+
+/* Marks draw themselves when they arrive; complete without the script */
+.fig.is-armed .fig-bar{transform:scaleX(0)}
+.fig .fig-bar{transition:transform 700ms cubic-bezier(.22,1,.36,1)}
+@media print{.art-rail,.art-bar{display:none!important}.fig,.art-voice{break-inside:avoid}}
 `;
 
   // The map emblem (MapEmblem): the hero figure on /undisguised/. Strokes

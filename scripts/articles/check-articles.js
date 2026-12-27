@@ -119,6 +119,7 @@ function expected(a, report, art) {
     if (b.t === 'hr') return;
     if (b.t === 'h') { out.push(Object.assign({ kind: 'h' + b.level }, runs(b.md))); return; }
     if (b.t === 'quote') { out.push(Object.assign({ kind: 'p' }, runs(b.md))); return; }
+    if (b.t === 'fig') { out.push(Object.assign({ kind: 'figcaption' }, runs(b.md))); return; }
     if (b.t === 'p') {
       let raw = b.md;
       for (const r of report.resolved) raw = raw.split(r.from).join(r.to);
@@ -164,7 +165,7 @@ function pageBlocks() {
   const scope = [document.querySelector('article.art'), document.querySelector('section.art-cta')].filter(Boolean);
   const out = [];
   for (const root of scope) {
-    for (const el of root.querySelectorAll('h1, h2, h3, p, li, caption, th, td, a.btn, a.tlink')) {
+    for (const el of root.querySelectorAll('h1, h2, h3, p, li, caption, figcaption, th, td, a.btn, a.tlink')) {
       if (el.closest(SKIP) || (el.matches('a.tlink') && !el.closest('section.art-cta'))) continue;
       const kind = el.matches('a.btn') ? 'button' : el.matches('a.tlink') ? 'link' : el.tagName.toLowerCase();
       const action = kind === 'button' || kind === 'link';
@@ -304,6 +305,7 @@ async function checkArticle(browser, a) {
       accordions: qa('main details, main summary').length,
       refs: refsSec ? refsSec.querySelectorAll('ol > li').length : 0,
       refIds: refsSec ? [...refsSec.querySelectorAll('ol > li')].map((li) => li.id || null) : [],
+      voices: qa('.art-voice').map((x) => ({ text: t(x), invented: x.matches('.art-voice--invented'), cited: !!x.querySelector('a.art-cite') })),
       cites: qa('article.art a.art-cite').map((x) => [x.getAttribute('href'), t(x)]),
       words: {
         headline: words(h1),
@@ -385,6 +387,14 @@ async function checkArticle(browser, a) {
     const bad = s.cites.filter(([href, txt]) => !s.refIds.includes(href.slice(1)) || txt !== '[' + href.slice(5) + ']');
     if (!s.cites.length || bad.length) err(slug, `citation markers: ${JSON.stringify(bad.length ? bad : 'none')}`);
   } else eq('reference ids', s.refIds.filter(Boolean), []);
+
+  // Attributed quotations: every invented one says so in its own words (not
+  // only in its styling), and every other one links to the study it is from.
+  if (a.voices) {
+    const quotes = art.sections.flatMap((x) => x.blocks.flatMap((b) => (b.t === 'sub' ? b.blocks : [b]))).filter((b) => b.t === 'quote');
+    eq('quotations', [s.voices.length, s.voices.filter((v) => v.invented).length], [quotes.length, quotes.filter((b) => b.invented).length]);
+    s.voices.forEach((v) => { if (v.invented !== v.text.endsWith(a.voices.invented) || v.invented === v.cited) err(slug, `quotation mislabelled: ${v.text.slice(0, 80)}`); });
+  }
 
   // Head and structured data.
   eq('title', s.title, art.title);

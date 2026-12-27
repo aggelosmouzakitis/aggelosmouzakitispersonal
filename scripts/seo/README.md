@@ -43,6 +43,14 @@ one paragraph and its button or a longer sequence of paragraphs, one primary
 button and quieter text links ("Primary button: `…`; destination `…`").
 check-articles.js proves each against the brief.
 
+A research article (`/men-in-therapy/`) can also carry figures: a line
+`![alt](figure:id "caption")` in Part 2, drawn as articles.js `figures` says; a
+table drawn as a chart from its own cells (`chart`); a list of statement cards
+(`stats`); and attributed quotations (`voices`). A quotation is either from a
+study, and ends with its reference number, or invented, and ends with the words
+"· Invented voice". The extractor and check-articles.js fail on one that is
+neither. `site-research.js` keeps the contents in reach on such a page.
+
 The four essays the canonical copy features on /blog/ are back the same way, at
 their original `/blog/<slug>/` URLs: `node scripts/articles/from-archive.js
 <slug>` turns the archived page into its source (word for word; only the old
