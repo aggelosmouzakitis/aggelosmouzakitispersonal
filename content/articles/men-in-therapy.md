@@ -2,9 +2,9 @@
 
 URL: `/men-in-therapy/`
 
-Title tag: `Men in therapy: research on what helps and why some leave`
+Title tag: `Men in therapy: a review of the research on what helps`
 
-Meta description: `How many men go to therapy? Does it work? What surveys, interviews and reviews tell us about the help men want and the reasons some leave without saying why.`
+Meta description: `A review of 26 published sources on men in therapy: how many go, whether it works, what help they want and why some leave without saying why.`
 
 H1: `Men in therapy: a research review of what they want, what helps and why some leave`
 
@@ -18,9 +18,11 @@ Estimated reading time: 22 minutes.
 
 A man can like his therapist, find the sessions helpful and quietly decide there’s very little point discussing the thing he went to therapy for. How would his therapist ever find out?
 
-For this review I brought together published surveys, interviews and meta-research on who gets included in psychotherapy trials. I also looked at what happens when researchers combine the results of those trials. I’m particularly interested in men whose work has a lot to do with how they feel about themselves.
+**This is a review of existing research.** It brings together 26 published sources, including surveys, interview studies and reviews that combine the results of many studies. I didn’t collect any of the data myself. The figures and the participants’ words come from the studies cited beside them, and the interpretation is mine.
 
-![Twenty-six squares, one per source, in four groups: 12 surveys and questionnaires, 6 studies of what men said, 7 reviews and pooled analyses, 1 secondary article.](figure:sources "The 26 sources behind this page. Studies of what people said used interviews, written answers or recorded conversations.")
+I also looked at who gets included in psychotherapy trials, and at what happens when researchers combine the results of those trials. I’m particularly interested in men whose work has a lot to do with how they feel about themselves.
+
+![Twenty-six squares, one per source, in four groups: 12 surveys and questionnaires, 6 studies of what men said, 7 reviews and pooled analyses, 1 secondary article.](figure:sources "The 26 published sources behind this review. Studies of what people said used interviews, written answers or recorded conversations.")
 
 ## Men in therapy at a glance
 
@@ -312,7 +314,7 @@ If the answer is yes, I’d like to know what happened the last time he tried.
 
 ## How I reviewed the evidence
 
-This is a **narrative review** combining published surveys and interviews with meta-research, systematic reviews and meta-analyses. The survey responses and interviews belong to the cited studies. I didn’t recruit or interview a new group of men for this page.
+This is a **narrative review**, a form of secondary research. It combines published surveys and interviews with meta-research, systematic reviews and meta-analyses, and adds no new data. The survey responses and interviews belong to the cited studies. I didn’t recruit or interview a new group of men for this page.
 
 - **Surveys** tell us how people in a particular sample answered questions about attending therapy, what they wanted and why they left.
 - **Interviews and recorded conversations** help explain what people meant by their answers. A memorable account can’t establish how common an experience is.
@@ -364,7 +366,7 @@ The group I’d be particularly interested in would be people who rated therapy 
 
 ### Article header
 
-Use `Research` and `22 min read`. Set the canonical URL `https://aggelosmouzakitis.com/men-in-therapy/`. The deck is the paragraph beginning `A man can like his therapist`. The introduction begins `For this review I brought together`.
+Use `Research review` and `22 min read`. Set the canonical URL `https://aggelosmouzakitis.com/men-in-therapy/`. The deck is the paragraph beginning `A man can like his therapist`. The introduction begins `This is a review of existing research`.
 
 ### Author block
 

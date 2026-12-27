@@ -13,12 +13,12 @@ window.SITE_ARTICLE_PAGES = window.SITE_ARTICLE_PAGES || {};
 window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
   "id": "men-in-therapy",
   "url": "/men-in-therapy/",
-  "title": "Men in therapy: research on what helps and why some leave",
-  "description": "How many men go to therapy? Does it work? What surveys, interviews and reviews tell us about the help men want and the reasons some leave without saying why.",
+  "title": "Men in therapy: a review of the research on what helps",
+  "description": "A review of 26 published sources on men in therapy: how many go, whether it works, what help they want and why some leave without saying why.",
   "h1": "Men in therapy: a research review of what they want, what helps and why some leave",
   "deck": "A man can like his therapist, find the sessions helpful and quietly decide there’s very little point discussing the thing he went to therapy for. How would his therapist ever find out?",
   "meta": {
-    "category": "Research",
+    "category": "Research review",
     "published": "2026-12-27T18:48:00+00:00",
     "publishedLabel": "December 2026",
     "readTime": "22 min read"
@@ -72,12 +72,15 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
   },
   "intro": [{
     "t": "p",
-    "text": "For this review I brought together published surveys, interviews and meta-research on who gets included in psychotherapy trials. I also looked at what happens when researchers combine the results of those trials. I’m particularly interested in men whose work has a lot to do with how they feel about themselves."
+    "text": "**This is a review of existing research.** It brings together 26 published sources, including surveys, interview studies and reviews that combine the results of many studies. I didn’t collect any of the data myself. The figures and the participants’ words come from the studies cited beside them, and the interpretation is mine."
+  }, {
+    "t": "p",
+    "text": "I also looked at who gets included in psychotherapy trials, and at what happens when researchers combine the results of those trials. I’m particularly interested in men whose work has a lot to do with how they feel about themselves."
   }, {
     "t": "fig",
     "id": "sources",
     "alt": "Twenty-six squares, one per source, in four groups: 12 surveys and questionnaires, 6 studies of what men said, 7 reviews and pooled analyses, 1 secondary article.",
-    "caption": "The 26 sources behind this page. Studies of what people said used interviews, written answers or recorded conversations.",
+    "caption": "The 26 published sources behind this review. Studies of what people said used interviews, written answers or recorded conversations.",
     "type": "sources",
     "groups": [{
       "n": 12,
@@ -575,7 +578,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
     "id": "methodology",
     "blocks": [{
       "t": "p",
-      "text": "This is a **narrative review** combining published surveys and interviews with meta-research, systematic reviews and meta-analyses. The survey responses and interviews belong to the cited studies. I didn’t recruit or interview a new group of men for this page."
+      "text": "This is a **narrative review**, a form of secondary research. It combines published surveys and interviews with meta-research, systematic reviews and meta-analyses, and adds no new data. The survey responses and interviews belong to the cited studies. I didn’t recruit or interview a new group of men for this page."
     }, {
       "t": "ul",
       "items": ["**Surveys** tell us how people in a particular sample answered questions about attending therapy, what they wanted and why they left.", "**Interviews and recorded conversations** help explain what people meant by their answers. A memorable account can’t establish how common an experience is.", "**Meta-research** examines how research itself is conducted. The review of who was recruited into depression trials and whose results were reported separately is an example.", "**Systematic reviews and meta-analyses** bring together evidence from multiple studies. I used them to examine treatment outcomes, preparation for therapy, feedback and how misunderstandings get resolved."]
@@ -620,5 +623,5 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "href": "/contact/"
     }]
   },
-  "wordCount": 4536
+  "wordCount": 4589
 };

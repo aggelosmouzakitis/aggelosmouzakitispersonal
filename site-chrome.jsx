@@ -232,7 +232,7 @@ const RESEARCH = {
   href: '/men-in-therapy/',
   label: 'New research review',
   text: 'What men want from therapy, what helps and why some leave',
-  cta: 'Read the research',
+  cta: 'Read the review',
 };
 function ResearchBar() {
   if (currentPath() === RESEARCH.href) return null;

@@ -791,7 +791,7 @@ const ARTICLES = [
     // Europe/Dublin is on GMT (+00:00). The actual release.
     published: '2026-12-27T18:48:00+00:00',
     modified: null,
-    category: 'Research',
+    category: 'Research review',
     readTime: '22 min read',
     authorImage: '/img/aggelos-about.webp',
     authorImageSize: [840, 1050],
