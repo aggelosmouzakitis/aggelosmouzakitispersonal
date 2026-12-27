@@ -788,9 +788,8 @@ const ARTICLES = [
   {
     slug: 'men-in-therapy',
     brief: 'content/articles/men-in-therapy.md',
-    // Provisional (build time): set to the actual release and re-run the
-    // pipeline when the page goes live.
-    published: '2026-12-27T20:00:00+00:00',
+    // Europe/Dublin is on GMT (+00:00). The actual release.
+    published: '2026-12-27T18:48:00+00:00',
     modified: null,
     category: 'Research',
     readTime: '22 min read',
