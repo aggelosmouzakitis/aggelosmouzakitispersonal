@@ -179,16 +179,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "t": "p",
       "text": "I can see how that might happen. At some point you’ve accepted that you could do with a bit of help. You open a directory, read twelve profiles and discover that you now need to have an opinion on the relative merits of psychodynamic and person-centred counselling."
     }, {
-      "t": "quote",
-      "text": "“It’s hard because I’d have to say out loud to my wife that I need an hour, every week, when she hasn’t had a bath in peace since August.” — Consultant, 34, never been · Invented voice",
-      "by": 138,
-      "invented": true
-    }, {
-      "t": "quote",
-      "text": "“I wouldn’t know where the nearest one is. Boyle maybe. And you’d want someone to do the cattle if it was in the winter.” — Farmer, 62, never been · Invented voice",
-      "by": 121,
-      "invented": true
-    }, {
       "t": "p",
       "text": "Anthea Millar collected written questionnaire responses from 47 men and went on to interview 10 who’d attended counselling. One of the themes was uncertainty about the conventions of counselling. What were they supposed to do once they got there? [[9]](#ref-9)"
     }, {
@@ -228,11 +218,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       }, {
         "t": "p",
         "text": "I’d be quite comfortable arguing that researchers should do a better job recruiting men and reporting how they get on. I’d struggle to use those same figures to persuade a man with depression that talking therapy is unlikely to help him."
-      }, {
-        "t": "quote",
-        "text": "“I said I didn’t believe in it. She said you don’t have to. That was the end of that conversation.” — IT project manager, 41, finished therapy · Invented voice",
-        "by": 99,
-        "invented": true
       }]
     }]
   }, {
@@ -295,16 +280,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       }, {
         "t": "p",
         "text": "He might be quite happy to make the decision himself. What he needed from me was to notice whose opinion he’d left out."
-      }, {
-        "t": "quote",
-        "text": "“When somebody asks for something concrete, give him a small thing to try before you ask him why he wants it.” — Consultant, 37, left early · Invented voice",
-        "by": 110,
-        "invented": true
-      }, {
-        "t": "quote",
-        "text": "“She tends to say there’s no right answer. I’d say I’ve enough no right answers at home.” — Full-time father, 44, still going · Invented voice",
-        "by": 89,
-        "invented": true
       }]
     }, {
       "t": "sub",
@@ -342,11 +317,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "t": "p",
       "text": "In this case I’d want to go back to the point where I assumed I knew how redundancies work at your company and ask, “Which part of that decision was yours?”"
     }, {
-      "t": "quote",
-      "text": "“He told me it wasn’t my fault, about once a session. I’d have liked him to ask me if it was.” — Engineering manager, 37, finished therapy · Invented voice",
-      "by": 94,
-      "invented": true
-    }, {
       "t": "sub",
       "h3": "How much does industry experience matter?",
       "blocks": [{
@@ -374,11 +344,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       }, {
         "t": "p",
         "text": "Somebody who’d never heard of a term sheet might have asked him how he felt about what he’d signed. My familiarity with fundraising could have saved him ten minutes explaining the deal and cost him the conversation he came for."
-      }, {
-        "t": "quote",
-        "text": "“He knew the words, term sheet, runway. It was like talking to someone who’s read a lot about Italy.” — Startup founder, 39, left early · Invented voice",
-        "by": 101,
-        "invented": true
       }]
     }, {
       "t": "sub",
@@ -416,16 +381,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "t": "p",
       "text": "In the first conversation, the person I’m worried about hurting is somewhere else. In the second, they’re sitting three feet away, taking notes."
     }, {
-      "t": "quote",
-      "text": "“Some of them were sixes. It’s a habit. You never let a customer leave you a six so you don’t give one either.” — Software sales executive, 31, on scoring his sessions · Invented voice",
-      "by": 111,
-      "invented": true
-    }, {
-      "t": "quote",
-      "text": "“I probably said the breathing app was good. I hadn’t downloaded it.” — Student and barista, 22, finished therapy · Invented voice",
-      "by": 69,
-      "invented": true
-    }, {
       "t": "sub",
       "h3": "When two people have had a perfectly good session",
       "blocks": [{
@@ -456,11 +411,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       }, {
         "t": "p",
         "text": "I’d like to know which experience you’re having while we still have the best part of the hour to do something about it."
-      }, {
-        "t": "quote",
-        "text": "“When someone’s drowning in the quiet, ask them if it’s too quiet.” — Startup cofounder, 34, left early · Invented voice",
-        "by": 67,
-        "invented": true
       }]
     }]
   }, {
@@ -526,16 +476,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
         "t": "p",
         "text": "It would be just as easy to make the opposite mistake and invent a complicated psychological explanation for somebody who simply can’t afford next Tuesday."
       }, {
-        "t": "quote",
-        "text": "“I sent an email saying Dad needed me more on Thursdays. That wasn’t true. She sent a lovely reply and I felt dreadful.” — Council caseworker, 49, left early · Invented voice",
-        "by": 120,
-        "invented": true
-      }, {
-        "t": "quote",
-        "text": "“I missed one because of a flat tyre and I just didn’t go again. If I’m straight about it I’d been looking for a flat tyre.” — Parcel courier, 31, left early · Invented voice",
-        "by": 124,
-        "invented": true
-      }, {
         "t": "p",
         "text": "Robin Westmacott and colleagues compared the accounts of 83 clients and 35 therapists. When clients decided to finish on their own, therapists missed some of the extent of both their clients’ dissatisfaction and their improvement. The empty slot in the diary looks much the same either way. [[22]](#ref-22)"
       }]
@@ -599,11 +539,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "blocks": [{
         "t": "p",
         "text": "If I’ve misunderstood your job, a useful apology will get us through the next two minutes. Whether I’ve remembered the correction next Tuesday will probably tell you more about the value of making another one."
-      }, {
-        "t": "quote",
-        "text": "“Ask me is this helping and then don’t rescue me from the answer.” — Full-time father, 44, still going · Invented voice",
-        "by": 66,
-        "invented": true
       }, {
         "t": "p",
         "text": "A 2026 systematic review of ten qualitative studies looked at what happens when the working relationship in psychotherapy breaks down. Clients described how therapists acknowledging their own contribution, clarifying a misunderstanding and taking responsibility could help rebuild trust. [[26]](#ref-26)"
@@ -685,5 +620,5 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "href": "/contact/"
     }]
   },
-  "wordCount": 4885
+  "wordCount": 4532
 };

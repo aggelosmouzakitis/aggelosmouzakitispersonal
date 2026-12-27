@@ -798,7 +798,7 @@ const ARTICLES = [
     related: { label: 'Therapy for Men', href: '/therapy-for-men/' },
     citations: true,
     stats: 'Men in therapy at a glance',
-    voices: { invented: 'Invented voice' },
+    voices: { invented: 'Fictional' },
     scripts: ['site-research.js'],
     // The brief has no CTA of its own: the Writing page's close.
     close: 'writing',

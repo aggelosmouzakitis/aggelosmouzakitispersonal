@@ -50,8 +50,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       {"t":"p","text":"A man can be embarrassed about seeking help and still want it. The two groups gave almost identical answers about embarrassment and differed much more in how confident they were that therapy would work."},
       {"t":"p","text":"The last row of that chart is the one I’d put in front of anyone running a campaign encouraging men to seek help. The men who wanted treatment were the ones more likely to say they didn’t know how to find a therapist."},
       {"t":"p","text":"I can see how that might happen. At some point you’ve accepted that you could do with a bit of help. You open a directory, read twelve profiles and discover that you now need to have an opinion on the relative merits of psychodynamic and person-centred counselling."},
-      {"t":"quote","text":"“It’s hard because I’d have to say out loud to my wife that I need an hour, every week, when she hasn’t had a bath in peace since August.” — Consultant, 34, never been · Invented voice","by":138,"invented":true},
-      {"t":"quote","text":"“I wouldn’t know where the nearest one is. Boyle maybe. And you’d want someone to do the cattle if it was in the winter.” — Farmer, 62, never been · Invented voice","by":121,"invented":true},
       {"t":"p","text":"Anthea Millar collected written questionnaire responses from 47 men and went on to interview 10 who’d attended counselling. One of the themes was uncertainty about the conventions of counselling. What were they supposed to do once they got there? [[9]](#ref-9)"},
       {"t":"p","text":"I think someone considering spending €150 a week is entitled to a specific answer. [What happens in a first session](/considering-therapy/) is something we can explain even when we have very little idea how long the work will take."}
     ]},
@@ -63,8 +61,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
         {"t":"p","text":"There’s a legitimate concern about how well men are represented in the research. James Knox and colleagues examined 110 reports of randomised trials of psychotherapy or lifestyle interventions for depression. Men accounted for **26% of the 24,397 participants**. Even among the 90 studies open to both men and women, men made up 31%. [[12]](#ref-12)"},
         {"t":"fig","id":"trial-men","alt":"One hundred dots, 26 of them filled in green for men.","caption":"Out of every 100 people in those depression trials, 26 were men. Source: Knox and colleagues, 110 trial reports.","type":"waffle","on":26,"of":100,"key":["Men","Everyone else"]},
         {"t":"p","text":"Only 12 of those 90 studies reported either a test of whether treatment effects differed by sex or separate primary outcomes for men and women. Ten of the 12 reported no difference in treatment effect. [[12]](#ref-12)"},
-        {"t":"p","text":"I’d be quite comfortable arguing that researchers should do a better job recruiting men and reporting how they get on. I’d struggle to use those same figures to persuade a man with depression that talking therapy is unlikely to help him."},
-        {"t":"quote","text":"“I said I didn’t believe in it. She said you don’t have to. That was the end of that conversation.” — IT project manager, 41, finished therapy · Invented voice","by":99,"invented":true}
+        {"t":"p","text":"I’d be quite comfortable arguing that researchers should do a better job recruiting men and reporting how they get on. I’d struggle to use those same figures to persuade a man with depression that talking therapy is unlikely to help him."}
       ]}
     ]},
     {"h2":"What do men want from a therapist?","id":"what-men-want", "blocks": [
@@ -79,9 +76,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
         {"t":"p","text":"I think we’ve been a little too quick to interpret a request for practical help as an invitation to give advice."},
         {"t":"p","text":"Suppose a man is deciding whether to take a new job. He’s spent twenty minutes explaining what his wife thinks about relocating, the disruption to his children’s schooling and what he owes the team who joined his company because of him."},
         {"t":"p","text":"I could tell him what I’d do in his position. I could also say, “I know what pretty much everyone involved would like you to do. I’m still waiting to hear what you’d like to do.”"},
-        {"t":"p","text":"He might be quite happy to make the decision himself. What he needed from me was to notice whose opinion he’d left out."},
-        {"t":"quote","text":"“When somebody asks for something concrete, give him a small thing to try before you ask him why he wants it.” — Consultant, 37, left early · Invented voice","by":110,"invented":true},
-        {"t":"quote","text":"“She tends to say there’s no right answer. I’d say I’ve enough no right answers at home.” — Full-time father, 44, still going · Invented voice","by":89,"invented":true}
+        {"t":"p","text":"He might be quite happy to make the decision himself. What he needed from me was to notice whose opinion he’d left out."}
       ]},
       {"t":"sub","h3":"When the counsellor is the one trying to fix things", "blocks": [
         {"t":"p","text":"Rebecca Feo and Amanda LeCouteur studied actual conversations on an Australian men’s relationship counselling helpline. The callers often got on with telling the story of what had gone wrong. The counsellors repeatedly moved towards offering advice and information, even when the men hadn’t asked for either. [[13]](#ref-13)"},
@@ -96,7 +91,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       {"t":"p","text":"It would have been fairly easy to correct him in the first five minutes. By the third session you’d have to explain why you’d let him spend two weeks making you feel better about being the messenger."},
       {"t":"p","text":"That’s a fictional example, but it illustrates a problem with asking people whether they feel understood. A therapist can understand how awful you feel and be completely mistaken about what you did."},
       {"t":"p","text":"In this case I’d want to go back to the point where I assumed I knew how redundancies work at your company and ask, “Which part of that decision was yours?”"},
-      {"t":"quote","text":"“He told me it wasn’t my fault, about once a session. I’d have liked him to ask me if it was.” — Engineering manager, 37, finished therapy · Invented voice","by":94,"invented":true},
       {"t":"sub","h3":"How much does industry experience matter?", "blocks": [
         {"t":"p","text":"In the 2026 Founder Mental Health Survey, 37 founders answered a question about what had stopped them seeking mental health support. Twenty-three selected lack of time, 14 selected cost and 11 said they couldn’t find someone who understood founders. Three selected concerns about stigma or how investors or employees might react. People could choose several reasons. [[15]](#ref-15)"},
         {"t":"p","text":"Those are small numbers from a self-selected survey that included men and women. They tell us that finding someone familiar with the work mattered to some founders. They tell us very little about whether a former founder would have been any good as their therapist."},
@@ -105,8 +99,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
         {"t":"p","text":"I spent more than 18 years working in technology, product and growth. There’s an obvious commercial advantage for me in arguing that [men working in tech](/therapy-for-men-in-tech/) should see a therapist who’s worked in tech. I also know how easily I could get this wrong."},
         {"t":"p","text":"Suppose a founder tells me they’ve finally closed their investment round. I know what it takes to get there. I’m pleased for him. I say congratulations."},
         {"t":"p","text":"He’d come in to talk about the terms he agreed to, what they did to his employees’ share options and the assurances he gave two people last month. Having seen how delighted I am, he tells me about the new office instead."},
-        {"t":"p","text":"Somebody who’d never heard of a term sheet might have asked him how he felt about what he’d signed. My familiarity with fundraising could have saved him ten minutes explaining the deal and cost him the conversation he came for."},
-        {"t":"quote","text":"“He knew the words, term sheet, runway. It was like talking to someone who’s read a lot about Italy.” — Startup founder, 39, left early · Invented voice","by":101,"invented":true}
+        {"t":"p","text":"Somebody who’d never heard of a term sheet might have asked him how he felt about what he’d signed. My familiarity with fundraising could have saved him ten minutes explaining the deal and cost him the conversation he came for."}
       ]},
       {"t":"sub","h3":"What if the thing you want to change is also what makes you good at your job?", "blocks": [
         {"t":"p","text":"Imagine a freelance designer who wants to stop agreeing to impossible deadlines. He knows exactly how he became the first person three agencies call when a project goes wrong. Imagine a consultant, too, who’d like to feel less anxious about where the next contract is coming from. He suspects he’d turn down quite a bit of work if he did."},
@@ -120,8 +113,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       {"t":"p","text":"Among the reasons people gave were wanting to be polite and being reluctant to upset their therapist. [[18]](#ref-18)"},
       {"t":"p","text":"I find it quite easy to imagine telling someone about the worst thing I’ve ever done to a partner and finding it awkward to tell that same person that I dread the little breathing exercise we do at the beginning of each session."},
       {"t":"p","text":"In the first conversation, the person I’m worried about hurting is somewhere else. In the second, they’re sitting three feet away, taking notes."},
-      {"t":"quote","text":"“Some of them were sixes. It’s a habit. You never let a customer leave you a six so you don’t give one either.” — Software sales executive, 31, on scoring his sessions · Invented voice","by":111,"invented":true},
-      {"t":"quote","text":"“I probably said the breathing app was good. I hadn’t downloaded it.” — Student and barista, 22, finished therapy · Invented voice","by":69,"invented":true},
       {"t":"sub","h3":"When two people have had a perfectly good session", "blocks": [
         {"t":"p","text":"Imagine a product manager who’s been preparing to start his own company for three years. He’s good at explaining what he’d like to build, and the therapist asks intelligent questions about it. At one point he opens his laptop to show her how he’s divided up the market."},
         {"t":"p","text":"On the bus home he realises he’s found one more person to present his idea to. He’s still never shown it to a potential customer."},
@@ -132,8 +123,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
         {"t":"p","text":"In interviews with 18 men who’d left therapy early, the main complaints concerned their relationship with the therapist, the way the therapist worked and how difficult it had been to build trust. Those men were selected precisely because they’d left, which makes them a useful group to ask about what can go wrong and a poor guide to what every man will dislike. [[20]](#ref-20)"},
         {"t":"p","text":"Take silence. A review of 33 studies found that silences in individual psychotherapy can accompany useful reflection and insight. They can also accompany disengagement. [[21]](#ref-21)"},
         {"t":"p","text":"If I’m quiet because I think you’re close to saying something important, and you’re quiet because you’ve run out of things to say and you’re wondering whose turn it is, we could be there for quite some time."},
-        {"t":"p","text":"I’d like to know which experience you’re having while we still have the best part of the hour to do something about it."},
-        {"t":"quote","text":"“When someone’s drowning in the quiet, ask them if it’s too quiet.” — Startup cofounder, 34, left early · Invented voice","by":67,"invented":true}
+        {"t":"p","text":"I’d like to know which experience you’re having while we still have the best part of the hour to do something about it."}
       ]}
     ]},
     {"h2":"Why do men quit therapy?","id":"why-men-quit-therapy", "blocks": [
@@ -153,8 +143,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
         {"t":"p","text":"An investor pulls out. The founder emails his therapist to say he can’t justify the expense right now. His therapist kindly offers to reduce the fee. Now he’s got a much more awkward email to write."},
         {"t":"p","text":"The financial problem is real. So is the fact that, had he been getting more out of those Tuesdays, he’d have found the money."},
         {"t":"p","text":"It would be just as easy to make the opposite mistake and invent a complicated psychological explanation for somebody who simply can’t afford next Tuesday."},
-        {"t":"quote","text":"“I sent an email saying Dad needed me more on Thursdays. That wasn’t true. She sent a lovely reply and I felt dreadful.” — Council caseworker, 49, left early · Invented voice","by":120,"invented":true},
-        {"t":"quote","text":"“I missed one because of a flat tyre and I just didn’t go again. If I’m straight about it I’d been looking for a flat tyre.” — Parcel courier, 31, left early · Invented voice","by":124,"invented":true},
         {"t":"p","text":"Robin Westmacott and colleagues compared the accounts of 83 clients and 35 therapists. When clients decided to finish on their own, therapists missed some of the extent of both their clients’ dissatisfaction and their improvement. The empty slot in the diary looks much the same either way. [[22]](#ref-22)"}
       ]}
     ]},
@@ -177,7 +165,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       ]},
       {"t":"sub","h3":"Make the first correction count", "blocks": [
         {"t":"p","text":"If I’ve misunderstood your job, a useful apology will get us through the next two minutes. Whether I’ve remembered the correction next Tuesday will probably tell you more about the value of making another one."},
-        {"t":"quote","text":"“Ask me is this helping and then don’t rescue me from the answer.” — Full-time father, 44, still going · Invented voice","by":66,"invented":true},
         {"t":"p","text":"A 2026 systematic review of ten qualitative studies looked at what happens when the working relationship in psychotherapy breaks down. Clients described how therapists acknowledging their own contribution, clarifying a misunderstanding and taking responsibility could help rebuild trust. [[26]](#ref-26)"},
         {"t":"p","text":"There’s a limit to what we should expect from a client here. Some people have had enough of a particular therapist. They’re entitled to leave without spending another €150 helping that person become better at their job."},
         {"t":"p","text":"If you’re still deciding whether to stay, I’ve written about [what to ask when therapy isn’t working](/therapy-not-working/)."}
@@ -207,5 +194,5 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
   ],
   "cta": null,
   "close": {"label":"Contact","heading":"Let’s talk.","text":"If something is weighing on you, we can spend 30 minutes talking it through. I’ll offer my perspective and help where I can. You don’t need to be considering therapy to get in touch.","note":"30 minutes · Confidential · No obligation to continue","actions":[{"label":"Book a free chat","href":"/contact/"}]},
-  "wordCount": 4885
+  "wordCount": 4532
 };

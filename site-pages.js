@@ -2932,14 +2932,12 @@
   }
 
   // A quotation with its attribution. An invented one says so twice: in its
-  // own words (the attribution ends "· Invented voice", so the label goes
+  // own words (the attribution ends "· Fictional", so the label goes
   // wherever the quotation is copied or read aloud) and in its card.
   function ArticleVoice({
     b
   }) {
-    const tail = ' · ';
     const by = b.text.slice(b.by).replace(/^ — /, '');
-    const cut = b.invented ? by.lastIndexOf(tail) : -1;
     return e('blockquote', {
       className: 'art-voice art-voice--' + (b.invented ? 'invented' : 'study')
     }, e('p', {
@@ -2950,15 +2948,7 @@
       className: 'art-voice__by'
     }, e('span', {
       className: 'sp-vh'
-    }, ' — '), cut < 0 ? inlineMd(by) : [e('span', {
-      key: 'w'
-    }, by.slice(0, cut)), e('span', {
-      key: 's',
-      className: 'sp-vh'
-    }, tail), e('span', {
-      key: 't',
-      className: 'art-voice__tag'
-    }, by.slice(cut + tail.length))])));
+    }, ' — '), inlineMd(by))));
   }
 
   // Quotations that follow one another are set side by side.
@@ -4354,7 +4344,7 @@ ${TABLE_CSS}
 .art .p.art-key{max-width:none}
 .art-key strong{font-family:var(--font-heading);font-size:clamp(23px,calc(19px + 1.15vw),33px);font-weight:700;line-height:1.28;letter-spacing:-.02em;color:var(--bone)}
 
-/* Quotations: a person in a study, or an invented voice */
+/* Quotations: a person in a study, or a fictional one */
 .art-voices{display:grid;gap:16px}
 .art-voices--pair{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:679px){.art-voices--pair{grid-template-columns:minmax(0,1fr)}}
@@ -4363,9 +4353,7 @@ ${TABLE_CSS}
 .art-voice--invented{border:1.5px dashed #A3A79C;border-radius:3px}
 .art .art-voice .p{display:flex;flex-direction:column;justify-content:space-between;gap:16px;max-width:none;width:100%}
 .art-voice__q{font-family:var(--font-heading);font-size:clamp(19px,calc(17.8px + .3vw),21.5px);font-weight:600;line-height:1.42;letter-spacing:-.01em;color:var(--heading);text-wrap:pretty}
-.art-voice__by{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:15px;line-height:1.4;color:var(--ink-2)}
-.art-voice--study .art-voice__by{display:block}
-.art-voice__tag{padding:3px 9px 4px;border-radius:2px;background:#F6E7D2;font-size:13px;font-weight:700;line-height:1.3;color:#6B3D08}
+.art-voice__by{display:block;font-size:15px;line-height:1.4;color:var(--ink-2)}
 
 /* The contents, kept in reach (site-research.js) */
 .art-rail,.art-bar{display:none}
