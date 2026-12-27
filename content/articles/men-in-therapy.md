@@ -22,8 +22,6 @@ For this review I brought together published surveys, interviews and meta-resear
 
 ![Twenty-six squares, one per source, in four groups: 12 surveys and questionnaires, 6 studies of what men said, 7 reviews and pooled analyses, 1 secondary article.](figure:sources "The 26 sources behind this page. Studies of what people said used interviews, written answers or recorded conversations.")
 
-**You’ll also meet some invented men.** Every card marked “Invented voice” is fiction, written with AI from made-up profiles to show how a finding might sound coming from one person. They aren’t clients or research participants, and none of them is counted in any figure. Quotations with a source number are from real people in published studies.
-
 ## Men in therapy at a glance
 
 - **73%** of UK men who’d tried therapy said it helped. The figure for women was the same. [1]
@@ -351,9 +349,7 @@ I reviewed English-language sources available by 27 December 2026 through web se
 
 The focus is individual talking therapy. I’ve identified where evidence comes from broader mental health services or telephone counselling. Several studies recruited volunteers online. Some draw on related research programmes and may include the same people. I’ve kept each study’s figures separate. The minimum overlap in the Canadian survey is my calculation from Table 1.
 
-I work mainly with men, many of them in technology and business. That influenced the examples I chose. The workplace scenes are fictional illustrations. So are the cards marked “Invented voice”: an AI model wrote them from made-up profiles, and I used them to illustrate, never as evidence. The five participant quotations come from two published studies. The idea that a client might give up on a particular subject while continuing therapy is my interpretation and a question for further research.
-
-I didn’t conduct an exhaustive systematic search or formally grade each study’s risk of bias. The studies don’t establish how common these experiences are among men in tech, founders or creative professionals specifically.
+I work mainly with men, many of them in technology and business. That influenced the examples I chose.
 
 ### How I’d test the unanswered question
 

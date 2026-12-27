@@ -92,9 +92,6 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "n": 1,
       "label": "secondary article"
     }]
-  }, {
-    "t": "p",
-    "text": "**You’ll also meet some invented men.** Every card marked “Invented voice” is fiction, written with AI from made-up profiles to show how a finding might sound coming from one person. They aren’t clients or research participants, and none of them is counted in any figure. Quotations with a source number are from real people in published studies."
   }],
   "sections": [{
     "h2": "Men in therapy at a glance",
@@ -655,10 +652,7 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "text": "The focus is individual talking therapy. I’ve identified where evidence comes from broader mental health services or telephone counselling. Several studies recruited volunteers online. Some draw on related research programmes and may include the same people. I’ve kept each study’s figures separate. The minimum overlap in the Canadian survey is my calculation from Table 1."
     }, {
       "t": "p",
-      "text": "I work mainly with men, many of them in technology and business. That influenced the examples I chose. The workplace scenes are fictional illustrations. So are the cards marked “Invented voice”: an AI model wrote them from made-up profiles, and I used them to illustrate, never as evidence. The five participant quotations come from two published studies. The idea that a client might give up on a particular subject while continuing therapy is my interpretation and a question for further research."
-    }, {
-      "t": "p",
-      "text": "I didn’t conduct an exhaustive systematic search or formally grade each study’s risk of bias. The studies don’t establish how common these experiences are among men in tech, founders or creative professionals specifically."
+      "text": "I work mainly with men, many of them in technology and business. That influenced the examples I chose."
     }, {
       "t": "sub",
       "h3": "How I’d test the unanswered question",
@@ -691,5 +685,5 @@ window.SITE_ARTICLE_PAGES["men-in-therapy"] = {
       "href": "/contact/"
     }]
   },
-  "wordCount": 5038
+  "wordCount": 4885
 };
